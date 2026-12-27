@@ -1,0 +1,61 @@
+name: Update proxy subscriptions
+
+on:
+  schedule:
+    # Every 2 hours (UTC). Each run also re-pulls every source, so the
+    # candidate pool is refreshed well beyond the daily intake requirement.
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-subscriptions
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Download mihomo core
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p .bin
+          gh release download --repo MetaCubeX/mihomo \
+            --pattern 'mihomo-linux-amd64-compatible-*.gz' --dir .bin
+          gunzip -f .bin/*.gz
+          mv .bin/mihomo-linux-amd64-compatible-* .bin/mihomo
+          chmod +x .bin/mihomo
+          .bin/mihomo -v
+
+      - name: Collect, test and publish subscriptions
+        env:
+          MIHOMO_BIN: ${{ github.workspace }}/.bin/mihomo
+          TEST_LIMIT: "0"  # 0 = test every known node, no cap
+          SPEED_LIMIT: "80"
+          BEST_LIMIT: "150"
+        run: python scripts/update.py
+
+      - name: Commit updated subscriptions
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add subscriptions data/state.json STATUS.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update proxy subscriptions $(date -u +%F' '%T' UTC')"
+            git push
+          fi
