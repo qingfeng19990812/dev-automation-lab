@@ -93,6 +93,12 @@ COUNTRY_CN = {
     "NP": "尼泊尔", "KH": "柬埔寨", "MM": "缅甸", "LA": "老挝", "NZ": "新西兰",
 }
 ASIA_FIRST = {"香港": 0, "台湾": 1, "日本": 2, "新加坡": 3, "韩国": 4}
+# Mainland-user region tiers: overseas latency must never let a US node
+# outrank an Asian one in the best subscription (local delay is what counts).
+REGION_TIER = {"香港": 0, "台湾": 0, "日本": 1, "新加坡": 1, "韩国": 1,
+               "泰国": 2, "越南": 2, "马来西亚": 2, "菲律宾": 2,
+               "印度尼西亚": 2, "柬埔寨": 2, "缅甸": 2, "老挝": 2,
+               "印度": 3, "中国": 3, "未知地区": 4}
 
 
 def now_utc() -> datetime:
@@ -599,6 +605,7 @@ def score(rec: dict, moment: datetime) -> float:
         value += (rec.get("success", 0) / total) * 180
     value += min(stability_days(rec, moment), 30) * 6
     value -= rec.get("consecutive_fail", 0) * 120
+    value -= REGION_TIER.get(rec.get("region"), 5) * 10000
     value -= ASIA_FIRST.get(rec.get("region"), 8) * 4
     return value
 

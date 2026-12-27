@@ -115,6 +115,15 @@ class ParseTests(unittest.TestCase):
         self.assertIn("short-id: '08'",
                       update.dump_yaml({"short-id": "08"}))
 
+    def test_asia_outranks_us_in_score(self):
+        moment = datetime(2026, 12, 27, tzinfo=timezone.utc)
+        base = {"latency_ms": 50, "speed_mbps": None, "purity": 90,
+                "success": 1, "fail": 0, "consecutive_fail": 0,
+                "first_seen": update.iso(moment)}
+        us = dict(base, region="美国", latency_ms=10)
+        hk = dict(base, region="香港", latency_ms=900)
+        self.assertGreater(update.score(hk, moment), update.score(us, moment))
+
     def test_display_name(self):
         moment = datetime(2026, 12, 27, tzinfo=timezone.utc)
         rec = {"region": "香港", "latency_ms": 86, "speed_mbps": 42.5,
