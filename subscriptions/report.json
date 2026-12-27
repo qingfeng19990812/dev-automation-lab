@@ -1,0 +1,145 @@
+{
+  "generated_at": "2026-12-27T04:26:20+00:00",
+  "raw_candidates": 13754,
+  "parsed_candidates": 13650,
+  "unique_this_run": 7801,
+  "known_nodes": 7801,
+  "tested": 7801,
+  "untested": 0,
+  "test_coverage_percent": 100.0,
+  "alive_this_run": 2344,
+  "published_nodes_all_tested_this_run": true,
+  "all_nodes": 2344,
+  "best_nodes": 150,
+  "sources": [
+    {
+      "name": "passionsu-cn-yaml",
+      "url": "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/cn.yaml",
+      "ok": true,
+      "raw": 122,
+      "parsed": 121,
+      "error": ""
+    },
+    {
+      "name": "passionsu-cn-txt",
+      "url": "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/v2ray/cn.txt",
+      "ok": true,
+      "raw": 37,
+      "parsed": 37,
+      "error": ""
+    },
+    {
+      "name": "haiwanai-yaml",
+      "url": "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml",
+      "ok": true,
+      "raw": 161,
+      "parsed": 160,
+      "error": ""
+    },
+    {
+      "name": "haiwanai-txt",
+      "url": "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.txt",
+      "ok": true,
+      "raw": 160,
+      "parsed": 160,
+      "error": ""
+    },
+    {
+      "name": "free-nodes-v2rayfree",
+      "url": "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub",
+      "ok": true,
+      "raw": 61,
+      "parsed": 61,
+      "error": ""
+    },
+    {
+      "name": "mahdibland-eternity-txt",
+      "url": "https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/Eternity.txt",
+      "ok": true,
+      "raw": 200,
+      "parsed": 200,
+      "error": ""
+    },
+    {
+      "name": "mahdibland-eternity-yaml",
+      "url": "https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/Eternity.yml",
+      "ok": true,
+      "raw": 210,
+      "parsed": 201,
+      "error": ""
+    },
+    {
+      "name": "peasoft-list",
+      "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
+      "ok": true,
+      "raw": 576,
+      "parsed": 576,
+      "error": ""
+    },
+    {
+      "name": "peasoft-meta",
+      "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
+      "ok": true,
+      "raw": 542,
+      "parsed": 539,
+      "error": ""
+    },
+    {
+      "name": "ermaozi-v2ray",
+      "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt",
+      "ok": true,
+      "raw": 640,
+      "parsed": 640,
+      "error": ""
+    },
+    {
+      "name": "ermaozi-clash",
+      "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
+      "ok": true,
+      "raw": 601,
+      "parsed": 598,
+      "error": ""
+    },
+    {
+      "name": "alirewa-config",
+      "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt",
+      "ok": true,
+      "raw": 2000,
+      "parsed": 1959,
+      "error": ""
+    },
+    {
+      "name": "barry-far-all",
+      "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt",
+      "ok": true,
+      "raw": 8206,
+      "parsed": 8160,
+      "error": ""
+    },
+    {
+      "name": "vorz1k-1",
+      "url": "https://raw.githubusercontent.com/vorz1k/v2box/main/supreme_vpns_1.txt",
+      "ok": true,
+      "raw": 89,
+      "parsed": 89,
+      "error": ""
+    },
+    {
+      "name": "vorz1k-2",
+      "url": "https://raw.githubusercontent.com/vorz1k/v2box/main/supreme_vpns_2.txt",
+      "ok": true,
+      "raw": 85,
+      "parsed": 85,
+      "error": ""
+    },
+    {
+      "name": "vorz1k-3",
+      "url": "https://raw.githubusercontent.com/vorz1k/v2box/main/supreme_vpns_3.txt",
+      "ok": true,
+      "raw": 64,
+      "parsed": 64,
+      "error": ""
+    }
+  ],
+  "note": "Delay/speed measured from the runner location, not mainland China."
+}
