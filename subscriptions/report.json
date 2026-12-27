@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-27T11:13:58+00:00",
-  "raw_candidates": 13621,
-  "parsed_candidates": 13521,
-  "unique_this_run": 7967,
-  "known_nodes": 8532,
-  "tested": 8532,
+  "generated_at": "2026-12-27T18:06:59+00:00",
+  "raw_candidates": 13599,
+  "parsed_candidates": 13489,
+  "unique_this_run": 7922,
+  "known_nodes": 8702,
+  "tested": 8702,
   "untested": 0,
   "test_coverage_percent": 100.0,
-  "alive_this_run": 2454,
+  "alive_this_run": 2435,
   "published_nodes_all_tested_this_run": true,
-  "all_nodes": 2454,
+  "all_nodes": 2435,
   "best_nodes": 150,
-  "relay_verified_usable": 364,
+  "relay_verified_usable": 120,
   "relay_server": "120.48.133.162",
   "sources": [
     {
@@ -74,32 +74,32 @@
       "name": "peasoft-list",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
       "ok": true,
-      "raw": 570,
-      "parsed": 570,
+      "raw": 576,
+      "parsed": 576,
       "error": ""
     },
     {
       "name": "peasoft-meta",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
       "ok": true,
-      "raw": 486,
-      "parsed": 481,
+      "raw": 513,
+      "parsed": 508,
       "error": ""
     },
     {
       "name": "ermaozi-v2ray",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt",
       "ok": true,
-      "raw": 640,
-      "parsed": 640,
+      "raw": 630,
+      "parsed": 630,
       "error": ""
     },
     {
       "name": "ermaozi-clash",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
-      "raw": 601,
-      "parsed": 598,
+      "raw": 558,
+      "parsed": 540,
       "error": ""
     },
     {
@@ -107,15 +107,15 @@
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt",
       "ok": true,
       "raw": 2000,
-      "parsed": 1960,
+      "parsed": 1965,
       "error": ""
     },
     {
       "name": "barry-far-all",
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt",
       "ok": true,
-      "raw": 8135,
-      "parsed": 8094,
+      "raw": 8133,
+      "parsed": 8092,
       "error": ""
     },
     {
