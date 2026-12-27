@@ -124,6 +124,28 @@ class ParseTests(unittest.TestCase):
         hk = dict(base, region="香港", latency_ms=900)
         self.assertGreater(update.score(hk, moment), update.score(us, moment))
 
+    def test_three_sort_orders_written(self):
+        import tempfile
+        moment = datetime(2026, 12, 27, tzinfo=timezone.utc)
+        stamp = update.iso(moment)
+        def rec(region, latency):
+            return {"clash": {"name": "x", "type": "ss",
+                              "server": f"{region}.example.com", "port": 8388,
+                              "cipher": "aes-256-gcm", "password": "pw"},
+                    "link": "", "region": region, "latency_ms": latency,
+                    "purity": 80, "speed_mbps": None, "success": 1, "fail": 0,
+                    "consecutive_fail": 0, "first_seen": stamp,
+                    "last_tested": stamp, "last_success": stamp}
+        records = {"us": rec("美国", 10), "hk": rec("香港", 900),
+                   "jp": rec("日本", 100)}
+        with tempfile.TemporaryDirectory() as tmp:
+            update.write_outputs(records, moment, Path(tmp))
+            latency = (Path(tmp) / "latency.yaml").read_text()
+            region = (Path(tmp) / "region.yaml").read_text()
+        self.assertLess(latency.index("美国"), latency.index("香港"))
+        self.assertLess(region.index("香港"), region.index("日本"))
+        self.assertLess(region.index("日本"), region.index("美国"))
+
     def test_display_name(self):
         moment = datetime(2026, 12, 27, tzinfo=timezone.utc)
         rec = {"region": "香港", "latency_ms": 86, "speed_mbps": 42.5,

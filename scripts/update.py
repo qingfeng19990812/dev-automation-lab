@@ -1063,8 +1063,23 @@ def write_outputs(records, moment, out_dir: Path, all_limit=3000, best_limit=150
     eligible.sort(key=lambda nid: score(records[nid], moment), reverse=True)
     all_ids = eligible[:all_limit]
     best_ids = eligible[:best_limit]
+    # Three explicit sort orders requested by the user:
+    # 1) latency: pure overseas delay, fastest first
+    by_latency = sorted(eligible,
+                        key=lambda nid: records[nid]["latency_ms"])[:best_limit]
+    # 2) region: mainland-friendly region tiers, latency inside each region
+    by_region = sorted(
+        eligible,
+        key=lambda nid: (REGION_TIER.get(records[nid].get("region"), 5),
+                          ASIA_FIRST.get(records[nid].get("region"), 8),
+                          records[nid].get("region") or "",
+                          records[nid]["latency_ms"]))[:best_limit]
+    # 3) mainland: real manual mainland three-network test results,
+    #    maintained separately in subscriptions/mainland.yaml by the daily
+    #    mainland checks; this script must never overwrite it.
     out_dir.mkdir(parents=True, exist_ok=True)
-    for label, ids in (("all", all_ids), ("best", best_ids)):
+    for label, ids in (("all", all_ids), ("best", best_ids),
+                       ("latency", by_latency), ("region", by_region)):
         doc = clash_document(records, ids, moment)
         (out_dir / f"{label}.yaml").write_text(dump_yaml(doc))
         lines = link_lines(records, ids, moment)
