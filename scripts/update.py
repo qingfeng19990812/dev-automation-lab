@@ -1066,13 +1066,13 @@ def display_name(rec: dict, index: int, moment: datetime) -> str:
     return "｜".join(parts)
 
 
-def clash_document(records, ids, moment):
+def clash_document(records, ids, moment, name_fn=None):
     proxies, names, counters = [], [], {}
     for nid in ids:
         rec = records[nid]
         region = rec.get("region") or "未知地区"
         counters[region] = counters.get(region, 0) + 1
-        name = display_name(rec, counters[region], moment)
+        name = name_fn(rec, counters[region]) if name_fn else display_name(rec, counters[region], moment)
         clash = sanitize_clash(rec["clash"]) or copy.deepcopy(rec["clash"])
         clash["name"] = name
         proxies.append(clash)
@@ -1139,7 +1139,45 @@ def write_outputs(records, moment, out_dir: Path, all_limit=3000, best_limit=150
     # 3) mainland: real manual mainland three-network test results,
     #    maintained separately in subscriptions/mainland.yaml by the daily
     #    mainland checks; this script must never overwrite it.
+    # FINAL single subscription, user-specified order:
+    # 1) manual mainland-site verified (by manual avg latency)
+    # 2) chain/relay verified via mainland node (by region)
+    # 3) region order (rest)
+    manual = {}
+    manual_path = ROOT / "data" / "manual.json"
+    if manual_path.exists():
+        try:
+            for item in json.loads(manual_path.read_text()):
+                manual[item["endpoint"]] = item
+        except Exception:
+            manual = {}
+    def endpoint(rec):
+        c = rec.get("clash") or {}
+        return f"{c.get('server')}:{c.get('port')}"
+    tier1 = sorted((n for n in eligible if endpoint(records[n]) in manual),
+                   key=lambda n: manual[endpoint(records[n])]["avg_ms"])
+    seen = set(tier1)
+    tier2 = [n for n in relay_all if n not in seen]
+    seen.update(tier2)
+    tier3 = sorted((n for n in eligible if n not in seen),
+                   key=lambda nid: (REGION_TIER.get(records[nid].get("region"), 5),
+                                    ASIA_FIRST.get(records[nid].get("region"), 8),
+                                    records[nid]["latency_ms"]))
+    final_ids = (tier1 + tier2 + tier3)[:all_limit]
+    tier_of = {n: 1 for n in tier1}
+    tier_of.update({n: 2 for n in tier2})
+    def final_name(rec, idx):
+        ep = endpoint(rec)
+        region = rec.get("region") or "未知地区"
+        # find tier by endpoint membership
+        if ep in manual:
+            return f"手动验证｜{region}｜上海三网平均{manual[ep]['avg_ms']}ms｜{idx}"
+        if rec.get("relay_usable"):
+            return f"链式验证｜{region}｜{idx}"
+        return f"地区｜{region}｜{idx}"
     out_dir.mkdir(parents=True, exist_ok=True)
+    final_doc = clash_document(records, final_ids, moment, name_fn=final_name)
+    (out_dir / "final.yaml").write_text(dump_yaml(final_doc))
     for label, ids in (("all", all_ids), ("best", best_ids),
                        ("latency", by_latency), ("region", by_region),
                        ("relay", relay_all)):
