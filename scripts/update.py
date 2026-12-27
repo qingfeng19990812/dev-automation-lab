@@ -715,13 +715,19 @@ def sanitize_clash(clash):
 # --------------------------------------------------------------------------
 
 class Mihomo:
-    def __init__(self, binary: str, records: dict, ids):
+    def __init__(self, binary: str, records: dict, ids, relay_id=None):
         self.binary = binary
         self.controller = "http://127.0.0.1:19090"
         self.mixed_port = 17890
         self.tmp = tempfile.TemporaryDirectory()
         proxies, self.names = [], {}
         self.invalid_ids = []
+        if relay_id:
+            relay = sanitize_clash(records[relay_id].get("clash"))
+            if relay is not None:
+                relay["name"] = "RELAY-CN"
+                proxies.append(relay)
+                self.names[relay_id] = "RELAY-CN"
         for nid in ids:
             clash = sanitize_clash(records[nid].get("clash"))
             if clash is None:
@@ -729,6 +735,8 @@ class Mihomo:
                 continue
             name = "node-" + nid
             clash["name"] = name
+            if relay_id and nid != relay_id:
+                clash["dialer-proxy"] = "RELAY-CN"
             proxies.append(clash)
             self.names[nid] = name
         config = {
@@ -911,6 +919,54 @@ def run_tests(binary, records, moment, test_limit, speed_limit,
     return alive, tested_ids
 
 
+def relay_verify(binary, records, alive_ids, moment, chunk_size=400,
+                 concurrency=32):
+    """Verify foreign nodes are usable FROM mainland China by chaining
+    through a mainland (region=中国) relay node.  Only usability is
+    recorded; the chained delay is meaningless and never published.
+    Latency shown to the user comes from manual mainland monitoring
+    sites.  Returns (relay_id, usable_ids) or (None, [])."""
+    relays = [n for n in alive_ids if records[n].get("region") == "中国"]
+    relays.sort(key=lambda n: records[n].get("latency_ms") or 10**9)
+    relay_id = None
+    for cand in relays[:5]:
+        try:
+            with Mihomo(binary, records, [cand]) as core:
+                if core.delay(cand, timeout_ms=15000):
+                    relay_id = cand
+                    break
+        except RuntimeError:
+            continue
+    if not relay_id:
+        print("[relay] no usable mainland relay this run", flush=True)
+        return None, []
+    targets = [n for n in alive_ids if n != relay_id]
+    usable = []
+    print(f"[relay] verifying {len(targets)} alive nodes via mainland "
+          f"relay {records[relay_id]['clash'].get('server')}", flush=True)
+    for start in range(0, len(targets), chunk_size):
+        chunk = targets[start:start + chunk_size]
+        try:
+            with Mihomo(binary, records, chunk, relay_id=relay_id) as core:
+                valid = [n for n in chunk if n in core.names]
+                with concurrent.futures.ThreadPoolExecutor(
+                        max_workers=concurrency) as pool:
+                    results = dict(zip(valid, pool.map(
+                        lambda n: core.delay(n, timeout_ms=15000), valid)))
+        except RuntimeError as exc:
+            print(f"[relay] chunk refused: {exc}", flush=True)
+            results = {n: None for n in chunk}
+        for nid in chunk:
+            ok = bool(results.get(nid))
+            records[nid]["relay_usable"] = ok
+            records[nid]["relay_tested_at"] = iso(moment)
+            if ok:
+                usable.append(nid)
+        print(f"[relay] {start + len(chunk)}/{len(targets)} checked, "
+              f"usable {len(usable)}", flush=True)
+    return relay_id, usable
+
+
 # --------------------------------------------------------------------------
 # Region + purity enrichment for every alive node (cached by IP; the free
 # GeoIP API is rate limited, so batches are paced)
@@ -1074,12 +1130,19 @@ def write_outputs(records, moment, out_dir: Path, all_limit=3000, best_limit=150
                           ASIA_FIRST.get(records[nid].get("region"), 8),
                           records[nid].get("region") or "",
                           records[nid]["latency_ms"]))[:best_limit]
+    relay_ids = [nid for nid in by_region
+                 if records[nid].get("relay_usable")]
+    relay_all = sorted(
+        (nid for nid in eligible if records[nid].get("relay_usable")),
+        key=lambda nid: (REGION_TIER.get(records[nid].get("region"), 5),
+                         records[nid]["latency_ms"]))
     # 3) mainland: real manual mainland three-network test results,
     #    maintained separately in subscriptions/mainland.yaml by the daily
     #    mainland checks; this script must never overwrite it.
     out_dir.mkdir(parents=True, exist_ok=True)
     for label, ids in (("all", all_ids), ("best", best_ids),
-                       ("latency", by_latency), ("region", by_region)):
+                       ("latency", by_latency), ("region", by_region),
+                       ("relay", relay_all)):
         doc = clash_document(records, ids, moment)
         (out_dir / f"{label}.yaml").write_text(dump_yaml(doc))
         lines = link_lines(records, ids, moment)
@@ -1145,6 +1208,7 @@ def main(argv=None):
     records = state["nodes"]
 
     tested = alive = 0
+    relay_id, relay_usable = None, []
     if not args.no_test:
         alive_ids, tested_ids = run_tests(
             args.mihomo, records, moment, args.test_limit, args.speed_limit)
@@ -1156,6 +1220,8 @@ def main(argv=None):
         ranked = sorted(alive_ids,
                         key=lambda nid: score(records[nid], moment), reverse=True)
         enrich(records, ranked, state.setdefault("ip_cache", {}))
+        relay_id, relay_usable = relay_verify(
+            args.mihomo, records, alive_ids, moment)
     else:
         ranked = []
 
@@ -1176,6 +1242,9 @@ def main(argv=None):
         "published_nodes_all_tested_this_run": True,
         "all_nodes": len(all_ids),
         "best_nodes": len(best_ids),
+        "relay_verified_usable": len(relay_usable),
+        "relay_server": (records[relay_id]["clash"].get("server")
+                         if relay_id else None),
         "sources": source_stats,
         "note": "Delay/speed measured from the runner location, not mainland China.",
     }
