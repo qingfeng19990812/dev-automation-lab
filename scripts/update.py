@@ -941,12 +941,22 @@ def relay_verify(binary, records, alive_ids, moment, chunk_size=400,
                     urllib.request.ProxyHandler(
                         {"http": f"http://127.0.0.1:{core.mixed_port}",
                          "https": f"http://127.0.0.1:{core.mixed_port}"}))
-                try:
-                    with opener.open("https://api.ip.sb/geoip",
-                                     timeout=20) as resp:
-                        geo = json.loads(resp.read().decode())
-                except Exception:
-                    geo = {}
+                geo = {}
+                for geo_url in ("https://api.ip.sb/geoip",
+                                "http://ip-api.com/json/",
+                                "https://ipapi.co/json/",
+                                "https://ifconfig.co/json"):
+                    try:
+                        with opener.open(geo_url, timeout=20) as resp:
+                            data = json.loads(resp.read().decode())
+                        code = (data.get("country_code")
+                                or data.get("countryCode")
+                                or data.get("country_iso"))
+                        if code:
+                            geo = {"country_code": code}
+                            break
+                    except Exception:
+                        continue
                 print(f"[relay] candidate {records[cand]['clash'].get('server')}"
                       f" exit country={geo.get('country_code')}", flush=True)
                 if geo.get("country_code") == "CN":
