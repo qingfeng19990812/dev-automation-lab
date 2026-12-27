@@ -744,6 +744,8 @@ class Mihomo:
             "log-level": "error", "external-controller": "127.0.0.1:19090",
             "proxies": proxies,
             "proxy-groups": [{"name": "TEST", "type": "select",
+                              "proxies": [p["name"] for p in proxies] or ["DIRECT"]},
+                             {"name": "GLOBAL", "type": "select",
                               "proxies": [p["name"] for p in proxies] or ["DIRECT"]}],
             "rules": ["MATCH,TEST"],
         }
