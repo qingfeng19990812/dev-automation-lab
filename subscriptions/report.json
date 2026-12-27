@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-27T04:26:20+00:00",
-  "raw_candidates": 13754,
-  "parsed_candidates": 13650,
-  "unique_this_run": 7801,
-  "known_nodes": 7801,
-  "tested": 7801,
+  "generated_at": "2026-12-27T04:49:30+00:00",
+  "raw_candidates": 13692,
+  "parsed_candidates": 13586,
+  "unique_this_run": 7941,
+  "known_nodes": 7941,
+  "tested": 7941,
   "untested": 0,
   "test_coverage_percent": 100.0,
-  "alive_this_run": 2344,
+  "alive_this_run": 2376,
   "published_nodes_all_tested_this_run": true,
-  "all_nodes": 2344,
+  "all_nodes": 2376,
   "best_nodes": 150,
   "sources": [
     {
@@ -72,16 +72,16 @@
       "name": "peasoft-list",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
       "ok": true,
-      "raw": 576,
-      "parsed": 576,
+      "raw": 570,
+      "parsed": 570,
       "error": ""
     },
     {
       "name": "peasoft-meta",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
       "ok": true,
-      "raw": 542,
-      "parsed": 539,
+      "raw": 486,
+      "parsed": 481,
       "error": ""
     },
     {
