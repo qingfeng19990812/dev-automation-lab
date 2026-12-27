@@ -1150,7 +1150,8 @@ def write_outputs(records, moment, out_dir: Path, all_limit=3000, best_limit=150
     relay_ids = [nid for nid in by_region
                  if records[nid].get("relay_usable")]
     relay_all = sorted(
-        (nid for nid in eligible if records[nid].get("relay_usable")),
+        (nid for nid in eligible if records[nid].get("relay_usable")
+         and records[nid].get("relay_tested_at") == stamp),
         key=lambda nid: (REGION_TIER.get(records[nid].get("region"), 5),
                          records[nid]["latency_ms"]))
     # 3) mainland: real manual mainland three-network test results,
@@ -1196,7 +1197,7 @@ def write_outputs(records, moment, out_dir: Path, all_limit=3000, best_limit=150
         # find tier by endpoint membership
         if ep in manual:
             return f"手动验证｜{region}｜上海三网平均{manual[ep]['avg_ms']}ms｜{idx}"
-        if rec.get("relay_usable"):
+        if rec.get("relay_usable") and rec.get("relay_tested_at") == stamp:
             return f"链式验证｜{region}｜{idx}"
         return f"地区｜{region}｜{idx}"
     out_dir.mkdir(parents=True, exist_ok=True)
