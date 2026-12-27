@@ -932,7 +932,24 @@ def relay_verify(binary, records, alive_ids, moment, chunk_size=400,
     for cand in relays[:5]:
         try:
             with Mihomo(binary, records, [cand]) as core:
-                if core.delay(cand, timeout_ms=15000):
+                if not core.delay(cand, timeout_ms=15000):
+                    continue
+                # Verify the relay exit is really in mainland China;
+                # GeoIP region labels can be wrong (e.g. fan.240104.xyz
+                # labelled 中国 but behaving like Hong Kong).
+                opener = urllib.request.build_opener(
+                    urllib.request.ProxyHandler(
+                        {"http": f"http://127.0.0.1:{core.mixed_port}",
+                         "https": f"http://127.0.0.1:{core.mixed_port}"}))
+                try:
+                    with opener.open("https://api.ip.sb/geoip",
+                                     timeout=20) as resp:
+                        geo = json.loads(resp.read().decode())
+                except Exception:
+                    geo = {}
+                print(f"[relay] candidate {records[cand]['clash'].get('server')}"
+                      f" exit country={geo.get('country_code')}", flush=True)
+                if geo.get("country_code") == "CN":
                     relay_id = cand
                     break
         except RuntimeError:
@@ -1163,7 +1180,14 @@ def write_outputs(records, moment, out_dir: Path, all_limit=3000, best_limit=150
                    key=lambda nid: (REGION_TIER.get(records[nid].get("region"), 5),
                                     ASIA_FIRST.get(records[nid].get("region"), 8),
                                     records[nid]["latency_ms"]))
-    final_ids = (tier1 + tier2 + tier3)[:all_limit]
+    final_ids, _seen_ep = [], set()
+    for nid in tier1 + tier2 + tier3:
+        ep = endpoint(records[nid])
+        if ep in _seen_ep:
+            continue
+        _seen_ep.add(ep)
+        final_ids.append(nid)
+    final_ids = final_ids[:all_limit]
     tier_of = {n: 1 for n in tier1}
     tier_of.update({n: 2 for n in tier2})
     def final_name(rec, idx):
