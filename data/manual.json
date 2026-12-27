@@ -1,0 +1,177 @@
+[
+ {
+  "endpoint": "103.238.227.211:21004",
+  "avg_ms": 46,
+  "region": "香港"
+ },
+ {
+  "endpoint": "103.238.227.211:21003",
+  "avg_ms": 54,
+  "region": "香港"
+ },
+ {
+  "endpoint": "twmoon1-cdn-route.couldflare-cdn.com:1443",
+  "avg_ms": 62,
+  "region": "台湾"
+ },
+ {
+  "endpoint": "tw4-cdn-route.couldflare-cdn.com:443",
+  "avg_ms": 64,
+  "region": "台湾"
+ },
+ {
+  "endpoint": "18.182.134.122:443",
+  "avg_ms": 74,
+  "region": "日本"
+ },
+ {
+  "endpoint": "172.81.96.32:443",
+  "avg_ms": 79,
+  "region": "日本"
+ },
+ {
+  "endpoint": "202.85.53.25:443",
+  "avg_ms": 107,
+  "region": "香港"
+ },
+ {
+  "endpoint": "5t1lkef1e.szf-797q4z0thq1j-node.552213.xyz:36105",
+  "avg_ms": 122,
+  "region": "日本"
+ },
+ {
+  "endpoint": "fan.571589.xyz:443",
+  "avg_ms": 132,
+  "region": "日本"
+ },
+ {
+  "endpoint": "t9bn3x2ge.szf-797q4z0thq1j-node.552213.xyz:5105",
+  "avg_ms": 149,
+  "region": "香港"
+ },
+ {
+  "endpoint": "6qdbkyhke.szf-797q4z0thq1j-node.552213.xyz:22105",
+  "avg_ms": 181,
+  "region": "香港"
+ },
+ {
+  "endpoint": "154.26.138.248:443",
+  "avg_ms": 217,
+  "region": "新加坡"
+ },
+ {
+  "endpoint": "221.133.22.195:62000",
+  "avg_ms": 222,
+  "region": "越南"
+ },
+ {
+  "endpoint": "185.94.192.210:443",
+  "avg_ms": 223,
+  "region": "未知地区"
+ },
+ {
+  "endpoint": "213.35.126.38:443",
+  "avg_ms": 227,
+  "region": "新加坡"
+ },
+ {
+  "endpoint": "154.26.138.253:443",
+  "avg_ms": 230,
+  "region": "新加坡"
+ },
+ {
+  "endpoint": "154.26.139.27:443",
+  "avg_ms": 238,
+  "region": "新加坡"
+ },
+ {
+  "endpoint": "132.243.65.76:8443",
+  "avg_ms": 239,
+  "region": "未知地区"
+ },
+ {
+  "endpoint": "66.80.2.252:62000",
+  "avg_ms": 242,
+  "region": "新加坡"
+ },
+ {
+  "endpoint": "103.248.150.166:42000",
+  "avg_ms": 246,
+  "region": "日本"
+ },
+ {
+  "endpoint": "154.26.138.233:443",
+  "avg_ms": 247,
+  "region": "新加坡"
+ },
+ {
+  "endpoint": "185.250.38.135:443",
+  "avg_ms": 251,
+  "region": "新加坡"
+ },
+ {
+  "endpoint": "154.26.138.166:443",
+  "avg_ms": 252,
+  "region": "新加坡"
+ },
+ {
+  "endpoint": "154.26.139.23:443",
+  "avg_ms": 252,
+  "region": "新加坡"
+ },
+ {
+  "endpoint": "154.26.138.241:443",
+  "avg_ms": 263,
+  "region": "新加坡"
+ },
+ {
+  "endpoint": "45.201.36.125:62000",
+  "avg_ms": 266,
+  "region": "泰国"
+ },
+ {
+  "endpoint": "154.26.139.7:443",
+  "avg_ms": 268,
+  "region": "新加坡"
+ },
+ {
+  "endpoint": "87.84.49.245:62000",
+  "avg_ms": 268,
+  "region": "泰国"
+ },
+ {
+  "endpoint": "87.83.236.186:62000",
+  "avg_ms": 283,
+  "region": "泰国"
+ },
+ {
+  "endpoint": "157.254.25.9:19999",
+  "avg_ms": 288,
+  "region": "香港"
+ },
+ {
+  "endpoint": "157.254.25.8:1270",
+  "avg_ms": 290,
+  "region": "香港"
+ },
+ {
+  "endpoint": "38.165.231.71:9443",
+  "avg_ms": 291,
+  "region": "未知地区"
+ },
+ {
+  "endpoint": "136.176.125.6:11371",
+  "avg_ms": 297,
+  "region": "未知地区"
+ },
+ {
+  "endpoint": "149.88.99.209:9443",
+  "avg_ms": 318,
+  "region": "新加坡"
+ },
+ {
+  "endpoint": "151.246.109.158:42000",
+  "avg_ms": 328,
+  "region": "泰国"
+ }
+]
