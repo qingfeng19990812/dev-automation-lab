@@ -603,6 +603,106 @@ def score(rec: dict, moment: datetime) -> float:
     return value
 
 
+
+
+class _QuotingDumper(yaml.SafeDumper):
+    """Quote strings YAML would otherwise parse as numbers/bools, e.g.
+    REALITY short-id '08' (invalid octal to mihomo's parser)."""
+
+def _represent_str(dumper, data):
+    style = None
+    if re.fullmatch(r"[0-9][0-9a-fA-F]*", data or ""):
+        style = "'"
+    else:
+        try:
+            if not isinstance(yaml.safe_load(data), str):
+                style = "'"
+        except Exception:
+            style = "'"
+    return dumper.represent_scalar("tag:yaml.org,2002:str", data, style=style)
+
+_QuotingDumper.add_representer(str, _represent_str)
+
+def dump_yaml(data) -> str:
+    return yaml.dump(data, Dumper=_QuotingDumper, allow_unicode=True,
+                     sort_keys=False)
+
+SS_CIPHERS = {
+    "aes-128-gcm", "aes-192-gcm", "aes-256-gcm",
+    "chacha20-ietf-poly1305", "xchacha20-ietf-poly1305",
+    "2022-blake3-aes-128-gcm", "2022-blake3-aes-256-gcm",
+    "2022-blake3-chacha20-poly1305", "none",
+    "aes-128-cfb", "aes-192-cfb", "aes-256-cfb",
+    "aes-128-ctr", "aes-192-ctr", "aes-256-ctr",
+    "rc4-md5", "chacha20", "chacha20-ietf", "xchacha20",
+    "salsa20", "camellia-128-cfb", "camellia-192-cfb", "camellia-256-cfb",
+}
+SS_CIPHER_ALIASES = {"chacha20-poly1305": "chacha20-ietf-poly1305",
+                     "xchacha20-poly1305": "xchacha20-ietf-poly1305"}
+VMESS_CIPHERS = {"auto", "aes-128-gcm", "chacha20-poly1305", "none", "zero"}
+
+def sanitize_clash(clash):
+    """Return a mihomo-loadable copy, or None if the node config is invalid.
+    Public sources contain junk (base64 blobs as ss cipher, vmess cipher
+    'tls', ...); one bad proxy makes mihomo refuse the whole config."""
+    if not isinstance(clash, dict):
+        return None
+    c = copy.deepcopy(clash)
+    t = str(c.get("type") or "").lower()
+    c["type"] = t
+    server = str(c.get("server") or "").strip()
+    try:
+        port = int(c.get("port") or 0)
+    except (TypeError, ValueError):
+        return None
+    if not t or not server or not (1 <= port <= 65535):
+        return None
+    c["server"], c["port"] = server, port
+    if t == "ss":
+        cipher = str(c.get("cipher") or "").lower()
+        cipher = SS_CIPHER_ALIASES.get(cipher, cipher)
+        if cipher not in SS_CIPHERS or not c.get("password"):
+            return None
+        c["cipher"] = cipher
+        if c.get("plugin") and c["plugin"] not in ("obfs", "v2ray-plugin", "shadow-tls", "restls"):
+            c.pop("plugin", None); c.pop("plugin-opts", None)
+    elif t == "vmess":
+        cipher = str(c.get("cipher") or "auto").lower()
+        c["cipher"] = cipher if cipher in VMESS_CIPHERS else "auto"
+        if not c.get("uuid"):
+            return None
+    elif t == "vless":
+        if not c.get("uuid"):
+            return None
+        if c.get("flow") and c["flow"] not in ("xtls-rprx-vision", "xtls-rprx-vision-udp443"):
+            c.pop("flow", None)
+    elif t in ("trojan", "hysteria2", "hy2"):
+        if not c.get("password"):
+            return None
+        if t == "hy2":
+            c["type"] = "hysteria2"
+    elif t == "tuic":
+        if not (c.get("uuid") and c.get("password")):
+            return None
+    ro = c.get("reality-opts")
+    if isinstance(ro, dict):
+        pk = str(ro.get("public-key") or "")
+        sid = str(ro.get("short-id") or "")
+        try:
+            pk_ok = len(base64.urlsafe_b64decode(pk + "=" * (-len(pk) % 4))) == 32
+        except Exception:
+            pk_ok = False
+        sid_ok = (len(sid) % 2 == 0 and len(sid) <= 16
+                  and all(ch in "0123456789abcdefABCDEF" for ch in sid))
+        if not (pk_ok and sid_ok):
+            return None
+    # Drop values YAML/mihomo choke on
+    for k in list(c):
+        if c[k] is None or c[k] == "":
+            if k not in ("password",):
+                c.pop(k, None)
+    return c
+
 # --------------------------------------------------------------------------
 # mihomo real-connection testing
 # --------------------------------------------------------------------------
@@ -614,8 +714,12 @@ class Mihomo:
         self.mixed_port = 17890
         self.tmp = tempfile.TemporaryDirectory()
         proxies, self.names = [], {}
+        self.invalid_ids = []
         for nid in ids:
-            clash = copy.deepcopy(records[nid]["clash"])
+            clash = sanitize_clash(records[nid].get("clash"))
+            if clash is None:
+                self.invalid_ids.append(nid)
+                continue
             name = "node-" + nid
             clash["name"] = name
             proxies.append(clash)
@@ -629,13 +733,15 @@ class Mihomo:
             "rules": ["MATCH,TEST"],
         }
         self.config_path = Path(self.tmp.name) / "config.yaml"
-        self.config_path.write_text(yaml.safe_dump(config, allow_unicode=True))
+        self.config_path.write_text(dump_yaml(config))
         self.proc = None
 
     def __enter__(self):
+        self.log_path = Path(self.tmp.name) / "mihomo.log"
+        self._log = open(self.log_path, "wb")
         self.proc = subprocess.Popen(
             [self.binary, "-d", self.tmp.name, "-f", str(self.config_path)],
-            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            stdout=self._log, stderr=subprocess.STDOUT)
         deadline = time.time() + 30
         while time.time() < deadline:
             try:
@@ -643,7 +749,13 @@ class Mihomo:
                 return self
             except Exception:
                 if self.proc.poll() is not None:
-                    raise RuntimeError("mihomo exited during startup")
+                    tail = ""
+                    try:
+                        tail = self.log_path.read_text(errors="replace")[-2000:]
+                    except Exception:
+                        pass
+                    raise RuntimeError(
+                        "mihomo exited during startup: " + tail.strip())
                 time.sleep(0.5)
         raise RuntimeError("mihomo controller did not start")
 
@@ -730,12 +842,34 @@ def run_tests(binary, records, moment, test_limit, speed_limit,
     print(f"[test] delay-testing {len(ids)} of {len(records)} known nodes",
           flush=True)
     alive, tested_ids = [], set()
+
+    def test_chunk(chunk):
+        """Delay-test a chunk; if mihomo refuses the config, bisect to
+        isolate the bad proxies (marked failed) and test the rest, so one
+        junk node never kills the whole run."""
+        try:
+            with Mihomo(binary, records, chunk) as core:
+                valid = [n for n in chunk if n in core.names]
+                with concurrent.futures.ThreadPoolExecutor(
+                        max_workers=concurrency) as pool:
+                    results = dict(zip(valid, pool.map(core.delay, valid)))
+                for nid in core.invalid_ids:
+                    results[nid] = None
+                return results
+        except RuntimeError as exc:
+            if len(chunk) <= 1:
+                print(f"[test] isolating bad node {chunk}: {exc}", flush=True)
+                return {chunk[0]: None} if chunk else {}
+            mid = len(chunk) // 2
+            print(f"[test] chunk of {len(chunk)} refused, bisecting",
+                  flush=True)
+            merged = test_chunk(chunk[:mid])
+            merged.update(test_chunk(chunk[mid:]))
+            return merged
+
     for start in range(0, len(ids), chunk_size):
         chunk = ids[start:start + chunk_size]
-        with Mihomo(binary, records, chunk) as core:
-            with concurrent.futures.ThreadPoolExecutor(
-                    max_workers=concurrency) as pool:
-                results = dict(zip(chunk, pool.map(core.delay, chunk)))
+        results = test_chunk(chunk)
         for nid, delay in results.items():
             tested_ids.add(nid)
             rec = records[nid]
@@ -876,7 +1010,7 @@ def clash_document(records, ids, moment):
         region = rec.get("region") or "未知地区"
         counters[region] = counters.get(region, 0) + 1
         name = display_name(rec, counters[region], moment)
-        clash = copy.deepcopy(rec["clash"])
+        clash = sanitize_clash(rec["clash"]) or copy.deepcopy(rec["clash"])
         clash["name"] = name
         proxies.append(clash)
         names.append(name)
@@ -925,8 +1059,7 @@ def write_outputs(records, moment, out_dir: Path, all_limit=3000, best_limit=150
     out_dir.mkdir(parents=True, exist_ok=True)
     for label, ids in (("all", all_ids), ("best", best_ids)):
         doc = clash_document(records, ids, moment)
-        (out_dir / f"{label}.yaml").write_text(
-            yaml.safe_dump(doc, allow_unicode=True, sort_keys=False))
+        (out_dir / f"{label}.yaml").write_text(dump_yaml(doc))
         lines = link_lines(records, ids, moment)
         (out_dir / f"{label}.txt").write_text(b64encode_text("\n".join(lines)) + "\n")
         (out_dir / f"{label}-raw.txt").write_text("\n".join(lines) + "\n")

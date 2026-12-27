@@ -102,6 +102,19 @@ class ParseTests(unittest.TestCase):
         self.assertEqual(all_ids, ["passed"])
         self.assertEqual(best_ids, ["passed"])
 
+    def test_sanitize_and_yaml_quoting(self):
+        bad = {"type": "ss", "server": "x.example.com", "port": 443,
+               "cipher": "base64junk", "password": "pw"}
+        self.assertIsNone(update.sanitize_clash(bad))
+        alias = dict(bad, cipher="chacha20-poly1305")
+        self.assertEqual(update.sanitize_clash(alias)["cipher"],
+                         "chacha20-ietf-poly1305")
+        vmess = {"type": "vmess", "server": "x.example.com", "port": 443,
+                 "uuid": "u", "cipher": "tls"}
+        self.assertEqual(update.sanitize_clash(vmess)["cipher"], "auto")
+        self.assertIn("short-id: '08'",
+                      update.dump_yaml({"short-id": "08"}))
+
     def test_display_name(self):
         moment = datetime(2026, 12, 27, tzinfo=timezone.utc)
         rec = {"region": "香港", "latency_ms": 86, "speed_mbps": 42.5,
