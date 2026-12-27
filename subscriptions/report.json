@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:49:30+00:00",
+  "generated_at": "2026-12-27T05:12:57+00:00",
   "raw_candidates": 13692,
   "parsed_candidates": 13586,
   "unique_this_run": 7941,
@@ -7,9 +7,9 @@
   "tested": 7941,
   "untested": 0,
   "test_coverage_percent": 100.0,
-  "alive_this_run": 2376,
+  "alive_this_run": 2401,
   "published_nodes_all_tested_this_run": true,
-  "all_nodes": 2376,
+  "all_nodes": 2401,
   "best_nodes": 150,
   "sources": [
     {
