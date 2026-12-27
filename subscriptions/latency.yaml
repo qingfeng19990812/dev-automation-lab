@@ -4,310 +4,111 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 美国-01｜延迟11ms｜纯净度24
-  server: 185.230.230.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 美国-02｜延迟12ms｜纯净度24
-  type: ss
-  server: 66.163.122.95
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-03｜延迟13ms｜纯净度90
-  type: ss
-  server: 216.106.176.197
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-04｜延迟13ms｜纯净度62
-  type: ss
-  server: 38.107.226.140
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-05｜延迟13ms｜纯净度52
-  type: ss
-  server: 142.202.49.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-06｜延迟13ms｜纯净度24
-  server: 45.86.51.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 美国-07｜延迟13ms｜纯净度24
-  type: ss
-  server: 142.202.49.103
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-08｜延迟13ms｜纯净度24
-  type: ss
-  server: 23.154.136.86
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-09｜延迟14ms｜纯净度52
+- name: 美国-01｜延迟23ms｜纯净度52
   type: ss
   server: 142.202.49.109
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-10｜延迟14ms｜纯净度52
-  type: ss
-  server: 23.154.136.42
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-11｜延迟14ms｜纯净度24
-  type: ss
-  server: 142.202.49.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-12｜延迟14ms｜纯净度24
-  type: ss
-  server: 23.154.136.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-13｜延迟15ms｜纯净度62
-  type: ss
-  server: 38.86.135.39
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-14｜延迟15ms｜纯净度62
-  type: ss
-  server: 38.107.226.194
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-15｜延迟15ms｜纯净度62
-  type: ss
-  server: 38.107.226.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-16｜延迟15ms｜纯净度52
-  type: ss
-  server: 172.111.38.114
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-17｜延迟15ms｜纯净度52
-  type: ss
-  server: 172.111.38.241
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-18｜延迟15ms｜纯净度52
-  type: ss
-  server: 23.154.136.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-19｜延迟15ms｜纯净度52
-  type: ss
-  server: 67.220.95.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-20｜延迟15ms｜纯净度52
-  type: vless
-  server: 5.161.29.23
-  port: 443
-  udp: true
-  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.python.org
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
-    short-id: f79125b987dc2e81
-- name: 美国-21｜延迟15ms｜纯净度52
-  type: ss
-  server: 67.220.95.127
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-22｜延迟15ms｜纯净度24
-  type: ss
-  server: 185.230.230.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-23｜延迟15ms｜纯净度24
-  type: ss
+- name: 美国-02｜延迟24ms｜纯净度24
   server: 45.86.51.18
   port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-24｜延迟15ms｜纯净度24
   type: ss
-  server: 172.111.38.232
-  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-25｜延迟15ms｜纯净度24
-  type: ss
-  server: 172.111.38.237
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-26｜延迟15ms｜纯净度24
-  type: ss
-  server: 23.154.136.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-27｜延迟16ms｜纯净度62
-  type: ss
-  server: 216.106.176.112
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-28｜延迟16ms｜纯净度62
-  type: ss
-  server: 38.107.226.46
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-29｜延迟16ms｜纯净度52
-  type: ss
-  server: 142.202.49.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-30｜延迟16ms｜纯净度52
-  type: ss
-  server: 172.111.38.143
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-31｜延迟16ms｜纯净度52
-  type: ss
-  server: 23.154.136.233
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-32｜延迟16ms｜纯净度52
-  type: ss
-  server: 67.220.95.169
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-33｜延迟16ms｜纯净度24
-  type: vmess
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: raw
-- name: 美国-34｜延迟16ms｜纯净度24
-  type: vmess
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: community.fastly.steamstatic.com
-- name: 美国-35｜延迟17ms｜纯净度90
-  type: ss
-  server: 38.107.226.107
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-36｜延迟17ms｜纯净度52
-  type: ss
-  server: 23.154.136.236
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-37｜延迟17ms｜纯净度52
-  type: ss
-  server: 23.154.136.231
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-38｜延迟17ms｜纯净度24
-  type: ss
-  server: 66.163.122.94
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-39｜延迟17ms｜纯净度24
-  type: ss
-  server: 142.202.49.98
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-40｜延迟17ms｜纯净度24
-  type: ss
-  server: 172.111.38.10
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-41｜延迟17ms｜纯净度24
+- name: 美国-03｜延迟24ms｜纯净度24
   type: ss
   server: 67.220.95.227
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-42｜延迟17ms｜纯净度24
+- name: 美国-04｜延迟25ms｜纯净度24
+  type: ss
+  server: 185.230.230.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-05｜延迟25ms｜纯净度24
+  type: ss
+  server: 66.163.122.95
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-06｜延迟26ms｜纯净度90
+  type: ss
+  server: 216.106.176.239
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-07｜延迟26ms｜纯净度52
+  type: ss
+  server: 172.111.38.114
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-08｜延迟26ms｜纯净度24
+  server: 185.230.230.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 美国-09｜延迟26ms｜纯净度24
+  type: ss
+  server: 142.202.49.98
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-10｜延迟26ms｜纯净度24
+  type: ss
+  server: 172.111.38.232
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-11｜延迟26ms｜纯净度24
+  type: ss
+  server: 23.154.136.86
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-12｜延迟26ms｜纯净度24
   type: vmess
   server: 67.220.95.3
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
-  cipher: auto
+  cipher: aes-128-gcm
   udp: true
-- name: 美国-43｜延迟17ms｜纯净度24
+- name: 美国-13｜延迟27ms｜纯净度52
+  type: ss
+  server: 67.220.95.38
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-14｜延迟27ms｜纯净度52
+  type: ss
+  server: 142.202.49.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-15｜延迟27ms｜纯净度24
+  type: ss
+  server: 23.154.136.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-16｜延迟27ms｜纯净度24
   type: vmess
   server: 67.220.95.3
   port: 18000
@@ -316,34 +117,85 @@ proxies:
   cipher: auto
   udp: true
   servername: www.searchnationwidecareerchangehelperandguidancetoday.com
-- name: 美国-44｜延迟18ms｜纯净度90
+- name: 美国-17｜延迟28ms｜纯净度90
   type: ss
-  server: 216.106.176.239
+  server: 38.107.226.107
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-18｜延迟28ms｜纯净度52
+  type: ss
+  server: 67.220.95.127
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-19｜延迟28ms｜纯净度24
+  type: ss
+  server: 142.202.49.107
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-20｜延迟28ms｜纯净度24
+  type: ss
+  server: 66.163.122.94
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-21｜延迟28ms｜纯净度24
+  type: ss
+  server: 172.111.38.10
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-22｜延迟28ms｜纯净度24
+  type: vmess
+  server: 67.220.95.3
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: raw
+- name: 美国-23｜延迟29ms｜纯净度62
+  type: ss
+  server: 38.86.135.39
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - cipher: aes-256-gcm
-  name: 美国-45｜延迟18ms｜纯净度62
+  name: 美国-24｜延迟29ms｜纯净度62
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 216.106.176.112
   type: ss
-- name: 美国-46｜延迟18ms｜纯净度52
+- name: 美国-25｜延迟29ms｜纯净度62
   type: ss
-  server: 172.111.38.161
+  server: 38.107.226.140
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-47｜延迟18ms｜纯净度24
+- name: 美国-26｜延迟29ms｜纯净度52
   type: ss
-  server: 142.202.49.105
+  server: 23.154.136.231
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-48｜延迟18ms｜纯净度24
+- name: 美国-27｜延迟29ms｜纯净度24
+  type: ss
+  server: 142.202.49.103
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-28｜延迟29ms｜纯净度24
   type: vmess
   server: 67.220.95.3
   port: 18000
@@ -351,44 +203,219 @@ proxies:
   alterId: 0
   cipher: none
   udp: true
-- name: 美国-49｜延迟19ms｜纯净度90
+- name: 美国-29｜延迟29ms｜纯净度24
+  type: ss
+  server: 67.220.95.238
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-30｜延迟30ms｜纯净度90
+  type: ss
+  server: 216.106.176.197
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-31｜延迟30ms｜纯净度90
   type: ss
   server: 38.107.226.11
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-50｜延迟19ms｜纯净度62
+- name: 美国-32｜延迟30ms｜纯净度52
+  type: ss
+  server: 172.111.38.170
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-33｜延迟30ms｜纯净度52
+  type: ss
+  server: 23.154.136.42
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-34｜延迟30ms｜纯净度52
+  type: ss
+  server: 67.220.95.169
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-35｜延迟30ms｜纯净度24
+  type: ss
+  server: 45.86.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-36｜延迟30ms｜纯净度24
+  type: ss
+  server: 172.111.38.237
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-37｜延迟31ms｜纯净度62
+  type: ss
+  server: 38.107.226.194
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-38｜延迟31ms｜纯净度62
   type: ss
   server: 38.107.226.111
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-51｜延迟19ms｜纯净度52
+- name: 美国-39｜延迟31ms｜纯净度52
   type: ss
-  server: 67.220.95.38
+  server: 142.202.49.80
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-52｜延迟19ms｜纯净度52
+- name: 美国-40｜延迟31ms｜纯净度52
+  type: ss
+  server: 172.111.38.161
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-41｜延迟31ms｜纯净度24
+  type: ss
+  server: 142.202.49.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-42｜延迟31ms｜纯净度24
+  type: ss
+  server: 142.202.49.105
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-43｜延迟31ms｜纯净度24
+  type: ss
+  server: 142.202.49.94
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-44｜延迟33ms｜纯净度90
+  type: ss
+  server: 38.107.226.133
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-45｜延迟33ms｜纯净度52
   type: ss
   server: 23.154.136.113
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-53｜延迟19ms｜纯净度24
+- name: 美国-46｜延迟33ms｜纯净度24
   type: ss
-  server: 142.202.49.107
+  server: 23.154.136.104
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-54｜延迟19ms｜纯净度24
+- name: 美国-47｜延迟33ms｜纯净度24
   type: vmess
-  server: 45.86.51.6
+  server: 67.220.95.49
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: 美国-48｜延迟34ms｜纯净度62
+  port: 1270
+  server: 38.86.135.39
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 美国-49｜延迟34ms｜纯净度62
+  type: ss
+  server: 38.107.226.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-50｜延迟34ms｜纯净度62
+  type: ss
+  server: 38.107.226.17
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-51｜延迟34ms｜纯净度52
+  type: ss
+  server: 142.202.49.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-52｜延迟34ms｜纯净度52
+  type: ss
+  server: 172.111.38.241
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-53｜延迟34ms｜纯净度24
+  type: vmess
+  server: 67.220.95.3
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 美国-54｜延迟35ms｜纯净度52
+  type: ss
+  server: 23.154.136.13
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-55｜延迟35ms｜纯净度52
+  type: ss
+  server: 23.154.136.233
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-56｜延迟36ms｜纯净度52
+  type: ss
+  server: 23.154.136.236
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-57｜延迟36ms｜纯净度52
+  type: ss
+  server: 23.154.136.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-58｜延迟36ms｜纯净度24
+  type: vmess
+  server: 45.86.51.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -396,36 +423,14 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 美国-55｜延迟19ms｜纯净度24
-  type: vmess
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: aes-128-gcm
-  udp: true
-- name: 美国-56｜延迟20ms｜纯净度90
+- name: 美国-59｜延迟37ms｜纯净度62
   type: ss
-  server: 38.107.226.133
+  server: 216.106.176.112
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-57｜延迟20ms｜纯净度52
-  type: ss
-  server: 172.111.38.170
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-58｜延迟20ms｜纯净度52
-  type: ss
-  server: 23.154.136.13
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-59｜延迟21ms｜纯净度62
+- name: 美国-60｜延迟37ms｜纯净度62
   type: vmess
   server: 38.107.226.5
   port: 1270
@@ -435,81 +440,21 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 美国-60｜延迟21ms｜纯净度52
+- name: 美国-61｜延迟37ms｜纯净度52
   type: ss
-  server: 142.202.49.80
+  server: 67.220.95.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-61｜延迟21ms｜纯净度24
-  type: ss
-  server: 142.202.49.94
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-62｜延迟23ms｜纯净度24
-  type: vmess
-  server: 67.220.95.24
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: 美国-63｜延迟23ms｜纯净度24
-  type: ss
-  server: 67.220.95.238
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-64｜延迟24ms｜纯净度62
-  type: ss
-  server: 38.107.226.17
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-65｜延迟24ms｜纯净度24
-  port: 9443
-  server: 152.233.50.145
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 美国-66｜延迟24ms｜纯净度24
-  type: vless
-  server: 67.220.95.93
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 美国-67｜延迟24ms｜纯净度24
-  type: vmess
-  server: 185.230.230.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: 美国-68｜延迟25ms｜纯净度62
+- name: 美国-62｜延迟39ms｜纯净度62
   type: ss
   server: 38.86.135.113
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-69｜延迟25ms｜纯净度62
+- name: 美国-63｜延迟39ms｜纯净度62
   type: vless
   server: 38.86.135.39
   port: 52014
@@ -522,26 +467,51 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 美国-70｜延迟25ms｜纯净度62
-  type: vless
-  server: 38.86.135.90
-  port: 52014
+- name: 美国-64｜延迟39ms｜纯净度24
+  type: ss
+  server: 15.204.246.108
+  port: 8881
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+- name: 美国-65｜延迟39ms｜纯净度24
+  type: vmess
+  server: 67.220.95.24
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 美国-71｜延迟25ms｜纯净度52
-  type: hysteria2
-  server: 209.50.228.248
-  port: 2443
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  sni: ma2.freeguard.org
-- name: 美国-72｜延迟25ms｜纯净度24
+  servername: xmfhlpy.com
+- name: 美国-66｜延迟39ms｜纯净度24
+  type: vmess
+  server: 172.111.38.246
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 美国-67｜延迟39ms｜纯净度24
+  type: ss
+  server: 67.220.95.70
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-68｜延迟40ms｜纯净度24
+  type: vmess
+  server: 45.86.51.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 美国-69｜延迟40ms｜纯净度24
   type: vmess
   server: 185.230.230.8
   port: 1270
@@ -551,7 +521,61 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 美国-73｜延迟26ms｜纯净度62
+- name: 美国-70｜延迟40ms｜纯净度24
+  type: vmess
+  server: 185.230.230.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 美国-71｜延迟41ms｜纯净度52
+  type: hysteria2
+  server: 209.50.228.248
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  skip-cert-verify: false
+  sni: ma2.freeguard.org
+- name: 美国-72｜延迟41ms｜纯净度24
+  type: vmess
+  server: 40.160.12.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 美国-73｜延迟41ms｜纯净度24
+  type: vless
+  server: 47.253.226.114
+  port: 443
+  udp: true
+  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
+    short-id: ''
+- name: 美国-74｜延迟42ms｜纯净度90
+  type: ss
+  server: 38.86.135.112
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-75｜延迟42ms｜纯净度62
+  type: ss
+  server: 38.107.226.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-76｜延迟42ms｜纯净度62
   type: vless
   server: 38.86.135.168
   port: 52014
@@ -564,56 +588,35 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 美国-74｜延迟26ms｜纯净度52
+- name: 美国-77｜延迟42ms｜纯净度62
   type: vless
-  server: 100.55.118.73
+  server: 38.86.135.90
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 美国-78｜延迟42ms｜纯净度52
+  type: vless
+  server: 5.161.29.23
   port: 443
   udp: true
-  uuid: 2785c8cb-a8c9-4233-a59f-ce43cf9b3a91
+  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
+  flow: xtls-rprx-vision
   tls: true
-  servername: aws17-c3e7.ir-learn.com
+  servername: www.python.org
   client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=t2pbubf3irftgbja1x7eh2o9i52nh6mi8z19uoz5p4jo5423x8550yywrdf3yove
-    headers:
-      Host: 100.55.118.73
-- name: 美国-75｜延迟26ms｜纯净度24
+  reality-opts:
+    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
+    short-id: f79125b987dc2e81
+- name: 美国-79｜延迟42ms｜纯净度62
   type: vmess
-  server: 67.220.95.49
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: 美国-76｜延迟27ms｜纯净度62
-  type: ss
-  server: 38.107.226.39
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-77｜延迟27ms｜纯净度52
-  type: hysteria2
-  server: 209.50.228.248
-  port: 2443
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  skip-cert-verify: false
-  sni: ma2.freeguard.org
-- name: 美国-78｜延迟27ms｜纯净度52
-  type: ss
-  server: 23.154.136.167
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-79｜延迟27ms｜纯净度24
-  type: vmess
-  server: 40.160.12.168
+  server: 38.107.226.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -621,9 +624,9 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 美国-80｜延迟27ms｜纯净度24
+- name: 美国-80｜延迟43ms｜纯净度62
   type: vmess
-  server: 172.111.38.246
+  server: 38.86.135.39
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -631,23 +634,27 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 美国-81｜延迟28ms｜纯净度52
-  type: hysteria2
-  server: 51.81.87.73
-  port: 2443
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  sni: rs6.freeguard.org
-- name: 美国-82｜延迟28ms｜纯净度24
-  type: vmess
-  server: 45.86.51.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 美国-81｜延迟43ms｜纯净度52
+  type: ss
+  server: 172.111.38.143
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 美国-82｜延迟43ms｜纯净度24
+  type: vless
+  server: 142.202.49.93
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-- name: 美国-83｜延迟29ms｜纯净度62
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 美国-83｜延迟44ms｜纯净度62
   type: vmess
   server: 38.107.226.154
   port: 1270
@@ -657,7 +664,94 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 美国-84｜延迟29ms｜纯净度52
+- name: 美国-84｜延迟44ms｜纯净度62
+  type: ss
+  server: 38.107.226.46
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-85｜延迟44ms｜纯净度24
+  type: vless
+  server: 67.220.95.93
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 美国-86｜延迟45ms｜纯净度52
+  type: hysteria2
+  server: 209.50.228.248
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: ma2.freeguard.org
+- name: 美国-87｜延迟45ms｜纯净度52
+  type: hysteria2
+  server: 51.81.87.73
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: rs6.freeguard.org
+- name: 美国-88｜延迟45ms｜纯净度52
+  type: ss
+  server: 23.154.136.167
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-89｜延迟45ms｜纯净度52
+  type: ss
+  server: 142.202.48.64
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 香港-01｜延迟46ms｜纯净度90
+  type: ss
+  server: 157.254.25.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-90｜延迟46ms｜纯净度52
+  type: ss
+  server: 169.197.141.213
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-91｜延迟47ms｜纯净度62
+  type: vless
+  server: 38.86.135.143
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 美国-92｜延迟47ms｜纯净度52
+  type: ss
+  server: 38.91.101.201
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-93｜延迟47ms｜纯净度52
+  type: ss
+  server: 142.202.48.23
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-94｜延迟47ms｜纯净度52
   type: vless
   server: 100.62.176.71
   port: 443
@@ -673,335 +767,54 @@ proxies:
     path: /Cpanel/Api/Logs/key=liodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g
     headers:
       Host: 100.62.176.71
-- name: 美国-85｜延迟29ms｜纯净度24
-  type: ss
-  server: 15.204.247.244
-  port: 443
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
-  udp: true
-- name: 美国-86｜延迟30ms｜纯净度52
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  port: 2443
-  server: 51.81.87.73
-  sni: rs6.freeguard.org
-  tls: false
-  type: hysteria2
-- name: 美国-87｜延迟30ms｜纯净度52
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 美国-88｜延迟30ms｜纯净度24
-  type: ss
-  server: 67.220.95.70
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-89｜延迟31ms｜纯净度24
-  type: ss
-  server: 15.204.246.108
-  port: 8881
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- name: 美国-90｜延迟32ms｜纯净度90
-  type: ss
-  server: 66.163.123.123
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 美国-91｜延迟32ms｜纯净度62
-  port: 1270
-  server: 38.86.135.39
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 美国-92｜延迟32ms｜纯净度52
-  type: ss
-  server: 142.202.48.23
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-93｜延迟32ms｜纯净度24
-  type: ss
-  server: 38.91.101.225
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-94｜延迟33ms｜纯净度90
-  type: ss
-  server: 38.86.135.112
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-95｜延迟33ms｜纯净度52
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 美国-96｜延迟33ms｜纯净度62
-  type: vmess
-  server: 38.107.226.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: 美国-97｜延迟33ms｜纯净度24
-  type: vless
-  server: 142.202.49.93
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 美国-98｜延迟34ms｜纯净度52
-  type: ss
-  server: 38.91.101.201
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-99｜延迟34ms｜纯净度52
-  type: ss
-  server: 142.202.48.120
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-100｜延迟34ms｜纯净度52
-  type: ss
-  server: 169.197.141.213
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-101｜延迟34ms｜纯净度24
-  server: 193.151.163.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 美国-102｜延迟34ms｜纯净度24
-  server: 185.155.103.209
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 美国-103｜延迟34ms｜纯净度24
-  port: 443
-  server: 3.224.225.34
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 美国-104｜延迟34ms｜纯净度24
-  type: ss
-  server: 38.91.100.114
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-105｜延迟34ms｜纯净度24
-  type: ss
-  server: 142.202.48.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-106｜延迟34ms｜纯净度24
-  type: ss
-  server: 38.91.100.144
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 香港-01｜延迟35ms｜纯净度90
-  type: ss
-  server: 157.254.25.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-107｜延迟35ms｜纯净度90
-  type: ss
-  server: 216.152.149.172
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-108｜延迟35ms｜纯净度62
-  type: ss
-  server: 167.17.69.231
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-109｜延迟35ms｜纯净度62
-  type: ss
-  server: 38.99.82.48
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-110｜延迟35ms｜纯净度52
-  type: vless
-  server: aws26-31bb.ir-learn.com
-  port: 443
-  udp: true
-  uuid: 61d7b154-0477-475c-9a3c-bb5947ffad55
-  tls: true
-  servername: aws26-31bb.ir-learn.com
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=liodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g
-    headers:
-      Host: aws26-31bb.ir-learn.com
-- name: 美国-111｜延迟35ms｜纯净度52
-  type: ss
-  server: 142.202.48.64
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-112｜延迟35ms｜纯净度52
-  type: ss
-  server: 38.91.101.98
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-113｜延迟35ms｜纯净度52
-  type: ss
-  server: 38.91.100.35
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-114｜延迟35ms｜纯净度24
-  server: 185.155.103.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 美国-115｜延迟35ms｜纯净度24
-  type: vmess
-  server: 67.220.85.46
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: community.fastly.steamstatic.com
-- name: 美国-116｜延迟35ms｜纯净度24
-  type: ss
-  server: 38.91.101.242
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-117｜延迟36ms｜纯净度62
-  server: 188.208.48.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 美国-118｜延迟36ms｜纯净度62
-  type: vless
-  server: 38.86.135.143
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 美国-119｜延迟36ms｜纯净度24
-  type: ss
-  server: 193.151.163.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-120｜延迟36ms｜纯净度24
+- name: 美国-95｜延迟47ms｜纯净度24
   type: ss
   server: 185.155.103.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-121｜延迟36ms｜纯净度24
+- name: 美国-96｜延迟47ms｜纯净度24
+  server: 185.155.103.9
+  port: 19999
   type: ss
-  server: 169.197.141.62
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 美国-97｜延迟47ms｜纯净度24
+  port: 9443
+  server: 152.233.50.145
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 美国-98｜延迟47ms｜纯净度24
+  type: ss
+  server: 169.197.141.219
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-122｜延迟36ms｜纯净度24
-  type: ss
-  server: 38.91.100.146
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-123｜延迟36ms｜纯净度24
-  type: vmess
-  server: 67.220.85.46
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: 67.220.85.46
-- name: 美国-124｜延迟37ms｜纯净度52
-  type: ss
-  server: 142.202.48.119
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-125｜延迟37ms｜纯净度24
-  type: ss
-  server: 38.91.100.31
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-126｜延迟37ms｜纯净度24
+- name: 美国-99｜延迟47ms｜纯净度24
   type: ss
   server: 38.91.101.116
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-127｜延迟37ms｜纯净度24
+- name: 美国-100｜延迟48ms｜纯净度52
+  type: ss
+  server: 38.91.100.67
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-101｜延迟48ms｜纯净度24
+  type: ss
+  server: 169.197.141.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-102｜延迟48ms｜纯净度24
   type: vmess
   server: 67.220.85.46
   port: 18000
@@ -1009,7 +822,95 @@ proxies:
   alterId: 0
   cipher: auto
   udp: true
-- name: 美国-128｜延迟37ms｜纯净度24
+- name: 美国-103｜延迟49ms｜纯净度62
+  type: ss
+  server: 167.17.69.231
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-104｜延迟49ms｜纯净度52
+  type: ss
+  server: 142.202.48.120
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-105｜延迟49ms｜纯净度24
+  type: ss
+  server: 193.151.163.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-106｜延迟49ms｜纯净度24
+  server: 193.151.163.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 美国-107｜延迟50ms｜纯净度90
+  type: ss
+  server: 38.99.82.25
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-108｜延迟50ms｜纯净度90
+  type: ss
+  server: 216.152.149.158
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-109｜延迟50ms｜纯净度62
+  type: ss
+  server: 188.208.48.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-110｜延迟50ms｜纯净度62
+  server: 188.208.48.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 美国-111｜延迟50ms｜纯净度52
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 美国-112｜延迟50ms｜纯净度52
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  port: 2443
+  server: 51.81.87.73
+  sni: rs6.freeguard.org
+  tls: false
+  type: hysteria2
+- name: 美国-113｜延迟50ms｜纯净度52
+  type: ss
+  server: 38.91.100.21
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-114｜延迟50ms｜纯净度24
+  type: ss
+  server: 38.91.100.146
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-115｜延迟50ms｜纯净度24
+  type: ss
+  server: 38.91.100.144
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-116｜延迟50ms｜纯净度24
   type: vmess
   server: 67.220.85.46
   port: 18000
@@ -1017,163 +918,242 @@ proxies:
   alterId: 0
   cipher: none
   udp: true
-- name: 美国-129｜延迟38ms｜纯净度62
+- name: 美国-117｜延迟51ms｜纯净度90
   type: ss
-  server: 188.208.48.9
+  server: 216.152.149.172
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-130｜延迟38ms｜纯净度52
+- name: 美国-118｜延迟51ms｜纯净度24
+  port: 443
+  server: 3.224.225.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 美国-119｜延迟51ms｜纯净度24
   type: ss
-  server: 169.197.141.149
+  server: 38.91.101.242
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-131｜延迟38ms｜纯净度52
+- name: 美国-120｜延迟52ms｜纯净度90
   type: ss
-  server: 38.91.100.21
+  server: 38.99.82.78
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-132｜延迟38ms｜纯净度24
+- name: 美国-121｜延迟52ms｜纯净度52
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 美国-122｜延迟52ms｜纯净度24
   type: ss
   server: 185.155.103.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-133｜延迟38ms｜纯净度24
+- name: 美国-123｜延迟52ms｜纯净度24
   type: ss
-  server: 198.98.53.130
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: eDfN7SODQceIOmIAbtJJtK
-  udp: true
-- name: 美国-134｜延迟38ms｜纯净度24
-  type: ss
-  server: 138.197.89.234
-  port: 28960
-  cipher: chacha20-ietf-poly1305
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-  udp: true
-- name: 美国-135｜延迟38ms｜纯净度24
-  type: ss
-  server: 38.91.101.189
+  server: 38.91.100.31
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-136｜延迟38ms｜纯净度24
+- name: 美国-124｜延迟52ms｜纯净度24
   type: ss
-  server: 193.151.161.9
+  server: 169.197.141.214
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-137｜延迟39ms｜纯净度62
-  type: ss
-  server: 167.17.69.217
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-138｜延迟39ms｜纯净度62
-  type: ss
-  server: 66.163.123.120
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国-139｜延迟39ms｜纯净度24
+- name: 美国-125｜延迟52ms｜纯净度24
   type: ss
   server: 38.91.101.220
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-140｜延迟39ms｜纯净度24
+- name: 美国-126｜延迟53ms｜纯净度24
   type: ss
-  server: 38.91.100.187
+  server: 38.91.101.189
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-141｜延迟40ms｜纯净度52
-  password: ''
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
+- name: 美国-127｜延迟53ms｜纯净度24
+  type: ss
+  server: 38.91.100.42
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  x-toolall-mihomo: true
-- name: 美国-142｜延迟40ms｜纯净度52
+- name: 美国-128｜延迟54ms｜纯净度90
+  type: ss
+  server: 66.163.123.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+  mtu: 1280
+  name: 美国-129｜延迟54ms｜纯净度52
+  port: 928
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  server: 8.6.112.23
+  type: wireguard
+  udp: true
+- name: 美国-130｜延迟54ms｜纯净度52
+  type: ss
+  server: 142.202.48.119
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-131｜延迟54ms｜纯净度24
+  server: 185.155.103.209
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 美国-132｜延迟54ms｜纯净度24
+  type: ss
+  server: 142.202.48.118
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-133｜延迟54ms｜纯净度24
+  type: ss
+  server: 193.151.161.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 香港-02｜延迟56ms｜纯净度90
+  type: vmess
+  server: 157.254.25.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 美国-134｜延迟56ms｜纯净度62
+  type: ss
+  server: 66.163.123.120
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-135｜延迟56ms｜纯净度52
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-- name: 美国-143｜延迟40ms｜纯净度24
+  udp: true
+- name: 美国-136｜延迟56ms｜纯净度24
   type: ss
   server: 169.197.141.150
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-144｜延迟40ms｜纯净度24
+- name: 美国-137｜延迟56ms｜纯净度24
   type: ss
-  server: 169.197.141.57
+  server: 38.91.101.225
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-145｜延迟41ms｜纯净度52
+- name: 美国-138｜延迟57ms｜纯净度62
   type: ss
-  server: 38.91.101.183
+  server: 66.163.123.122
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-146｜延迟41ms｜纯净度24
+- name: 美国-139｜延迟57ms｜纯净度52
   type: ss
-  server: 169.197.141.219
+  server: 142.202.48.12
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国-147｜延迟41ms｜纯净度24
-  type: vless
-  server: 79.141.172.225
+- name: 美国-140｜延迟57ms｜纯净度52
+  type: ss
+  server: 38.91.100.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-141｜延迟57ms｜纯净度24
+  type: ss
+  server: 198.98.53.130
   port: 443
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
   udp: true
-  uuid: df8e499f-c469-4b96-b230-6d205b6281b7
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: -t3Ja2o76YJsoP7NGmbLo6IizdSA1cPy7DHBRNpergQ
-    short-id: '6520e95e18259743'
-- name: 香港-02｜延迟43ms｜纯净度90
-  type: vless
-  server: 157.254.25.25
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 美国-148｜延迟43ms｜纯净度90
+- name: 美国-142｜延迟57ms｜纯净度24
   type: ss
-  server: 38.99.82.78
+  server: 138.197.89.234
+  port: 28960
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+  udp: true
+- name: 美国-143｜延迟58ms｜纯净度62
+  type: ss
+  server: 38.99.82.48
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-144｜延迟58ms｜纯净度52
+  type: ss
+  server: 142.202.48.28
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-145｜延迟58ms｜纯净度52
+  type: ss
+  server: 38.91.100.35
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-146｜延迟58ms｜纯净度24
+  type: ss
+  server: 169.197.141.65
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-147｜延迟59ms｜纯净度90
+  type: ss
+  server: 216.152.149.173
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国-148｜延迟59ms｜纯净度24
+  type: ss
+  server: 169.197.141.129
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1184,309 +1164,309 @@ proxy-groups:
   proxies:
   - 自动优选
   - DIRECT
-  - 美国-01｜延迟11ms｜纯净度24
-  - 美国-02｜延迟12ms｜纯净度24
-  - 美国-03｜延迟13ms｜纯净度90
-  - 美国-04｜延迟13ms｜纯净度62
-  - 美国-05｜延迟13ms｜纯净度52
-  - 美国-06｜延迟13ms｜纯净度24
-  - 美国-07｜延迟13ms｜纯净度24
-  - 美国-08｜延迟13ms｜纯净度24
-  - 美国-09｜延迟14ms｜纯净度52
-  - 美国-10｜延迟14ms｜纯净度52
-  - 美国-11｜延迟14ms｜纯净度24
-  - 美国-12｜延迟14ms｜纯净度24
-  - 美国-13｜延迟15ms｜纯净度62
-  - 美国-14｜延迟15ms｜纯净度62
-  - 美国-15｜延迟15ms｜纯净度62
-  - 美国-16｜延迟15ms｜纯净度52
-  - 美国-17｜延迟15ms｜纯净度52
-  - 美国-18｜延迟15ms｜纯净度52
-  - 美国-19｜延迟15ms｜纯净度52
-  - 美国-20｜延迟15ms｜纯净度52
-  - 美国-21｜延迟15ms｜纯净度52
-  - 美国-22｜延迟15ms｜纯净度24
-  - 美国-23｜延迟15ms｜纯净度24
-  - 美国-24｜延迟15ms｜纯净度24
-  - 美国-25｜延迟15ms｜纯净度24
-  - 美国-26｜延迟15ms｜纯净度24
-  - 美国-27｜延迟16ms｜纯净度62
-  - 美国-28｜延迟16ms｜纯净度62
-  - 美国-29｜延迟16ms｜纯净度52
-  - 美国-30｜延迟16ms｜纯净度52
-  - 美国-31｜延迟16ms｜纯净度52
-  - 美国-32｜延迟16ms｜纯净度52
-  - 美国-33｜延迟16ms｜纯净度24
-  - 美国-34｜延迟16ms｜纯净度24
-  - 美国-35｜延迟17ms｜纯净度90
-  - 美国-36｜延迟17ms｜纯净度52
-  - 美国-37｜延迟17ms｜纯净度52
-  - 美国-38｜延迟17ms｜纯净度24
-  - 美国-39｜延迟17ms｜纯净度24
-  - 美国-40｜延迟17ms｜纯净度24
-  - 美国-41｜延迟17ms｜纯净度24
-  - 美国-42｜延迟17ms｜纯净度24
-  - 美国-43｜延迟17ms｜纯净度24
-  - 美国-44｜延迟18ms｜纯净度90
-  - 美国-45｜延迟18ms｜纯净度62
-  - 美国-46｜延迟18ms｜纯净度52
-  - 美国-47｜延迟18ms｜纯净度24
-  - 美国-48｜延迟18ms｜纯净度24
-  - 美国-49｜延迟19ms｜纯净度90
-  - 美国-50｜延迟19ms｜纯净度62
-  - 美国-51｜延迟19ms｜纯净度52
-  - 美国-52｜延迟19ms｜纯净度52
-  - 美国-53｜延迟19ms｜纯净度24
-  - 美国-54｜延迟19ms｜纯净度24
-  - 美国-55｜延迟19ms｜纯净度24
-  - 美国-56｜延迟20ms｜纯净度90
-  - 美国-57｜延迟20ms｜纯净度52
-  - 美国-58｜延迟20ms｜纯净度52
-  - 美国-59｜延迟21ms｜纯净度62
-  - 美国-60｜延迟21ms｜纯净度52
-  - 美国-61｜延迟21ms｜纯净度24
-  - 美国-62｜延迟23ms｜纯净度24
-  - 美国-63｜延迟23ms｜纯净度24
-  - 美国-64｜延迟24ms｜纯净度62
-  - 美国-65｜延迟24ms｜纯净度24
-  - 美国-66｜延迟24ms｜纯净度24
-  - 美国-67｜延迟24ms｜纯净度24
-  - 美国-68｜延迟25ms｜纯净度62
-  - 美国-69｜延迟25ms｜纯净度62
-  - 美国-70｜延迟25ms｜纯净度62
-  - 美国-71｜延迟25ms｜纯净度52
-  - 美国-72｜延迟25ms｜纯净度24
-  - 美国-73｜延迟26ms｜纯净度62
-  - 美国-74｜延迟26ms｜纯净度52
-  - 美国-75｜延迟26ms｜纯净度24
-  - 美国-76｜延迟27ms｜纯净度62
-  - 美国-77｜延迟27ms｜纯净度52
-  - 美国-78｜延迟27ms｜纯净度52
-  - 美国-79｜延迟27ms｜纯净度24
-  - 美国-80｜延迟27ms｜纯净度24
-  - 美国-81｜延迟28ms｜纯净度52
-  - 美国-82｜延迟28ms｜纯净度24
-  - 美国-83｜延迟29ms｜纯净度62
-  - 美国-84｜延迟29ms｜纯净度52
-  - 美国-85｜延迟29ms｜纯净度24
-  - 美国-86｜延迟30ms｜纯净度52
-  - 美国-87｜延迟30ms｜纯净度52
-  - 美国-88｜延迟30ms｜纯净度24
-  - 美国-89｜延迟31ms｜纯净度24
-  - 美国-90｜延迟32ms｜纯净度90
-  - 美国-91｜延迟32ms｜纯净度62
-  - 美国-92｜延迟32ms｜纯净度52
-  - 美国-93｜延迟32ms｜纯净度24
-  - 美国-94｜延迟33ms｜纯净度90
-  - 美国-95｜延迟33ms｜纯净度52
-  - 美国-96｜延迟33ms｜纯净度62
-  - 美国-97｜延迟33ms｜纯净度24
-  - 美国-98｜延迟34ms｜纯净度52
-  - 美国-99｜延迟34ms｜纯净度52
-  - 美国-100｜延迟34ms｜纯净度52
-  - 美国-101｜延迟34ms｜纯净度24
-  - 美国-102｜延迟34ms｜纯净度24
-  - 美国-103｜延迟34ms｜纯净度24
-  - 美国-104｜延迟34ms｜纯净度24
-  - 美国-105｜延迟34ms｜纯净度24
-  - 美国-106｜延迟34ms｜纯净度24
-  - 香港-01｜延迟35ms｜纯净度90
-  - 美国-107｜延迟35ms｜纯净度90
-  - 美国-108｜延迟35ms｜纯净度62
-  - 美国-109｜延迟35ms｜纯净度62
-  - 美国-110｜延迟35ms｜纯净度52
-  - 美国-111｜延迟35ms｜纯净度52
-  - 美国-112｜延迟35ms｜纯净度52
-  - 美国-113｜延迟35ms｜纯净度52
-  - 美国-114｜延迟35ms｜纯净度24
-  - 美国-115｜延迟35ms｜纯净度24
-  - 美国-116｜延迟35ms｜纯净度24
-  - 美国-117｜延迟36ms｜纯净度62
-  - 美国-118｜延迟36ms｜纯净度62
-  - 美国-119｜延迟36ms｜纯净度24
-  - 美国-120｜延迟36ms｜纯净度24
-  - 美国-121｜延迟36ms｜纯净度24
-  - 美国-122｜延迟36ms｜纯净度24
-  - 美国-123｜延迟36ms｜纯净度24
-  - 美国-124｜延迟37ms｜纯净度52
-  - 美国-125｜延迟37ms｜纯净度24
-  - 美国-126｜延迟37ms｜纯净度24
-  - 美国-127｜延迟37ms｜纯净度24
-  - 美国-128｜延迟37ms｜纯净度24
-  - 美国-129｜延迟38ms｜纯净度62
-  - 美国-130｜延迟38ms｜纯净度52
-  - 美国-131｜延迟38ms｜纯净度52
-  - 美国-132｜延迟38ms｜纯净度24
-  - 美国-133｜延迟38ms｜纯净度24
-  - 美国-134｜延迟38ms｜纯净度24
-  - 美国-135｜延迟38ms｜纯净度24
-  - 美国-136｜延迟38ms｜纯净度24
-  - 美国-137｜延迟39ms｜纯净度62
-  - 美国-138｜延迟39ms｜纯净度62
-  - 美国-139｜延迟39ms｜纯净度24
-  - 美国-140｜延迟39ms｜纯净度24
-  - 美国-141｜延迟40ms｜纯净度52
-  - 美国-142｜延迟40ms｜纯净度52
-  - 美国-143｜延迟40ms｜纯净度24
-  - 美国-144｜延迟40ms｜纯净度24
-  - 美国-145｜延迟41ms｜纯净度52
-  - 美国-146｜延迟41ms｜纯净度24
-  - 美国-147｜延迟41ms｜纯净度24
-  - 香港-02｜延迟43ms｜纯净度90
-  - 美国-148｜延迟43ms｜纯净度90
+  - 美国-01｜延迟23ms｜纯净度52
+  - 美国-02｜延迟24ms｜纯净度24
+  - 美国-03｜延迟24ms｜纯净度24
+  - 美国-04｜延迟25ms｜纯净度24
+  - 美国-05｜延迟25ms｜纯净度24
+  - 美国-06｜延迟26ms｜纯净度90
+  - 美国-07｜延迟26ms｜纯净度52
+  - 美国-08｜延迟26ms｜纯净度24
+  - 美国-09｜延迟26ms｜纯净度24
+  - 美国-10｜延迟26ms｜纯净度24
+  - 美国-11｜延迟26ms｜纯净度24
+  - 美国-12｜延迟26ms｜纯净度24
+  - 美国-13｜延迟27ms｜纯净度52
+  - 美国-14｜延迟27ms｜纯净度52
+  - 美国-15｜延迟27ms｜纯净度24
+  - 美国-16｜延迟27ms｜纯净度24
+  - 美国-17｜延迟28ms｜纯净度90
+  - 美国-18｜延迟28ms｜纯净度52
+  - 美国-19｜延迟28ms｜纯净度24
+  - 美国-20｜延迟28ms｜纯净度24
+  - 美国-21｜延迟28ms｜纯净度24
+  - 美国-22｜延迟28ms｜纯净度24
+  - 美国-23｜延迟29ms｜纯净度62
+  - 美国-24｜延迟29ms｜纯净度62
+  - 美国-25｜延迟29ms｜纯净度62
+  - 美国-26｜延迟29ms｜纯净度52
+  - 美国-27｜延迟29ms｜纯净度24
+  - 美国-28｜延迟29ms｜纯净度24
+  - 美国-29｜延迟29ms｜纯净度24
+  - 美国-30｜延迟30ms｜纯净度90
+  - 美国-31｜延迟30ms｜纯净度90
+  - 美国-32｜延迟30ms｜纯净度52
+  - 美国-33｜延迟30ms｜纯净度52
+  - 美国-34｜延迟30ms｜纯净度52
+  - 美国-35｜延迟30ms｜纯净度24
+  - 美国-36｜延迟30ms｜纯净度24
+  - 美国-37｜延迟31ms｜纯净度62
+  - 美国-38｜延迟31ms｜纯净度62
+  - 美国-39｜延迟31ms｜纯净度52
+  - 美国-40｜延迟31ms｜纯净度52
+  - 美国-41｜延迟31ms｜纯净度24
+  - 美国-42｜延迟31ms｜纯净度24
+  - 美国-43｜延迟31ms｜纯净度24
+  - 美国-44｜延迟33ms｜纯净度90
+  - 美国-45｜延迟33ms｜纯净度52
+  - 美国-46｜延迟33ms｜纯净度24
+  - 美国-47｜延迟33ms｜纯净度24
+  - 美国-48｜延迟34ms｜纯净度62
+  - 美国-49｜延迟34ms｜纯净度62
+  - 美国-50｜延迟34ms｜纯净度62
+  - 美国-51｜延迟34ms｜纯净度52
+  - 美国-52｜延迟34ms｜纯净度52
+  - 美国-53｜延迟34ms｜纯净度24
+  - 美国-54｜延迟35ms｜纯净度52
+  - 美国-55｜延迟35ms｜纯净度52
+  - 美国-56｜延迟36ms｜纯净度52
+  - 美国-57｜延迟36ms｜纯净度52
+  - 美国-58｜延迟36ms｜纯净度24
+  - 美国-59｜延迟37ms｜纯净度62
+  - 美国-60｜延迟37ms｜纯净度62
+  - 美国-61｜延迟37ms｜纯净度52
+  - 美国-62｜延迟39ms｜纯净度62
+  - 美国-63｜延迟39ms｜纯净度62
+  - 美国-64｜延迟39ms｜纯净度24
+  - 美国-65｜延迟39ms｜纯净度24
+  - 美国-66｜延迟39ms｜纯净度24
+  - 美国-67｜延迟39ms｜纯净度24
+  - 美国-68｜延迟40ms｜纯净度24
+  - 美国-69｜延迟40ms｜纯净度24
+  - 美国-70｜延迟40ms｜纯净度24
+  - 美国-71｜延迟41ms｜纯净度52
+  - 美国-72｜延迟41ms｜纯净度24
+  - 美国-73｜延迟41ms｜纯净度24
+  - 美国-74｜延迟42ms｜纯净度90
+  - 美国-75｜延迟42ms｜纯净度62
+  - 美国-76｜延迟42ms｜纯净度62
+  - 美国-77｜延迟42ms｜纯净度62
+  - 美国-78｜延迟42ms｜纯净度52
+  - 美国-79｜延迟42ms｜纯净度62
+  - 美国-80｜延迟43ms｜纯净度62
+  - 美国-81｜延迟43ms｜纯净度52
+  - 美国-82｜延迟43ms｜纯净度24
+  - 美国-83｜延迟44ms｜纯净度62
+  - 美国-84｜延迟44ms｜纯净度62
+  - 美国-85｜延迟44ms｜纯净度24
+  - 美国-86｜延迟45ms｜纯净度52
+  - 美国-87｜延迟45ms｜纯净度52
+  - 美国-88｜延迟45ms｜纯净度52
+  - 美国-89｜延迟45ms｜纯净度52
+  - 香港-01｜延迟46ms｜纯净度90
+  - 美国-90｜延迟46ms｜纯净度52
+  - 美国-91｜延迟47ms｜纯净度62
+  - 美国-92｜延迟47ms｜纯净度52
+  - 美国-93｜延迟47ms｜纯净度52
+  - 美国-94｜延迟47ms｜纯净度52
+  - 美国-95｜延迟47ms｜纯净度24
+  - 美国-96｜延迟47ms｜纯净度24
+  - 美国-97｜延迟47ms｜纯净度24
+  - 美国-98｜延迟47ms｜纯净度24
+  - 美国-99｜延迟47ms｜纯净度24
+  - 美国-100｜延迟48ms｜纯净度52
+  - 美国-101｜延迟48ms｜纯净度24
+  - 美国-102｜延迟48ms｜纯净度24
+  - 美国-103｜延迟49ms｜纯净度62
+  - 美国-104｜延迟49ms｜纯净度52
+  - 美国-105｜延迟49ms｜纯净度24
+  - 美国-106｜延迟49ms｜纯净度24
+  - 美国-107｜延迟50ms｜纯净度90
+  - 美国-108｜延迟50ms｜纯净度90
+  - 美国-109｜延迟50ms｜纯净度62
+  - 美国-110｜延迟50ms｜纯净度62
+  - 美国-111｜延迟50ms｜纯净度52
+  - 美国-112｜延迟50ms｜纯净度52
+  - 美国-113｜延迟50ms｜纯净度52
+  - 美国-114｜延迟50ms｜纯净度24
+  - 美国-115｜延迟50ms｜纯净度24
+  - 美国-116｜延迟50ms｜纯净度24
+  - 美国-117｜延迟51ms｜纯净度90
+  - 美国-118｜延迟51ms｜纯净度24
+  - 美国-119｜延迟51ms｜纯净度24
+  - 美国-120｜延迟52ms｜纯净度90
+  - 美国-121｜延迟52ms｜纯净度52
+  - 美国-122｜延迟52ms｜纯净度24
+  - 美国-123｜延迟52ms｜纯净度24
+  - 美国-124｜延迟52ms｜纯净度24
+  - 美国-125｜延迟52ms｜纯净度24
+  - 美国-126｜延迟53ms｜纯净度24
+  - 美国-127｜延迟53ms｜纯净度24
+  - 美国-128｜延迟54ms｜纯净度90
+  - 美国-129｜延迟54ms｜纯净度52
+  - 美国-130｜延迟54ms｜纯净度52
+  - 美国-131｜延迟54ms｜纯净度24
+  - 美国-132｜延迟54ms｜纯净度24
+  - 美国-133｜延迟54ms｜纯净度24
+  - 香港-02｜延迟56ms｜纯净度90
+  - 美国-134｜延迟56ms｜纯净度62
+  - 美国-135｜延迟56ms｜纯净度52
+  - 美国-136｜延迟56ms｜纯净度24
+  - 美国-137｜延迟56ms｜纯净度24
+  - 美国-138｜延迟57ms｜纯净度62
+  - 美国-139｜延迟57ms｜纯净度52
+  - 美国-140｜延迟57ms｜纯净度52
+  - 美国-141｜延迟57ms｜纯净度24
+  - 美国-142｜延迟57ms｜纯净度24
+  - 美国-143｜延迟58ms｜纯净度62
+  - 美国-144｜延迟58ms｜纯净度52
+  - 美国-145｜延迟58ms｜纯净度52
+  - 美国-146｜延迟58ms｜纯净度24
+  - 美国-147｜延迟59ms｜纯净度90
+  - 美国-148｜延迟59ms｜纯净度24
 - name: 自动优选
   type: url-test
   proxies:
-  - 美国-01｜延迟11ms｜纯净度24
-  - 美国-02｜延迟12ms｜纯净度24
-  - 美国-03｜延迟13ms｜纯净度90
-  - 美国-04｜延迟13ms｜纯净度62
-  - 美国-05｜延迟13ms｜纯净度52
-  - 美国-06｜延迟13ms｜纯净度24
-  - 美国-07｜延迟13ms｜纯净度24
-  - 美国-08｜延迟13ms｜纯净度24
-  - 美国-09｜延迟14ms｜纯净度52
-  - 美国-10｜延迟14ms｜纯净度52
-  - 美国-11｜延迟14ms｜纯净度24
-  - 美国-12｜延迟14ms｜纯净度24
-  - 美国-13｜延迟15ms｜纯净度62
-  - 美国-14｜延迟15ms｜纯净度62
-  - 美国-15｜延迟15ms｜纯净度62
-  - 美国-16｜延迟15ms｜纯净度52
-  - 美国-17｜延迟15ms｜纯净度52
-  - 美国-18｜延迟15ms｜纯净度52
-  - 美国-19｜延迟15ms｜纯净度52
-  - 美国-20｜延迟15ms｜纯净度52
-  - 美国-21｜延迟15ms｜纯净度52
-  - 美国-22｜延迟15ms｜纯净度24
-  - 美国-23｜延迟15ms｜纯净度24
-  - 美国-24｜延迟15ms｜纯净度24
-  - 美国-25｜延迟15ms｜纯净度24
-  - 美国-26｜延迟15ms｜纯净度24
-  - 美国-27｜延迟16ms｜纯净度62
-  - 美国-28｜延迟16ms｜纯净度62
-  - 美国-29｜延迟16ms｜纯净度52
-  - 美国-30｜延迟16ms｜纯净度52
-  - 美国-31｜延迟16ms｜纯净度52
-  - 美国-32｜延迟16ms｜纯净度52
-  - 美国-33｜延迟16ms｜纯净度24
-  - 美国-34｜延迟16ms｜纯净度24
-  - 美国-35｜延迟17ms｜纯净度90
-  - 美国-36｜延迟17ms｜纯净度52
-  - 美国-37｜延迟17ms｜纯净度52
-  - 美国-38｜延迟17ms｜纯净度24
-  - 美国-39｜延迟17ms｜纯净度24
-  - 美国-40｜延迟17ms｜纯净度24
-  - 美国-41｜延迟17ms｜纯净度24
-  - 美国-42｜延迟17ms｜纯净度24
-  - 美国-43｜延迟17ms｜纯净度24
-  - 美国-44｜延迟18ms｜纯净度90
-  - 美国-45｜延迟18ms｜纯净度62
-  - 美国-46｜延迟18ms｜纯净度52
-  - 美国-47｜延迟18ms｜纯净度24
-  - 美国-48｜延迟18ms｜纯净度24
-  - 美国-49｜延迟19ms｜纯净度90
-  - 美国-50｜延迟19ms｜纯净度62
-  - 美国-51｜延迟19ms｜纯净度52
-  - 美国-52｜延迟19ms｜纯净度52
-  - 美国-53｜延迟19ms｜纯净度24
-  - 美国-54｜延迟19ms｜纯净度24
-  - 美国-55｜延迟19ms｜纯净度24
-  - 美国-56｜延迟20ms｜纯净度90
-  - 美国-57｜延迟20ms｜纯净度52
-  - 美国-58｜延迟20ms｜纯净度52
-  - 美国-59｜延迟21ms｜纯净度62
-  - 美国-60｜延迟21ms｜纯净度52
-  - 美国-61｜延迟21ms｜纯净度24
-  - 美国-62｜延迟23ms｜纯净度24
-  - 美国-63｜延迟23ms｜纯净度24
-  - 美国-64｜延迟24ms｜纯净度62
-  - 美国-65｜延迟24ms｜纯净度24
-  - 美国-66｜延迟24ms｜纯净度24
-  - 美国-67｜延迟24ms｜纯净度24
-  - 美国-68｜延迟25ms｜纯净度62
-  - 美国-69｜延迟25ms｜纯净度62
-  - 美国-70｜延迟25ms｜纯净度62
-  - 美国-71｜延迟25ms｜纯净度52
-  - 美国-72｜延迟25ms｜纯净度24
-  - 美国-73｜延迟26ms｜纯净度62
-  - 美国-74｜延迟26ms｜纯净度52
-  - 美国-75｜延迟26ms｜纯净度24
-  - 美国-76｜延迟27ms｜纯净度62
-  - 美国-77｜延迟27ms｜纯净度52
-  - 美国-78｜延迟27ms｜纯净度52
-  - 美国-79｜延迟27ms｜纯净度24
-  - 美国-80｜延迟27ms｜纯净度24
-  - 美国-81｜延迟28ms｜纯净度52
-  - 美国-82｜延迟28ms｜纯净度24
-  - 美国-83｜延迟29ms｜纯净度62
-  - 美国-84｜延迟29ms｜纯净度52
-  - 美国-85｜延迟29ms｜纯净度24
-  - 美国-86｜延迟30ms｜纯净度52
-  - 美国-87｜延迟30ms｜纯净度52
-  - 美国-88｜延迟30ms｜纯净度24
-  - 美国-89｜延迟31ms｜纯净度24
-  - 美国-90｜延迟32ms｜纯净度90
-  - 美国-91｜延迟32ms｜纯净度62
-  - 美国-92｜延迟32ms｜纯净度52
-  - 美国-93｜延迟32ms｜纯净度24
-  - 美国-94｜延迟33ms｜纯净度90
-  - 美国-95｜延迟33ms｜纯净度52
-  - 美国-96｜延迟33ms｜纯净度62
-  - 美国-97｜延迟33ms｜纯净度24
-  - 美国-98｜延迟34ms｜纯净度52
-  - 美国-99｜延迟34ms｜纯净度52
-  - 美国-100｜延迟34ms｜纯净度52
-  - 美国-101｜延迟34ms｜纯净度24
-  - 美国-102｜延迟34ms｜纯净度24
-  - 美国-103｜延迟34ms｜纯净度24
-  - 美国-104｜延迟34ms｜纯净度24
-  - 美国-105｜延迟34ms｜纯净度24
-  - 美国-106｜延迟34ms｜纯净度24
-  - 香港-01｜延迟35ms｜纯净度90
-  - 美国-107｜延迟35ms｜纯净度90
-  - 美国-108｜延迟35ms｜纯净度62
-  - 美国-109｜延迟35ms｜纯净度62
-  - 美国-110｜延迟35ms｜纯净度52
-  - 美国-111｜延迟35ms｜纯净度52
-  - 美国-112｜延迟35ms｜纯净度52
-  - 美国-113｜延迟35ms｜纯净度52
-  - 美国-114｜延迟35ms｜纯净度24
-  - 美国-115｜延迟35ms｜纯净度24
-  - 美国-116｜延迟35ms｜纯净度24
-  - 美国-117｜延迟36ms｜纯净度62
-  - 美国-118｜延迟36ms｜纯净度62
-  - 美国-119｜延迟36ms｜纯净度24
-  - 美国-120｜延迟36ms｜纯净度24
-  - 美国-121｜延迟36ms｜纯净度24
-  - 美国-122｜延迟36ms｜纯净度24
-  - 美国-123｜延迟36ms｜纯净度24
-  - 美国-124｜延迟37ms｜纯净度52
-  - 美国-125｜延迟37ms｜纯净度24
-  - 美国-126｜延迟37ms｜纯净度24
-  - 美国-127｜延迟37ms｜纯净度24
-  - 美国-128｜延迟37ms｜纯净度24
-  - 美国-129｜延迟38ms｜纯净度62
-  - 美国-130｜延迟38ms｜纯净度52
-  - 美国-131｜延迟38ms｜纯净度52
-  - 美国-132｜延迟38ms｜纯净度24
-  - 美国-133｜延迟38ms｜纯净度24
-  - 美国-134｜延迟38ms｜纯净度24
-  - 美国-135｜延迟38ms｜纯净度24
-  - 美国-136｜延迟38ms｜纯净度24
-  - 美国-137｜延迟39ms｜纯净度62
-  - 美国-138｜延迟39ms｜纯净度62
-  - 美国-139｜延迟39ms｜纯净度24
-  - 美国-140｜延迟39ms｜纯净度24
-  - 美国-141｜延迟40ms｜纯净度52
-  - 美国-142｜延迟40ms｜纯净度52
-  - 美国-143｜延迟40ms｜纯净度24
-  - 美国-144｜延迟40ms｜纯净度24
-  - 美国-145｜延迟41ms｜纯净度52
-  - 美国-146｜延迟41ms｜纯净度24
-  - 美国-147｜延迟41ms｜纯净度24
-  - 香港-02｜延迟43ms｜纯净度90
-  - 美国-148｜延迟43ms｜纯净度90
+  - 美国-01｜延迟23ms｜纯净度52
+  - 美国-02｜延迟24ms｜纯净度24
+  - 美国-03｜延迟24ms｜纯净度24
+  - 美国-04｜延迟25ms｜纯净度24
+  - 美国-05｜延迟25ms｜纯净度24
+  - 美国-06｜延迟26ms｜纯净度90
+  - 美国-07｜延迟26ms｜纯净度52
+  - 美国-08｜延迟26ms｜纯净度24
+  - 美国-09｜延迟26ms｜纯净度24
+  - 美国-10｜延迟26ms｜纯净度24
+  - 美国-11｜延迟26ms｜纯净度24
+  - 美国-12｜延迟26ms｜纯净度24
+  - 美国-13｜延迟27ms｜纯净度52
+  - 美国-14｜延迟27ms｜纯净度52
+  - 美国-15｜延迟27ms｜纯净度24
+  - 美国-16｜延迟27ms｜纯净度24
+  - 美国-17｜延迟28ms｜纯净度90
+  - 美国-18｜延迟28ms｜纯净度52
+  - 美国-19｜延迟28ms｜纯净度24
+  - 美国-20｜延迟28ms｜纯净度24
+  - 美国-21｜延迟28ms｜纯净度24
+  - 美国-22｜延迟28ms｜纯净度24
+  - 美国-23｜延迟29ms｜纯净度62
+  - 美国-24｜延迟29ms｜纯净度62
+  - 美国-25｜延迟29ms｜纯净度62
+  - 美国-26｜延迟29ms｜纯净度52
+  - 美国-27｜延迟29ms｜纯净度24
+  - 美国-28｜延迟29ms｜纯净度24
+  - 美国-29｜延迟29ms｜纯净度24
+  - 美国-30｜延迟30ms｜纯净度90
+  - 美国-31｜延迟30ms｜纯净度90
+  - 美国-32｜延迟30ms｜纯净度52
+  - 美国-33｜延迟30ms｜纯净度52
+  - 美国-34｜延迟30ms｜纯净度52
+  - 美国-35｜延迟30ms｜纯净度24
+  - 美国-36｜延迟30ms｜纯净度24
+  - 美国-37｜延迟31ms｜纯净度62
+  - 美国-38｜延迟31ms｜纯净度62
+  - 美国-39｜延迟31ms｜纯净度52
+  - 美国-40｜延迟31ms｜纯净度52
+  - 美国-41｜延迟31ms｜纯净度24
+  - 美国-42｜延迟31ms｜纯净度24
+  - 美国-43｜延迟31ms｜纯净度24
+  - 美国-44｜延迟33ms｜纯净度90
+  - 美国-45｜延迟33ms｜纯净度52
+  - 美国-46｜延迟33ms｜纯净度24
+  - 美国-47｜延迟33ms｜纯净度24
+  - 美国-48｜延迟34ms｜纯净度62
+  - 美国-49｜延迟34ms｜纯净度62
+  - 美国-50｜延迟34ms｜纯净度62
+  - 美国-51｜延迟34ms｜纯净度52
+  - 美国-52｜延迟34ms｜纯净度52
+  - 美国-53｜延迟34ms｜纯净度24
+  - 美国-54｜延迟35ms｜纯净度52
+  - 美国-55｜延迟35ms｜纯净度52
+  - 美国-56｜延迟36ms｜纯净度52
+  - 美国-57｜延迟36ms｜纯净度52
+  - 美国-58｜延迟36ms｜纯净度24
+  - 美国-59｜延迟37ms｜纯净度62
+  - 美国-60｜延迟37ms｜纯净度62
+  - 美国-61｜延迟37ms｜纯净度52
+  - 美国-62｜延迟39ms｜纯净度62
+  - 美国-63｜延迟39ms｜纯净度62
+  - 美国-64｜延迟39ms｜纯净度24
+  - 美国-65｜延迟39ms｜纯净度24
+  - 美国-66｜延迟39ms｜纯净度24
+  - 美国-67｜延迟39ms｜纯净度24
+  - 美国-68｜延迟40ms｜纯净度24
+  - 美国-69｜延迟40ms｜纯净度24
+  - 美国-70｜延迟40ms｜纯净度24
+  - 美国-71｜延迟41ms｜纯净度52
+  - 美国-72｜延迟41ms｜纯净度24
+  - 美国-73｜延迟41ms｜纯净度24
+  - 美国-74｜延迟42ms｜纯净度90
+  - 美国-75｜延迟42ms｜纯净度62
+  - 美国-76｜延迟42ms｜纯净度62
+  - 美国-77｜延迟42ms｜纯净度62
+  - 美国-78｜延迟42ms｜纯净度52
+  - 美国-79｜延迟42ms｜纯净度62
+  - 美国-80｜延迟43ms｜纯净度62
+  - 美国-81｜延迟43ms｜纯净度52
+  - 美国-82｜延迟43ms｜纯净度24
+  - 美国-83｜延迟44ms｜纯净度62
+  - 美国-84｜延迟44ms｜纯净度62
+  - 美国-85｜延迟44ms｜纯净度24
+  - 美国-86｜延迟45ms｜纯净度52
+  - 美国-87｜延迟45ms｜纯净度52
+  - 美国-88｜延迟45ms｜纯净度52
+  - 美国-89｜延迟45ms｜纯净度52
+  - 香港-01｜延迟46ms｜纯净度90
+  - 美国-90｜延迟46ms｜纯净度52
+  - 美国-91｜延迟47ms｜纯净度62
+  - 美国-92｜延迟47ms｜纯净度52
+  - 美国-93｜延迟47ms｜纯净度52
+  - 美国-94｜延迟47ms｜纯净度52
+  - 美国-95｜延迟47ms｜纯净度24
+  - 美国-96｜延迟47ms｜纯净度24
+  - 美国-97｜延迟47ms｜纯净度24
+  - 美国-98｜延迟47ms｜纯净度24
+  - 美国-99｜延迟47ms｜纯净度24
+  - 美国-100｜延迟48ms｜纯净度52
+  - 美国-101｜延迟48ms｜纯净度24
+  - 美国-102｜延迟48ms｜纯净度24
+  - 美国-103｜延迟49ms｜纯净度62
+  - 美国-104｜延迟49ms｜纯净度52
+  - 美国-105｜延迟49ms｜纯净度24
+  - 美国-106｜延迟49ms｜纯净度24
+  - 美国-107｜延迟50ms｜纯净度90
+  - 美国-108｜延迟50ms｜纯净度90
+  - 美国-109｜延迟50ms｜纯净度62
+  - 美国-110｜延迟50ms｜纯净度62
+  - 美国-111｜延迟50ms｜纯净度52
+  - 美国-112｜延迟50ms｜纯净度52
+  - 美国-113｜延迟50ms｜纯净度52
+  - 美国-114｜延迟50ms｜纯净度24
+  - 美国-115｜延迟50ms｜纯净度24
+  - 美国-116｜延迟50ms｜纯净度24
+  - 美国-117｜延迟51ms｜纯净度90
+  - 美国-118｜延迟51ms｜纯净度24
+  - 美国-119｜延迟51ms｜纯净度24
+  - 美国-120｜延迟52ms｜纯净度90
+  - 美国-121｜延迟52ms｜纯净度52
+  - 美国-122｜延迟52ms｜纯净度24
+  - 美国-123｜延迟52ms｜纯净度24
+  - 美国-124｜延迟52ms｜纯净度24
+  - 美国-125｜延迟52ms｜纯净度24
+  - 美国-126｜延迟53ms｜纯净度24
+  - 美国-127｜延迟53ms｜纯净度24
+  - 美国-128｜延迟54ms｜纯净度90
+  - 美国-129｜延迟54ms｜纯净度52
+  - 美国-130｜延迟54ms｜纯净度52
+  - 美国-131｜延迟54ms｜纯净度24
+  - 美国-132｜延迟54ms｜纯净度24
+  - 美国-133｜延迟54ms｜纯净度24
+  - 香港-02｜延迟56ms｜纯净度90
+  - 美国-134｜延迟56ms｜纯净度62
+  - 美国-135｜延迟56ms｜纯净度52
+  - 美国-136｜延迟56ms｜纯净度24
+  - 美国-137｜延迟56ms｜纯净度24
+  - 美国-138｜延迟57ms｜纯净度62
+  - 美国-139｜延迟57ms｜纯净度52
+  - 美国-140｜延迟57ms｜纯净度52
+  - 美国-141｜延迟57ms｜纯净度24
+  - 美国-142｜延迟57ms｜纯净度24
+  - 美国-143｜延迟58ms｜纯净度62
+  - 美国-144｜延迟58ms｜纯净度52
+  - 美国-145｜延迟58ms｜纯净度52
+  - 美国-146｜延迟58ms｜纯净度24
+  - 美国-147｜延迟59ms｜纯净度90
+  - 美国-148｜延迟59ms｜纯净度24
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
