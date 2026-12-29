@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-29T12:42:44+00:00",
-  "raw_candidates": 14196,
-  "parsed_candidates": 14013,
-  "unique_this_run": 7887,
-  "known_nodes": 11533,
-  "tested": 11533,
+  "generated_at": "2026-12-29T21:16:13+00:00",
+  "raw_candidates": 14060,
+  "parsed_candidates": 13904,
+  "unique_this_run": 7942,
+  "known_nodes": 11747,
+  "tested": 11747,
   "untested": 0,
   "test_coverage_percent": 100.0,
-  "alive_this_run": 3349,
+  "alive_this_run": 3502,
   "published_nodes_all_tested_this_run": true,
   "all_nodes": 3000,
   "best_nodes": 150,
-  "relay_verified_usable": 443,
+  "relay_verified_usable": 381,
   "relay_server": "120.48.133.162",
   "sources": [
     {
       "name": "passionsu-cn-yaml",
       "url": "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/cn.yaml",
       "ok": true,
-      "raw": 118,
-      "parsed": 117,
+      "raw": 112,
+      "parsed": 111,
       "error": ""
     },
     {
       "name": "passionsu-cn-txt",
       "url": "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/v2ray/cn.txt",
       "ok": true,
-      "raw": 24,
-      "parsed": 24,
+      "raw": 9,
+      "parsed": 9,
       "error": ""
     },
     {
@@ -74,16 +74,16 @@
       "name": "peasoft-list",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
       "ok": true,
-      "raw": 604,
-      "parsed": 604,
+      "raw": 555,
+      "parsed": 555,
       "error": ""
     },
     {
       "name": "peasoft-meta",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
       "ok": true,
-      "raw": 552,
-      "parsed": 547,
+      "raw": 505,
+      "parsed": 500,
       "error": ""
     },
     {
@@ -107,15 +107,15 @@
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt",
       "ok": true,
       "raw": 2000,
-      "parsed": 1944,
+      "parsed": 1961,
       "error": ""
     },
     {
       "name": "barry-far-all",
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt",
       "ok": true,
-      "raw": 8588,
-      "parsed": 8496,
+      "raw": 8569,
+      "parsed": 8487,
       "error": ""
     },
     {
