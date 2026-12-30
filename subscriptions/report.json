@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-29T21:16:13+00:00",
-  "raw_candidates": 14060,
-  "parsed_candidates": 13904,
-  "unique_this_run": 7942,
-  "known_nodes": 11747,
-  "tested": 11747,
+  "generated_at": "2026-12-30T02:45:35+00:00",
+  "raw_candidates": 14016,
+  "parsed_candidates": 13867,
+  "unique_this_run": 7854,
+  "known_nodes": 11742,
+  "tested": 11742,
   "untested": 0,
   "test_coverage_percent": 100.0,
-  "alive_this_run": 3502,
+  "alive_this_run": 3682,
   "published_nodes_all_tested_this_run": true,
   "all_nodes": 3000,
   "best_nodes": 150,
-  "relay_verified_usable": 381,
+  "relay_verified_usable": 584,
   "relay_server": "120.48.133.162",
   "sources": [
     {
@@ -74,32 +74,32 @@
       "name": "peasoft-list",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
       "ok": true,
-      "raw": 555,
-      "parsed": 555,
+      "raw": 579,
+      "parsed": 579,
       "error": ""
     },
     {
       "name": "peasoft-meta",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
       "ok": true,
-      "raw": 505,
-      "parsed": 500,
+      "raw": 535,
+      "parsed": 530,
       "error": ""
     },
     {
       "name": "ermaozi-v2ray",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt",
       "ok": true,
-      "raw": 661,
-      "parsed": 660,
+      "raw": 631,
+      "parsed": 631,
       "error": ""
     },
     {
       "name": "ermaozi-clash",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
-      "raw": 619,
-      "parsed": 601,
+      "raw": 594,
+      "parsed": 576,
       "error": ""
     },
     {
@@ -114,8 +114,8 @@
       "name": "barry-far-all",
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt",
       "ok": true,
-      "raw": 8569,
-      "parsed": 8487,
+      "raw": 8526,
+      "parsed": 8450,
       "error": ""
     },
     {
