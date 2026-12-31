@@ -1189,12 +1189,10 @@ def write_outputs(records, moment, out_dir: Path, all_limit=3000, best_limit=150
     seen = set(tier1)
     tier2 = [n for n in relay_all if n not in seen]
     seen.update(tier2)
-    tier3 = sorted((n for n in eligible if n not in seen),
-                   key=lambda nid: (REGION_TIER.get(records[nid].get("region"), 5),
-                                    ASIA_FIRST.get(records[nid].get("region"), 8),
-                                    records[nid]["latency_ms"]))
+    # Region tier removed from final subscription scope (2026-12-31):
+    # only manual-verified and relay-verified nodes are published.
     final_ids, _seen_ep = [], set()
-    for nid in tier1 + tier2 + tier3:
+    for nid in tier1 + tier2:
         ep = endpoint(records[nid])
         if ep in _seen_ep:
             continue
