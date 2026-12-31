@@ -1,9 +1,9 @@
 # 节点订阅状态
 
-- 更新时间（UTC）：2026-12-31T01:06:30+00:00
-- 原始候选：13608
-- 去重后已知节点：11669
-- 本轮实测：11669 / 11669（覆盖率 100.0%），可用：3906
+- 更新时间（UTC）：2026-12-31T09:31:37+00:00
+- 原始候选：13354
+- 去重后已知节点：11350
+- 本轮实测：11350 / 11350（覆盖率 100.0%），可用：3771
 - 订阅中每个节点都在本轮实测通过后才发布。
 - 总订阅节点：3000
 - 优选订阅节点：150
@@ -12,19 +12,19 @@
 
 ## 数据源
 
-- passionsu-cn-yaml：正常，原始 151，解析 150
-- passionsu-cn-txt：正常，原始 16，解析 16
-- haiwanai-yaml：正常，原始 142，解析 141
-- haiwanai-txt：正常，原始 141，解析 141
-- free-nodes-v2rayfree：正常，原始 20，解析 20
+- passionsu-cn-yaml：正常，原始 131，解析 130
+- passionsu-cn-txt：正常，原始 9，解析 9
+- haiwanai-yaml：正常，原始 116，解析 115
+- haiwanai-txt：正常，原始 115，解析 115
+- free-nodes-v2rayfree：正常，原始 18，解析 18
 - mahdibland-eternity-txt：正常，原始 200，解析 200
 - mahdibland-eternity-yaml：正常，原始 210，解析 201
-- peasoft-list：正常，原始 551，解析 551
-- peasoft-meta：正常，原始 502，解析 499
+- peasoft-list：正常，原始 553，解析 552
+- peasoft-meta：正常，原始 501，解析 496
 - ermaozi-v2ray：正常，原始 601，解析 601
 - ermaozi-clash：正常，原始 530，解析 527
-- alirewa-config：正常，原始 2000，解析 1986
-- barry-far-all：正常，原始 8306，解析 8255
+- alirewa-config：正常，原始 2000，解析 1982
+- barry-far-all：正常，原始 8132，解析 8082
 - vorz1k-1：正常，原始 89，解析 89
 - vorz1k-2：正常，原始 85，解析 85
 - vorz1k-3：正常，原始 64，解析 64
