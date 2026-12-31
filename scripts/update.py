@@ -1205,8 +1205,15 @@ def write_outputs(records, moment, out_dir: Path, all_limit=3000, best_limit=150
     seen.update(tier2)
     # Region tier removed from final subscription scope (2026-12-31):
     # only manual-verified and relay-verified nodes are published.
+    # Non-http/socks protocols form their own category after the
+    # http/socks manual and relay tiers.
+    def is_http_socks(nid):
+        return (records[nid].get("clash") or {}).get("type") in ("http", "socks5", "socks")
+    ordered = ([n for n in tier1 if is_http_socks(n)]
+               + [n for n in tier2 if is_http_socks(n)]
+               + [n for n in tier1 + tier2 if not is_http_socks(n)])
     final_ids, _seen_ep = [], set()
-    for nid in tier1 + tier2:
+    for nid in ordered:
         ep = endpoint(records[nid])
         if ep in _seen_ep:
             continue
@@ -1219,6 +1226,11 @@ def write_outputs(records, moment, out_dir: Path, all_limit=3000, best_limit=150
         ep = endpoint(rec)
         region = rec.get("region") or "未知地区"
         # find tier by endpoint membership
+        proto = (rec.get("clash") or {}).get("type")
+        if proto not in ("http", "socks5", "socks"):
+            base = (f"手动验证｜{region}｜上海三网平均{manual[ep]['avg_ms']}ms"
+                    if ep in manual else f"链式验证｜{region}")
+            return f"其他协议｜{proto}｜{base}｜{idx}"
         if ep in manual:
             return f"手动验证｜{region}｜上海三网平均{manual[ep]['avg_ms']}ms｜{idx}"
         if rec.get("relay_usable") and rec.get("relay_tested_at") == stamp:
