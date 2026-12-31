@@ -4,42 +4,20 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 香港-01｜延迟196ms｜纯净度90｜稳定2天
+- name: 香港-01｜延迟203ms｜纯净度90｜稳定3天
   server: 157.254.25.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 香港-02｜延迟226ms｜纯净度90｜稳定3天
+- name: 香港-02｜延迟218ms｜纯净度90｜稳定3天
   type: ss
   server: 157.254.25.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 香港-03｜延迟250ms｜纯净度90｜稳定1天
-  port: 11371
-  server: 157.254.25.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 香港-04｜延迟253ms｜纯净度90｜稳定3天
-  port: 1270
-  server: 157.254.25.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 香港-05｜延迟257ms｜纯净度90｜稳定1天
+- name: 香港-03｜延迟255ms｜纯净度90｜稳定2天
   type: vmess
   server: 157.254.25.15
   port: 11371
@@ -49,17 +27,29 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 香港-06｜延迟262ms｜纯净度90｜稳定3天
-  type: vmess
-  server: 157.254.25.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
+- alterId: 0
   cipher: auto
-  udp: true
-  tls: true
+  name: 香港-04｜延迟255ms｜纯净度90｜稳定2天
+  port: 1270
+  server: 157.254.25.17
   servername: xmfhlpy.com
-- name: 香港-07｜延迟265ms｜纯净度90
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 香港-05｜延迟259ms｜纯净度90｜稳定2天
+  port: 11371
+  server: 157.254.25.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 香港-06｜延迟274ms｜纯净度90｜稳定1天
   type: vless
   server: 157.254.25.7
   port: 52014
@@ -72,7 +62,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 香港-08｜延迟295ms｜纯净度90｜稳定3天
+- name: 香港-07｜延迟291ms｜纯净度90｜稳定3天
   type: vmess
   server: 157.254.25.24
   port: 11371
@@ -82,9 +72,9 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 香港-09｜延迟295ms｜纯净度90｜稳定1天
+- name: 香港-08｜延迟292ms｜纯净度90｜稳定3天
   type: vmess
-  server: 157.254.25.17
+  server: 157.254.25.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -92,7 +82,18 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 香港-10｜延迟300ms｜纯净度90｜稳定3天
+- alterId: 0
+  cipher: auto
+  name: 香港-09｜延迟299ms｜纯净度90｜稳定3天
+  port: 1270
+  server: 157.254.25.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 香港-10｜延迟301ms｜纯净度90｜稳定3天
   type: vless
   server: 157.254.25.25
   port: 52014
@@ -105,51 +106,57 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- alterId: 0
-  cipher: auto
-  name: 香港-11｜延迟301ms｜纯净度90｜稳定1天
-  port: 1270
-  server: 157.254.25.17
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
+- name: 香港-11｜延迟315ms｜纯净度90｜稳定2天
   type: vmess
-  udp: true
+  server: 157.254.25.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 香港-12｜延迟491ms｜纯净度90｜稳定3天
+  server: 151.247.44.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 香港-13｜延迟496ms｜纯净度90｜稳定3天
+  type: ss
+  server: 151.247.44.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 香港-12｜延迟503ms｜纯净度90｜稳定3天
+  name: 香港-14｜延迟501ms｜纯净度90｜稳定3天
   password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
   port: 3443
   server: 38.207.142.92
   type: ss
-- name: 香港-13｜延迟511ms｜纯净度90｜稳定3天
+- name: 香港-15｜延迟503ms｜纯净度90｜稳定3天
   type: ss
   server: 38.207.142.92
   port: 3443
   cipher: chacha20-ietf-poly1305
   password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
   udp: true
-- name: 香港-14｜延迟539ms｜纯净度24
-  type: ss
-  server: 138.199.62.226
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- client-fingerprint: chrome
+  name: 香港-16｜延迟521ms｜纯净度90｜稳定2天
+  network: ws
+  port: 48826
+  server: 202.85.53.7
+  servername: 202.85.53.7
+  tls: false
+  type: vless
   udp: true
-- name: 香港-15｜延迟540ms｜纯净度90｜稳定3天
-  type: ss
-  server: 151.247.44.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 香港-16｜延迟555ms｜纯净度90｜稳定3天
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.9
-  type: ss
-- name: 香港-17｜延迟654ms｜纯净度90｜稳定1天
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  ws-opts:
+    headers:
+      Host: 202.85.53.7
+    path: /?ed=2560
+- name: 香港-17｜延迟522ms｜纯净度90｜稳定2天
   type: vless
   server: 202.85.53.7
   port: 48826
@@ -162,63 +169,14 @@ proxies:
     path: /?ed=2560
     headers:
       Host: 202.85.53.7
-- name: 香港-18｜延迟666ms｜纯净度24
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  port: 5010
-  server: 152.32.254.68
-  skip-cert-verify: true
-  sni: 152.32.254.68
-  tls: false
-  type: hysteria2
-- name: 香港-19｜延迟671ms｜纯净度24
-  type: hysteria2
-  server: 152.32.254.68
-  port: 5010
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  sni: 152.32.254.68
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-- client-fingerprint: chrome
-  name: 香港-20｜延迟695ms｜纯净度90｜稳定1天
-  network: ws
-  port: 48826
-  server: 202.85.53.7
-  servername: 202.85.53.7
-  tls: false
-  type: vless
+- name: 香港-18｜延迟551ms｜纯净度24｜稳定1天
+  type: ss
+  server: 138.199.62.226
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  uuid: c190fa36-269d-4de8-9a34-79125242f061
-  ws-opts:
-    headers:
-      Host: 202.85.53.7
-    path: /?ed=2560
-- name: 香港-21｜延迟703ms｜纯净度90｜稳定1天
-  type: vmess
-  server: 103.225.22.54
-  port: 56780
-  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
-    headers:
-      Host: www.bing.com
-- name: 香港-22｜延迟720ms｜纯净度62｜稳定3天
-  type: vmess
-  server: 87.83.171.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: 香港-23｜延迟772ms｜纯净度52｜稳定3天
+- name: 香港-19｜延迟658ms｜纯净度52｜稳定3天
   type: vless
   server: 181.215.18.22
   port: 443
@@ -231,324 +189,27 @@ proxies:
   reality-opts:
     public-key: nN-dapb9wZH7U5qxQ4PyJUnftMJO1KQK6pUqA_1feHE
     short-id: fac2b6838ebd77f9
-- name: 香港-24｜延迟773ms｜纯净度24｜稳定3天
+- name: 香港-20｜延迟664ms｜纯净度62｜稳定3天
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 香港-21｜延迟671ms｜纯净度24
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  port: 5010
+  server: 152.32.254.68
+  skip-cert-verify: true
+  sni: 152.32.254.68
+  tls: false
   type: hysteria2
-  server: 202.146.222.29
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 202.146.222.29
-  skip-cert-verify: true
-- name: 香港-25｜延迟787ms｜纯净度62｜稳定3天
-  type: vmess
-  server: 38.55.96.246
-  port: 2082
-  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /vmess
-    headers:
-      Host: 38.55.96.246
-- name: 香港-26｜延迟864ms｜纯净度90｜稳定1天
-  type: vless
-  server: 202.85.53.7
-  port: 48826
-  uuid: c190fa36-269d-4de8-9a34-79125242f061
-  udp: true
-  network: ws
-  ws-opts:
-    path: /?ed=2560fp=chrome
-    headers:
-      Host: 202.85.53.7
-- name: 香港-27｜延迟879ms｜纯净度90｜稳定1天
-  type: vless
-  server: 202.85.53.7
-  port: 48826
-  udp: true
-  uuid: c190fa36-269d-4de8-9a34-79125242f061
-  servername: 202.85.53.7
-  network: ws
-  ws-opts:
-    path: /?ed=2560fp=chrome
-    headers:
-      Host: 202.85.53.7
-- name: 香港-28｜延迟919ms｜纯净度90
-  type: vless
-  server: 202.85.53.7
-  port: 48826
-  udp: true
-  uuid: c190fa36-269d-4de8-9a34-79125242f061
-  network: ws
-  ws-opts:
-    path: /?ed
-    headers:
-      Host: 202.85.53.7
-- name: 香港-29｜延迟970ms｜纯净度62｜稳定2天
-  type: vless
-  server: 103.238.227.211
-  port: 21001
-  udp: true
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: b6dfd5c750351c57
-- name: 香港-30｜延迟973ms｜纯净度62｜稳定3天
-  server: 103.238.227.211
-  port: 21004
-  type: vless
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-  tls: true
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: '2f34703f16523c80'
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 香港-31｜延迟975ms｜纯净度62｜稳定3天
-  type: vless
-  server: 103.238.227.211
-  port: 21004
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-  udp: true
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: '2f34703f16523c80'
-- name: 香港-32｜延迟980ms｜纯净度62｜稳定3天
-  type: vless
-  server: 103.238.227.211
-  port: 21003
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-  udp: true
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: eb9539689690d35c
-- name: 香港-33｜延迟985ms｜纯净度62｜稳定3天
-  server: 103.238.227.211
-  port: 21003
-  type: vless
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-  tls: true
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: eb9539689690d35c
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 香港-34｜延迟986ms｜纯净度62｜稳定2天
-  server: 103.238.227.211
-  port: 21002
-  type: vless
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-  tls: true
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: f0e6a8bb98db3efd
-  servername: www.cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: 香港-35｜延迟987ms｜纯净度62｜稳定2天
-  type: vless
-  server: 103.238.227.211
-  port: 21002
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-  udp: true
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: f0e6a8bb98db3efd
-- name: 香港-36｜延迟988ms｜纯净度62｜稳定3天
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 156.245.232.239
-- name: 香港-37｜延迟1069ms｜纯净度24
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
-  skip-cert-verify: true
-  type: socks5
-  username: socks
-- type: socks5
-  server: 2.26.204.46
-  port: 31003
-  username: socks
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  name: 香港-38｜延迟1092ms｜纯净度24｜稳定2天
-- name: 香港-39｜延迟1138ms｜纯净度52
-  type: socks5
-  server: 35.215.180.33
-  port: 1080
-  username: gw1dcb66
-  password: cY_rlXJ5llESxx6qRtTXm_u2NCl6QjSa
-- name: 香港-40｜延迟1157ms｜纯净度62｜稳定3天
-  type: http
-  server: 202.85.53.25
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: 香港-41｜延迟1318ms｜纯净度24｜稳定1天
-  type: vless
-  server: 8.217.1.203
-  port: 8443
-  udp: true
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: '0bf55f64'
-- type: socks5
-  server: 8.210.157.145
-  port: 6666
-  username: '6666'
-  password: '6666'
-  name: 香港-42｜延迟1635ms｜纯净度52
-- alterId: 0
-  cipher: auto
-  name: 香港-43｜延迟1685ms｜纯净度52
-  network: ws
-  port: 80
-  server: 47.86.198.75
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  ws-opts:
-    headers:
-      Host: realname.chinatelecomhk.com
-    path: /spn.html
-- name: 香港-44｜延迟3029ms｜纯净度90
-  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-  udp: true
-- name: 香港-45｜延迟3040ms｜纯净度90
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
-  tls: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 香港-46｜延迟3072ms｜纯净度90｜稳定3天
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
-  tls: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 香港-47｜延迟3244ms｜纯净度90｜稳定3天
-  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-- name: 香港-48｜延迟3271ms｜纯净度90｜稳定3天
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  password: 9f179b1c-efeb-4b25-8a60-c8f7d777c8f6
-  tls: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 香港-49｜延迟3297ms｜纯净度90｜稳定3天
-  password: 9f179b1c-efeb-4b25-8a60-c8f7d777c8f6
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-- name: 香港-50｜延迟3370ms｜纯净度90｜稳定3天
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  password: 4e9ba37c-f557-4f30-9603-7be27810b617
-  tls: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 香港-51｜延迟3472ms｜纯净度90｜稳定3天
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  password: 2c9c8720-b76c-4249-a4dc-612732d6a469
-  tls: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 香港-52｜延迟3489ms｜纯净度90｜稳定3天
-  password: 2c9c8720-b76c-4249-a4dc-612732d6a469
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-- name: 香港-53｜延迟3795ms｜纯净度52｜稳定1天
-  server: 47.86.198.75
-  port: 80
-  type: vmess
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  alterId: 0
-  cipher: auto
-  tls: false
-  alpn:
-  - ''
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /spn.html
-    headers:
-      Host: realname.chinatelecomhk.com
-  udp: true
-- name: 香港-54｜延迟4002ms｜纯净度52｜稳定2天
-  type: vless
-  server: 85.155.149.171
-  port: 443
-  udp: true
-  uuid: 9285b55d-ad50-4908-a1ad-9be28427c462
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: TA40HnnTC91oXccGREVMJzWD_eOUbD2ZNeCowk6oOh0
-    short-id: '131762b75bb6de0e'
-- name: 香港-55｜延迟4074ms｜纯净度90｜稳定2天
+- name: 香港-22｜延迟677ms｜纯净度90｜稳定3天
   server: 82.24.145.26
   port: 443
   type: vless
@@ -564,33 +225,306 @@ proxies:
     grpc-mode: gun
     grpc-service-name: f285e2f0f29d
   udp: true
-- name: 台湾-01｜延迟395ms｜纯净度62｜稳定3天
-  type: ss
-  server: 136.176.200.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 香港-23｜延迟680ms｜纯净度24｜稳定3天
+  type: hysteria2
+  server: 202.146.222.29
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 202.146.222.29
+  skip-cert-verify: true
+- name: 香港-24｜延迟684ms｜纯净度24
+  server: 8.210.92.38
+  port: 443
+  type: vless
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  servername: www.ebay.com
+  client-fingerprint: chrome
+  network: tcp
   udp: true
-- name: 台湾-02｜延迟397ms｜纯净度62｜稳定2天
+- name: 香港-25｜延迟685ms｜纯净度90｜稳定2天
+  type: vless
+  server: 202.85.53.7
+  port: 48826
+  udp: true
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  servername: 202.85.53.7
+  network: ws
+  ws-opts:
+    path: /?ed=2560fp=chrome
+    headers:
+      Host: 202.85.53.7
+- name: 香港-26｜延迟685ms｜纯净度90
+  type: vless
+  server: 202.85.53.7
+  port: 48826
+  udp: true
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+    headers:
+      Host: 202.85.53.7
+- name: 香港-27｜延迟686ms｜纯净度24
+  type: vless
+  server: 8.210.92.38
+  port: 443
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  udp: true
+  tls: true
+  servername: www.ebay.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  flow: xtls-rprx-vision
+- name: 香港-28｜延迟687ms｜纯净度24
+  type: hysteria2
+  server: 152.32.254.68
+  port: 5010
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  skip-cert-verify: true
+  sni: 152.32.254.68
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- name: 香港-29｜延迟688ms｜纯净度90
+  type: vless
+  server: 202.85.53.7
+  port: 48826
+  udp: true
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  network: ws
+  ws-opts:
+    path: /?ed
+    headers:
+      Host: 202.85.53.7
+- name: 香港-30｜延迟694ms｜纯净度90｜稳定2天
+  type: vless
+  server: 202.85.53.7
+  port: 48826
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  udp: true
+  network: ws
+  ws-opts:
+    path: /?ed=2560fp=chrome
+    headers:
+      Host: 202.85.53.7
+- name: 香港-31｜延迟698ms｜纯净度52｜稳定2天
+  type: vless
+  server: 85.155.149.171
+  port: 443
+  udp: true
+  uuid: 9285b55d-ad50-4908-a1ad-9be28427c462
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: TA40HnnTC91oXccGREVMJzWD_eOUbD2ZNeCowk6oOh0
+    short-id: '131762b75bb6de0e'
+- name: 香港-32｜延迟703ms｜纯净度90｜稳定2天
+  type: vmess
+  server: 103.225.22.54
+  port: 56780
+  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
+    headers:
+      Host: www.bing.com
+- name: 香港-33｜延迟850ms｜纯净度62｜稳定3天
+  type: http
+  server: 202.85.53.25
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: 香港-34｜延迟961ms｜纯净度62｜稳定3天
+  server: 103.238.227.211
+  port: 21002
+  type: vless
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  tls: true
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: f0e6a8bb98db3efd
+  servername: www.cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+- name: 香港-35｜延迟964ms｜纯净度62｜稳定3天
+  type: vless
+  server: 103.238.227.211
+  port: 21003
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: eb9539689690d35c
+- name: 香港-36｜延迟965ms｜纯净度62｜稳定3天
+  type: vless
+  server: 103.238.227.211
+  port: 21002
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: f0e6a8bb98db3efd
+- name: 香港-37｜延迟966ms｜纯净度62｜稳定3天
+  type: vless
+  server: 103.238.227.211
+  port: 21001
+  udp: true
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: b6dfd5c750351c57
+- name: 香港-38｜延迟968ms｜纯净度62｜稳定3天
+  type: vless
+  server: 103.238.227.211
+  port: 21004
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: '2f34703f16523c80'
+- name: 香港-39｜延迟973ms｜纯净度62｜稳定3天
+  server: 103.238.227.211
+  port: 21004
+  type: vless
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  tls: true
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: '2f34703f16523c80'
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 香港-40｜延迟978ms｜纯净度62｜稳定3天
+  server: 103.238.227.211
+  port: 21003
+  type: vless
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  tls: true
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: eb9539689690d35c
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 香港-41｜延迟999ms｜纯净度62｜稳定3天
+  type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 156.245.232.239
+- name: 香港-42｜延迟1008ms｜纯净度24｜稳定3天
+  type: vless
+  server: 156.226.168.221
+  port: 35193
+  udp: true
+  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
+    short-id: e8daed2d
+- type: socks5
+  server: 2.26.204.46
+  port: 31003
+  username: socks
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  name: 香港-43｜延迟1067ms｜纯净度24｜稳定2天
+- name: 香港-44｜延迟1078ms｜纯净度24｜稳定1天
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  skip-cert-verify: true
+  type: socks5
+  username: socks
+- name: 香港-45｜延迟1189ms｜纯净度52｜稳定1天
+  type: socks5
+  server: 35.215.180.33
+  port: 1080
+  username: gw1dcb66
+  password: cY_rlXJ5llESxx6qRtTXm_u2NCl6QjSa
+- name: 香港-46｜延迟1688ms｜纯净度90｜稳定1天
+  type: vless
+  server: 187.54.49.211
+  port: 25811
+  uuid: 55fb4769-ff1d-4262-87e0-db263d319699
+  network: ws
+  ws-opts:
+    path: /04235e8c-cea8-4f16-8934-b704a89b40cb.live238.m3u8
+    headers:
+      Host: www.baidu.com
+- name: 香港-47｜延迟1741ms｜纯净度90｜稳定1天
+  type: vless
+  server: 187.54.49.211
+  port: 25811
+  udp: true
+  uuid: 55fb4769-ff1d-4262-87e0-db263d319699
+  network: ws
+  ws-opts:
+    path: /04235e8c-cea8-4f16-8934-b704a89b40cb.live238.m3u8
+    headers:
+      Host: www.baidu.com
+- name: 台湾-01｜延迟328ms｜纯净度62｜稳定3天
   type: ss
   server: 136.176.200.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 台湾-03｜延迟403ms｜纯净度62｜稳定2天
-  server: 136.176.200.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 台湾-04｜延迟407ms｜纯净度62｜稳定2天
+- name: 台湾-02｜延迟328ms｜纯净度62｜稳定3天
   server: 136.176.200.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 台湾-05｜延迟536ms｜纯净度62｜稳定2天
+- name: 台湾-03｜延迟333ms｜纯净度62｜稳定3天
+  type: ss
+  server: 136.176.200.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 台湾-04｜延迟334ms｜纯净度62｜稳定3天
+  server: 136.176.200.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 台湾-05｜延迟440ms｜纯净度62｜稳定2天
   type: vmess
   server: 136.176.200.17
   port: 1270
@@ -601,7 +535,7 @@ proxies:
   network: raw
   tls: true
   servername: xmfhlpy.com
-- name: 台湾-06｜延迟545ms｜纯净度62｜稳定3天
+- name: 台湾-06｜延迟441ms｜纯净度62｜稳定3天
   type: vmess
   server: 136.176.200.8
   port: 1270
@@ -611,7 +545,7 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 台湾-07｜延迟610ms｜纯净度90
+- name: 台湾-07｜延迟566ms｜纯净度90
   type: vless
   server: 151.242.189.2
   port: 8443
@@ -621,7 +555,7 @@ proxies:
   tls: true
   servername: vps.gwaa.cc
   skip-cert-verify: true
-- name: 台湾-08｜延迟660ms｜纯净度52
+- name: 台湾-08｜延迟574ms｜纯净度52｜稳定1天
   type: vless
   server: 35.236.181.93
   port: 443
@@ -634,14 +568,14 @@ proxies:
   reality-opts:
     public-key: uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U
     short-id: af7c64
-- name: 台湾-09｜延迟670ms｜纯净度52｜稳定3天
+- name: 台湾-09｜延迟607ms｜纯净度52｜稳定3天
   type: hysteria2
   server: vpn-tw-002.fastervpn.world
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   sni: 127.0.0.1
   skip-cert-verify: true
-- name: 台湾-10｜延迟766ms｜纯净度90
+- name: 台湾-10｜延迟685ms｜纯净度90｜稳定1天
   type: vless
   server: 130.94.36.68
   port: 443
@@ -654,160 +588,202 @@ proxies:
   reality-opts:
     public-key: G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs
     short-id: '5d8f27f6f68c50ed'
-- name: 台湾-11｜延迟2644ms｜纯净度90｜稳定3天
+- name: 台湾-11｜延迟795ms｜纯净度52
+  type: vless
+  server: 35.229.169.241
+  port: 443
+  udp: true
+  uuid: 027a77be-3507-48c5-bf61-ff4c38cdb5e0
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.intel.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: x0wk_mbiSjWea0E9WVxjIsr7N6EJeC08GQx7mL29JEE
+    short-id: '4f7bc5f8990f34c1'
+- type: http
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  port: 1443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  name: 台湾-12｜延迟811ms｜纯净度90｜稳定3天
+- name: 台湾-13｜延迟826ms｜纯净度90｜稳定3天
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: 台湾-14｜延迟827ms｜纯净度90｜稳定2天
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: 台湾-15｜延迟1835ms｜纯净度90｜稳定3天
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
   server: tw4-cdn-route.couldflare-cdn.com
   tls: true
   type: http
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 日本-01｜延迟365ms｜纯净度52
+- name: 日本-01｜延迟328ms｜纯净度62｜稳定1天
+  type: ss
+  server: 82.47.148.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 日本-02｜延迟328ms｜纯净度62
+  server: 82.47.148.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 日本-03｜延迟331ms｜纯净度62｜稳定3天
+  type: ss
+  server: 163.8.44.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 日本-04｜延迟331ms｜纯净度62｜稳定1天
+  server: 82.47.148.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 日本-05｜延迟332ms｜纯净度62
+  type: ss
+  server: 82.47.148.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 日本-06｜延迟333ms｜纯净度62｜稳定1天
+  server: 163.8.44.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 日本-07｜延迟334ms｜纯净度52｜稳定1天
   server: 149.88.103.207
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 日本-02｜延迟366ms｜纯净度52
-  type: ss
-  server: 149.88.103.207
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 日本-03｜延迟382ms｜纯净度52｜稳定3天
-  type: ss
-  server: 8.216.6.19
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本-04｜延迟383ms｜纯净度52｜稳定3天
-  type: ss
-  server: 47.74.18.249
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本-05｜延迟385ms｜纯净度24｜稳定3天
-  type: ss
-  server: 8.216.17.189
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本-06｜延迟385ms｜纯净度52｜稳定3天
-  type: ss
-  server: 8.216.17.86
-  port: 6666
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
 - cipher: aes-256-gcm
-  name: 日本-07｜延迟388ms｜纯净度52｜稳定3天
+  name: 日本-08｜延迟340ms｜纯净度52｜稳定3天
   password: '123456'
   port: 5555
-  server: 8.216.6.19
+  server: 8.216.14.94
   type: ss
 - cipher: aes-256-gcm
-  name: 日本-08｜延迟391ms｜纯净度24｜稳定2天
+  name: 日本-09｜延迟341ms｜纯净度52｜稳定3天
+  password: '123456'
+  port: 5555
+  server: 8.216.16.102
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本-10｜延迟343ms｜纯净度24｜稳定3天
   password: '123456'
   port: 5555
   server: 8.209.253.213
   type: ss
-- name: 日本-09｜延迟400ms｜纯净度62｜稳定3天
+- name: 日本-11｜延迟344ms｜纯净度24｜稳定3天
+  type: ss
+  server: 8.209.236.2
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 日本-12｜延迟345ms｜纯净度52｜稳定1天
+  type: ss
+  server: 149.88.103.207
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: 日本-13｜延迟346ms｜纯净度52｜稳定3天
+  password: '123456'
+  port: 5555
+  server: 8.216.15.30
+  type: ss
+- name: 日本-14｜延迟346ms｜纯净度24｜稳定3天
+  type: ss
+  server: 8.209.253.213
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 日本-15｜延迟347ms｜纯净度52｜稳定3天
+  type: ss
+  server: 8.216.15.30
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 日本-16｜延迟347ms｜纯净度52｜稳定3天
+  type: ss
+  server: 8.216.14.94
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 日本-17｜延迟353ms｜纯净度62｜稳定3天
   type: ss
   server: 163.8.44.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 日本-10｜延迟416ms｜纯净度62
+- name: 日本-18｜延迟354ms｜纯净度24｜稳定3天
+  type: ss
+  server: 8.216.5.89
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 日本-19｜延迟361ms｜纯净度62｜稳定1天
   server: 82.47.148.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 日本-11｜延迟442ms｜纯净度62
-  server: 163.8.44.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 日本-12｜延迟443ms｜纯净度62
-  type: ss
-  server: 82.47.148.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 日本-13｜延迟445ms｜纯净度62｜稳定3天
-  type: ss
-  server: 163.8.44.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 日本-14｜延迟445ms｜纯净度62
+- name: 日本-20｜延迟363ms｜纯净度62｜稳定1天
   type: ss
   server: 82.47.148.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 日本-15｜延迟449ms｜纯净度62
+- name: 日本-21｜延迟363ms｜纯净度62｜稳定1天
   server: 163.8.44.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 日本-16｜延迟450ms｜纯净度62｜稳定1天
-  server: 82.47.148.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 日本-17｜延迟490ms｜纯净度52
+- name: 日本-22｜延迟447ms｜纯净度90｜稳定3天
   type: vless
-  server: 132.145.119.56
-  port: 21467
+  server: 96.62.214.20
+  port: 443
   udp: true
-  uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
-  servername: 132.145.119.56
+  uuid: de992a29-f171-457c-9ef3-ee6c74c55097
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.ubuntu.com
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 132.145.119.56
-- name: 日本-18｜延迟494ms｜纯净度52
-  type: vless
-  server: 132.145.119.56
-  port: 21467
-  uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 132.145.119.56
-- name: 日本-19｜延迟495ms｜纯净度52
-  server: 8.211.163.140
-  port: 80
-  type: vmess
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  alterId: 0
-  cipher: auto
-  tls: false
-  alpn:
-  - ''
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /spn.html
-    headers:
-      Host: realname.chinatelecomhk.com
-  udp: true
-- name: 日本-20｜延迟496ms｜纯净度90｜稳定3天
+  reality-opts:
+    public-key: D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA
+    short-id: '4c9c63a5f4c30175'
+- name: 日本-23｜延迟450ms｜纯净度90｜稳定3天
   type: vless
   server: 103.137.215.121
   port: 443
@@ -820,20 +796,18 @@ proxies:
   reality-opts:
     public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
     short-id: '9de0781494911ff3'
-- name: 日本-21｜延迟500ms｜纯净度90
+- name: 日本-24｜延迟450ms｜纯净度52｜稳定1天
   type: vless
-  server: 116.206.93.33
-  port: 443
+  server: 132.145.119.56
+  port: 21467
+  uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
   udp: true
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: '9b395e284c122848'
-- name: 日本-22｜延迟501ms｜纯净度52
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 132.145.119.56
+- name: 日本-25｜延迟451ms｜纯净度52｜稳定1天
   server: 132.145.119.56
   port: 21467
   type: vless
@@ -847,7 +821,33 @@ proxies:
     headers:
       Host: 132.145.119.56
   udp: true
-- name: 日本-23｜延迟519ms｜纯净度24｜稳定3天
+- name: 日本-26｜延迟452ms｜纯净度90｜稳定1天
+  type: vless
+  server: 116.206.93.33
+  port: 443
+  udp: true
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: '9b395e284c122848'
+- name: 日本-27｜延迟456ms｜纯净度52｜稳定1天
+  type: vless
+  server: 132.145.119.56
+  port: 21467
+  udp: true
+  uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
+  servername: 132.145.119.56
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 132.145.119.56
+- name: 日本-28｜延迟474ms｜纯净度24｜稳定3天
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -860,7 +860,20 @@ proxies:
     path: e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: 161.33.20.255
-- name: 日本-24｜延迟521ms｜纯净度52
+- name: 日本-29｜延迟478ms｜纯净度52
+  type: vless
+  server: 129.225.216.246
+  port: 2053
+  udp: true
+  uuid: bbeb1d86-f4a6-46c3-adcb-e67290d95ad7
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
+    short-id: '4cec9735d61bb53e'
+- name: 日本-30｜延迟479ms｜纯净度52｜稳定1天
   type: vless
   server: 129.225.187.42
   port: 20000
@@ -884,61 +897,21 @@ proxies:
   reality-opts:
     public-key: IzT_axTKdLtbaqO-iOImSqw2y0TWb_fC-WaDCyzSVG8
     short-id: '37a9409c'
-  name: 日本-25｜延迟523ms｜纯净度52
-- cipher: aes-256-gcm
-  name: 日本-26｜延迟535ms｜纯净度52｜稳定3天
-  password: '123456'
-  port: 5555
-  server: 8.216.15.30
-  type: ss
-- name: 日本-27｜延迟542ms｜纯净度24｜稳定3天
-  type: hysteria2
-  server: 129.225.181.46
-  port: 8443
-  password: oracle_hy2_pass_2026
-  sni: bing.com
-  skip-cert-verify: true
-- name: 日本-28｜延迟546ms｜纯净度90｜稳定2天
-  type: vless
-  server: 23.175.24.62
-  port: 443
-  udp: true
-  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.apple.com
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
-    short-id: a63367d06006b716
-- name: 日本-29｜延迟558ms｜纯净度90｜稳定2天
+  name: 日本-31｜延迟479ms｜纯净度52｜稳定1天
+- name: 日本-32｜延迟481ms｜纯净度24｜稳定3天
   type: vmess
-  server: 126.25.69.241
-  port: 2082
-  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
+  server: 168.138.43.75
+  port: 80
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
   alterId: 0
   cipher: auto
   udp: true
   network: ws
   ws-opts:
-    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
+    path: /cctv13.m3u8
     headers:
-      Host: www.bing.com
-- name: 日本-30｜延迟559ms｜纯净度90｜稳定3天
-  type: vmess
-  server: 126.25.69.241
-  port: 2082
-  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
-    headers:
-      Host: 126.25.69.241
-- name: 日本-31｜延迟585ms｜纯净度24｜稳定3天
+      Host: None
+- name: 日本-33｜延迟481ms｜纯净度24｜稳定3天
   type: vless
   server: 31.76.91.98
   port: 443
@@ -951,164 +924,27 @@ proxies:
   reality-opts:
     public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
     short-id: bd6f67b6b2152b45
-- name: 日本-32｜延迟592ms｜纯净度90｜稳定3天
-  type: vless
-  server: 96.62.214.20
-  port: 443
-  udp: true
-  uuid: de992a29-f171-457c-9ef3-ee6c74c55097
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA
-    short-id: '4c9c63a5f4c30175'
-- name: 日本-33｜延迟596ms｜纯净度24｜稳定3天
-  type: ss
-  server: 8.209.249.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本-34｜延迟606ms｜纯净度90
-  type: vless
-  server: 23.175.24.62
-  port: 443
-  udp: true
-  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
-    short-id: a63367d06006b716
-- name: 日本-35｜延迟719ms｜纯净度52
+- name: 日本-34｜延迟490ms｜纯净度24｜稳定3天
+  type: hysteria2
+  server: 129.225.181.46
+  port: 8443
+  password: oracle_hy2_pass_2026
+  sni: bing.com
+  skip-cert-verify: true
+- name: 日本-35｜延迟508ms｜纯净度90｜稳定3天
   type: vmess
-  server: 8.211.163.140
-  port: 80
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  server: 126.25.69.241
+  port: 2082
+  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
   alterId: 0
   cipher: auto
   udp: true
   network: ws
   ws-opts:
-    path: /spn.html
+    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
     headers:
-      Host: realname.chinatelecomhk.com
-- name: 日本-36｜延迟744ms｜纯净度52｜稳定3天
-  port: 443
-  server: 18.182.134.122
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 日本-37｜延迟801ms｜纯净度60｜稳定3天
-  port: 443
-  server: fan.571589.xyz
-  tls: true
-  type: http
-- type: http
-  server: jpgmo101-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  name: 日本-38｜延迟837ms｜纯净度90｜稳定1天
-- name: 日本-39｜延迟844ms｜纯净度90
-  type: http
-  server: jpgmo101-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  sni: jpgmo101-cdn-route.couldflare-cdn.com
-  skip-cert-verify: true
-- cipher: aes-256-gcm
-  name: 日本-40｜延迟886ms｜纯净度52｜稳定3天
-  password: '123456'
-  port: 5555
-  server: 47.74.18.249
-  type: ss
-- name: 日本-41｜延迟898ms｜纯净度24｜稳定3天
-  type: ss
-  server: 8.216.4.146
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本-42｜延迟959ms｜纯净度52｜稳定3天
-  type: ss
-  server: 8.209.245.25
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- type: socks5
-  server: 103.248.150.166
-  port: 42000
-  username: x0dM1dTw
-  password: ZWCdC3C1
-  name: 日本-43｜延迟979ms｜纯净度62｜稳定3天
-- name: 日本-44｜延迟1000ms｜纯净度24｜稳定3天
-  type: ss
-  server: 8.216.18.189
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- cipher: aes-256-gcm
-  name: 日本-45｜延迟1010ms｜纯净度24｜稳定3天
-  password: '123456'
-  port: 5555
-  server: 8.216.17.189
-  type: ss
-- cipher: aes-256-gcm
-  name: 日本-46｜延迟1117ms｜纯净度24｜稳定3天
-  password: '123456'
-  port: 5555
-  server: 8.209.249.190
-  type: ss
-- name: 日本-47｜延迟1174ms｜纯净度62｜稳定2天
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.50
-  skip-cert-verify: true
-  type: socks5
-  username: paZFN3JA
-- name: 日本-48｜延迟1301ms｜纯净度60｜稳定1天
-  port: 443
-  server: 14.137.237.91
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 日本-49｜延迟1320ms｜纯净度24｜稳定3天
-  type: ss
-  server: 8.216.6.223
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本-50｜延迟1402ms｜纯净度60｜稳定1天
-  port: 443
-  server: fan.571589.xyz
-  skip-cert-verify: true
-  sni: fan.571589.xyz
-  tls: true
-  type: http
-- cipher: aes-256-gcm
-  name: 日本-51｜延迟1427ms｜纯净度52｜稳定3天
-  password: '123456'
-  port: 5555
-  server: 8.209.245.25
-  type: ss
-- cipher: aes-256-gcm
-  name: 日本-52｜延迟1525ms｜纯净度24｜稳定3天
-  password: '123456'
-  port: 5555
-  server: 8.216.9.154
-  type: ss
-- name: 日本-53｜延迟1595ms｜纯净度52
+      Host: www.bing.com
+- name: 日本-36｜延迟519ms｜纯净度52｜稳定1天
   type: vless
   server: node2.565651.xyz
   port: 443
@@ -1121,20 +957,34 @@ proxies:
   reality-opts:
     public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
     short-id: e295fe30ac8e9c41
-- cipher: aes-256-gcm
-  name: 日本-54｜延迟1614ms｜纯净度24｜稳定3天
-  password: '123456'
-  port: 5555
-  server: 47.74.17.125
+- name: 日本-37｜延迟525ms｜纯净度90｜稳定3天
+  type: vmess
+  server: 126.25.69.241
+  port: 2082
+  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
+    headers:
+      Host: 126.25.69.241
+- name: 日本-38｜延迟550ms｜纯净度24｜稳定3天
   type: ss
-- name: 日本-55｜延迟1673ms｜纯净度62
-  password: ZWCdC3C1
-  port: 42000
-  server: 103.248.150.166
-  skip-cert-verify: true
-  type: socks5
-  username: x0dM1dTw
-- name: 日本-56｜延迟1686ms｜纯净度62｜稳定2天
+  server: 8.216.17.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 日本-39｜延迟560ms｜纯净度24｜稳定3天
+  type: ss
+  server: 8.216.17.52
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 日本-40｜延迟659ms｜纯净度62｜稳定3天
   password: EGJDy5Kg
   port: 42000
   server: 103.248.150.66
@@ -1143,190 +993,345 @@ proxies:
   udp: true
   username: paZFN3JA
   x-toolall-mihomo: true
-- type: socks5
-  server: 103.248.150.50
-  port: 42000
-  username: paZFN3JA
+- name: 日本-41｜延迟680ms｜纯净度62｜稳定3天
   password: EGJDy5Kg
-  name: 日本-57｜延迟1706ms｜纯净度62｜稳定2天
-- name: 日本-58｜延迟1777ms｜纯净度24｜稳定3天
-  type: ss
-  server: 8.209.236.2
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本-59｜延迟1873ms｜纯净度52｜稳定3天
-  type: ss
-  server: 8.216.15.30
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- cipher: aes-256-gcm
-  name: 日本-60｜延迟1887ms｜纯净度24｜稳定3天
-  password: '123456'
-  port: 6666
-  server: 8.216.7.10
-  type: ss
-- name: 日本-61｜延迟1900ms｜纯净度24｜稳定3天
-  type: ss
-  server: 8.216.7.10
-  port: 6666
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- type: socks5
+  port: 42000
   server: 103.248.150.66
-  port: 42000
+  type: socks5
   username: paZFN3JA
+- name: 日本-42｜延迟681ms｜纯净度52｜稳定3天
+  port: 443
+  server: 18.182.134.122
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 日本-43｜延迟691ms｜纯净度62｜稳定2天
   password: EGJDy5Kg
-  name: 日本-62｜延迟1910ms｜纯净度62｜稳定2天
-- name: 日本-63｜延迟1934ms｜纯净度24｜稳定3天
+  port: 42000
+  server: 103.248.150.50
+  type: socks5
+  username: paZFN3JA
+- name: 日本-44｜延迟703ms｜纯净度52｜稳定3天
   type: ss
-  server: 47.74.17.125
+  server: 8.209.245.25
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 日本-64｜延迟2009ms｜纯净度24｜稳定3天
+- name: 日本-45｜延迟705ms｜纯净度62
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  type: socks5
+  username: tB4vN7qP
+- name: 日本-46｜延迟705ms｜纯净度62｜稳定2天
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  skip-cert-verify: true
+  type: socks5
+  username: paZFN3JA
+- cipher: aes-256-gcm
+  name: 日本-47｜延迟798ms｜纯净度24｜稳定3天
+  password: '123456'
+  port: 5555
+  server: 8.216.18.189
   type: ss
-  server: 47.245.40.193
+- cipher: aes-256-gcm
+  name: 日本-48｜延迟892ms｜纯净度24｜稳定3天
+  password: '123456'
+  port: 5555
+  server: 8.216.17.52
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本-49｜延迟902ms｜纯净度24｜稳定3天
+  password: '123456'
+  port: 5555
+  server: 8.216.18.167
+  type: ss
+- name: 日本-50｜延迟951ms｜纯净度60｜稳定1天
+  port: 443
+  server: 14.137.237.91
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 日本-51｜延迟971ms｜纯净度90｜稳定3天
+  type: vless
+  server: 23.175.24.62
+  port: 443
+  udp: true
+  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
+    short-id: a63367d06006b716
+- name: 日本-52｜延迟1021ms｜纯净度60｜稳定1天
+  port: 443
+  server: fan.571589.xyz
+  skip-cert-verify: true
+  sni: fan.571589.xyz
+  tls: true
+  type: http
+- cipher: aes-256-gcm
+  name: 日本-53｜延迟1110ms｜纯净度24｜稳定3天
+  password: '123456'
+  port: 6666
+  server: 8.216.7.10
+  type: ss
+- name: 日本-54｜延迟1113ms｜纯净度24｜稳定3天
+  type: ss
+  server: 8.216.11.25
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 日本-65｜延迟2059ms｜纯净度24｜稳定3天
+- name: 日本-55｜延迟1158ms｜纯净度90｜稳定1天
+  type: vless
+  server: 23.175.24.62
+  port: 443
+  udp: true
+  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
+    short-id: a63367d06006b716
+- name: 日本-56｜延迟1220ms｜纯净度24｜稳定3天
+  type: ss
+  server: 8.216.6.223
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 日本-57｜延迟1244ms｜纯净度52｜稳定3天
+  type: ss
+  server: 8.209.221.90
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 日本-58｜延迟1356ms｜纯净度60｜稳定3天
+  port: 443
+  server: fan.571589.xyz
+  tls: true
+  type: http
+- type: http
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  name: 日本-59｜延迟1487ms｜纯净度90｜稳定1天
+- cipher: aes-256-gcm
+  name: 日本-60｜延迟1654ms｜纯净度24｜稳定2天
+  password: '123456'
+  port: 5555
+  server: 8.209.236.2
+  type: ss
+- name: 日本-61｜延迟1674ms｜纯净度24｜稳定3天
   type: ss
   server: 8.211.130.59
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 日本-66｜延迟2134ms｜纯净度24｜稳定3天
+- name: 日本-62｜延迟1744ms｜纯净度62
+  password: ZWCdC3C1
+  port: 42000
+  server: 103.248.150.166
+  skip-cert-verify: true
+  type: socks5
+  username: x0dM1dTw
+- cipher: aes-256-gcm
+  name: 日本-63｜延迟1820ms｜纯净度24｜稳定3天
+  password: '123456'
+  port: 5555
+  server: 8.216.9.217
   type: ss
-  server: 8.216.9.151
+- name: 日本-64｜延迟1839ms｜纯净度52｜稳定3天
+  type: ss
+  server: 8.216.6.19
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- cipher: aes-256-gcm
-  name: 日本-67｜延迟2230ms｜纯净度24｜稳定3天
-  password: '123456'
-  port: 5555
-  server: 8.216.18.189
-  type: ss
-- cipher: aes-256-gcm
-  name: 日本-68｜延迟2385ms｜纯净度24｜稳定3天
-  password: '123456'
-  port: 5555
-  server: 8.216.17.52
-  type: ss
-- name: 日本-69｜延迟2540ms｜纯净度24
-  type: ss
-  server: 8.216.10.204
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 日本-70｜延迟2819ms｜纯净度24｜稳定3天
-  type: ss
-  server: 8.216.14.14
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- cipher: aes-256-gcm
-  name: 日本-71｜延迟3268ms｜纯净度52｜稳定3天
-  password: '123456'
-  port: 5555
-  server: 8.216.16.102
-  type: ss
-- name: 日本-72｜延迟3507ms｜纯净度24｜稳定3天
+- name: 日本-65｜延迟1861ms｜纯净度24｜稳定3天
   type: ss
   server: 8.211.174.60
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 日本-73｜延迟3833ms｜纯净度24｜稳定3天
+- name: 日本-66｜延迟1913ms｜纯净度62｜稳定3天
+  password: ZWCdC3C1
+  port: 42000
+  server: 103.248.150.166
+  type: socks5
+  username: x0dM1dTw
+- name: 日本-67｜延迟2097ms｜纯净度90｜稳定1天
+  type: http
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  sni: jpgmo101-cdn-route.couldflare-cdn.com
+  skip-cert-verify: true
+- cipher: aes-256-gcm
+  name: 日本-68｜延迟2365ms｜纯净度24｜稳定3天
+  password: '123456'
+  port: 5555
+  server: 8.211.130.59
   type: ss
-  server: 8.216.9.154
+- name: 日本-69｜延迟2765ms｜纯净度24｜稳定3天
+  type: ss
+  server: 8.216.4.146
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 日本-74｜延迟4392ms｜纯净度24
+- cipher: aes-256-gcm
+  name: 日本-70｜延迟2804ms｜纯净度24｜稳定3天
+  password: '123456'
+  port: 5555
+  server: 8.216.14.14
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本-71｜延迟3005ms｜纯净度52｜稳定3天
+  password: '123456'
+  port: 5555
+  server: 8.209.221.90
+  type: ss
+- name: 日本-72｜延迟3418ms｜纯净度24｜稳定1天
   type: ss
   server: 8.216.3.160
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- cipher: aes-256-gcm
-  name: 新加坡-01｜延迟548ms｜纯净度24｜稳定3天
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.142.9
-  type: ss
-- name: 新加坡-02｜延迟550ms｜纯净度24｜稳定3天
-  type: ss
-  server: 149.88.106.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 日本-73｜延迟3770ms｜纯净度24｜稳定3天
+  type: trojan
+  server: 193.123.160.109
+  port: 8443
   udp: true
-- name: 新加坡-03｜延迟552ms｜纯净度90｜稳定3天
-  type: ss
-  server: 91.124.168.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: F3NzMNuYnG7akU2mSlBY
+  tls: true
+  sni: www.microsoft.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 日本-74｜延迟4804ms｜纯净度24｜稳定2天
+  type: trojan
+  server: 193.123.160.109
+  port: 8443
   udp: true
-- name: 新加坡-04｜延迟552ms｜纯净度24
-  server: 149.88.106.73
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: 新加坡-05｜延迟553ms｜纯净度90｜稳定2天
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.124.168.9
-  type: ss
-- name: 新加坡-06｜延迟553ms｜纯净度24
+  password: F3NzMNuYnG7akU2mSlBY
+  tls: true
+  sni: 193.123.160.109
+  skip-cert-verify: true
+- name: 新加坡-01｜延迟533ms｜纯净度24｜稳定1天
   type: ss
   server: 158.173.142.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 新加坡-07｜延迟553ms｜纯净度24
+- name: 新加坡-02｜延迟534ms｜纯净度24｜稳定3天
+  server: 158.173.142.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 新加坡-03｜延迟536ms｜纯净度90｜稳定3天
+  type: ss
+  server: 91.124.168.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 新加坡-04｜延迟536ms｜纯净度90｜稳定3天
+  server: 91.124.168.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 新加坡-05｜延迟536ms｜纯净度24｜稳定3天
+  type: vmess
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 新加坡-06｜延迟538ms｜纯净度24｜稳定3天
+  type: ss
+  server: 158.173.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 新加坡-07｜延迟539ms｜纯净度24｜稳定3天
+  server: 149.88.107.74
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 新加坡-08｜延迟539ms｜纯净度24｜稳定1天
   server: 158.173.142.209
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 新加坡-08｜延迟554ms｜纯净度24｜稳定3天
+- name: 新加坡-09｜延迟540ms｜纯净度24｜稳定1天
+  type: vmess
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: 149.88.23.202
+- name: 新加坡-10｜延迟542ms｜纯净度24｜稳定3天
+  type: ss
+  server: 149.88.107.47
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 新加坡-11｜延迟543ms｜纯净度24｜稳定1天
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: ww11.levikogjgfdd.ir
+- name: 新加坡-12｜延迟544ms｜纯净度24｜稳定3天
   type: ss
   server: 149.88.107.74
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- cipher: aes-256-gcm
-  name: 新加坡-09｜延迟554ms｜纯净度24｜稳定3天
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 新加坡-13｜延迟544ms｜纯净度24｜稳定3天
+  server: 149.88.107.47
   port: 19999
-  server: 149.88.107.74
   type: ss
-- name: 新加坡-10｜延迟555ms｜纯净度24｜稳定3天
-  type: ss
-  server: 158.173.142.9
-  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 新加坡-14｜延迟546ms｜纯净度24｜稳定3天
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   udp: true
 proxy-groups:
 - name: 节点选择
@@ -1334,309 +1339,309 @@ proxy-groups:
   proxies:
   - 自动优选
   - DIRECT
-  - 香港-01｜延迟196ms｜纯净度90｜稳定2天
-  - 香港-02｜延迟226ms｜纯净度90｜稳定3天
-  - 香港-03｜延迟250ms｜纯净度90｜稳定1天
-  - 香港-04｜延迟253ms｜纯净度90｜稳定3天
-  - 香港-05｜延迟257ms｜纯净度90｜稳定1天
-  - 香港-06｜延迟262ms｜纯净度90｜稳定3天
-  - 香港-07｜延迟265ms｜纯净度90
-  - 香港-08｜延迟295ms｜纯净度90｜稳定3天
-  - 香港-09｜延迟295ms｜纯净度90｜稳定1天
-  - 香港-10｜延迟300ms｜纯净度90｜稳定3天
-  - 香港-11｜延迟301ms｜纯净度90｜稳定1天
-  - 香港-12｜延迟503ms｜纯净度90｜稳定3天
-  - 香港-13｜延迟511ms｜纯净度90｜稳定3天
-  - 香港-14｜延迟539ms｜纯净度24
-  - 香港-15｜延迟540ms｜纯净度90｜稳定3天
-  - 香港-16｜延迟555ms｜纯净度90｜稳定3天
-  - 香港-17｜延迟654ms｜纯净度90｜稳定1天
-  - 香港-18｜延迟666ms｜纯净度24
-  - 香港-19｜延迟671ms｜纯净度24
-  - 香港-20｜延迟695ms｜纯净度90｜稳定1天
-  - 香港-21｜延迟703ms｜纯净度90｜稳定1天
-  - 香港-22｜延迟720ms｜纯净度62｜稳定3天
-  - 香港-23｜延迟772ms｜纯净度52｜稳定3天
-  - 香港-24｜延迟773ms｜纯净度24｜稳定3天
-  - 香港-25｜延迟787ms｜纯净度62｜稳定3天
-  - 香港-26｜延迟864ms｜纯净度90｜稳定1天
-  - 香港-27｜延迟879ms｜纯净度90｜稳定1天
-  - 香港-28｜延迟919ms｜纯净度90
-  - 香港-29｜延迟970ms｜纯净度62｜稳定2天
-  - 香港-30｜延迟973ms｜纯净度62｜稳定3天
-  - 香港-31｜延迟975ms｜纯净度62｜稳定3天
-  - 香港-32｜延迟980ms｜纯净度62｜稳定3天
-  - 香港-33｜延迟985ms｜纯净度62｜稳定3天
-  - 香港-34｜延迟986ms｜纯净度62｜稳定2天
-  - 香港-35｜延迟987ms｜纯净度62｜稳定2天
-  - 香港-36｜延迟988ms｜纯净度62｜稳定3天
-  - 香港-37｜延迟1069ms｜纯净度24
-  - 香港-38｜延迟1092ms｜纯净度24｜稳定2天
-  - 香港-39｜延迟1138ms｜纯净度52
-  - 香港-40｜延迟1157ms｜纯净度62｜稳定3天
-  - 香港-41｜延迟1318ms｜纯净度24｜稳定1天
-  - 香港-42｜延迟1635ms｜纯净度52
-  - 香港-43｜延迟1685ms｜纯净度52
-  - 香港-44｜延迟3029ms｜纯净度90
-  - 香港-45｜延迟3040ms｜纯净度90
-  - 香港-46｜延迟3072ms｜纯净度90｜稳定3天
-  - 香港-47｜延迟3244ms｜纯净度90｜稳定3天
-  - 香港-48｜延迟3271ms｜纯净度90｜稳定3天
-  - 香港-49｜延迟3297ms｜纯净度90｜稳定3天
-  - 香港-50｜延迟3370ms｜纯净度90｜稳定3天
-  - 香港-51｜延迟3472ms｜纯净度90｜稳定3天
-  - 香港-52｜延迟3489ms｜纯净度90｜稳定3天
-  - 香港-53｜延迟3795ms｜纯净度52｜稳定1天
-  - 香港-54｜延迟4002ms｜纯净度52｜稳定2天
-  - 香港-55｜延迟4074ms｜纯净度90｜稳定2天
-  - 台湾-01｜延迟395ms｜纯净度62｜稳定3天
-  - 台湾-02｜延迟397ms｜纯净度62｜稳定2天
-  - 台湾-03｜延迟403ms｜纯净度62｜稳定2天
-  - 台湾-04｜延迟407ms｜纯净度62｜稳定2天
-  - 台湾-05｜延迟536ms｜纯净度62｜稳定2天
-  - 台湾-06｜延迟545ms｜纯净度62｜稳定3天
-  - 台湾-07｜延迟610ms｜纯净度90
-  - 台湾-08｜延迟660ms｜纯净度52
-  - 台湾-09｜延迟670ms｜纯净度52｜稳定3天
-  - 台湾-10｜延迟766ms｜纯净度90
-  - 台湾-11｜延迟2644ms｜纯净度90｜稳定3天
-  - 日本-01｜延迟365ms｜纯净度52
-  - 日本-02｜延迟366ms｜纯净度52
-  - 日本-03｜延迟382ms｜纯净度52｜稳定3天
-  - 日本-04｜延迟383ms｜纯净度52｜稳定3天
-  - 日本-05｜延迟385ms｜纯净度24｜稳定3天
-  - 日本-06｜延迟385ms｜纯净度52｜稳定3天
-  - 日本-07｜延迟388ms｜纯净度52｜稳定3天
-  - 日本-08｜延迟391ms｜纯净度24｜稳定2天
-  - 日本-09｜延迟400ms｜纯净度62｜稳定3天
-  - 日本-10｜延迟416ms｜纯净度62
-  - 日本-11｜延迟442ms｜纯净度62
-  - 日本-12｜延迟443ms｜纯净度62
-  - 日本-13｜延迟445ms｜纯净度62｜稳定3天
-  - 日本-14｜延迟445ms｜纯净度62
-  - 日本-15｜延迟449ms｜纯净度62
-  - 日本-16｜延迟450ms｜纯净度62｜稳定1天
-  - 日本-17｜延迟490ms｜纯净度52
-  - 日本-18｜延迟494ms｜纯净度52
-  - 日本-19｜延迟495ms｜纯净度52
-  - 日本-20｜延迟496ms｜纯净度90｜稳定3天
-  - 日本-21｜延迟500ms｜纯净度90
-  - 日本-22｜延迟501ms｜纯净度52
-  - 日本-23｜延迟519ms｜纯净度24｜稳定3天
-  - 日本-24｜延迟521ms｜纯净度52
-  - 日本-25｜延迟523ms｜纯净度52
-  - 日本-26｜延迟535ms｜纯净度52｜稳定3天
-  - 日本-27｜延迟542ms｜纯净度24｜稳定3天
-  - 日本-28｜延迟546ms｜纯净度90｜稳定2天
-  - 日本-29｜延迟558ms｜纯净度90｜稳定2天
-  - 日本-30｜延迟559ms｜纯净度90｜稳定3天
-  - 日本-31｜延迟585ms｜纯净度24｜稳定3天
-  - 日本-32｜延迟592ms｜纯净度90｜稳定3天
-  - 日本-33｜延迟596ms｜纯净度24｜稳定3天
-  - 日本-34｜延迟606ms｜纯净度90
-  - 日本-35｜延迟719ms｜纯净度52
-  - 日本-36｜延迟744ms｜纯净度52｜稳定3天
-  - 日本-37｜延迟801ms｜纯净度60｜稳定3天
-  - 日本-38｜延迟837ms｜纯净度90｜稳定1天
-  - 日本-39｜延迟844ms｜纯净度90
-  - 日本-40｜延迟886ms｜纯净度52｜稳定3天
-  - 日本-41｜延迟898ms｜纯净度24｜稳定3天
-  - 日本-42｜延迟959ms｜纯净度52｜稳定3天
-  - 日本-43｜延迟979ms｜纯净度62｜稳定3天
-  - 日本-44｜延迟1000ms｜纯净度24｜稳定3天
-  - 日本-45｜延迟1010ms｜纯净度24｜稳定3天
-  - 日本-46｜延迟1117ms｜纯净度24｜稳定3天
-  - 日本-47｜延迟1174ms｜纯净度62｜稳定2天
-  - 日本-48｜延迟1301ms｜纯净度60｜稳定1天
-  - 日本-49｜延迟1320ms｜纯净度24｜稳定3天
-  - 日本-50｜延迟1402ms｜纯净度60｜稳定1天
-  - 日本-51｜延迟1427ms｜纯净度52｜稳定3天
-  - 日本-52｜延迟1525ms｜纯净度24｜稳定3天
-  - 日本-53｜延迟1595ms｜纯净度52
-  - 日本-54｜延迟1614ms｜纯净度24｜稳定3天
-  - 日本-55｜延迟1673ms｜纯净度62
-  - 日本-56｜延迟1686ms｜纯净度62｜稳定2天
-  - 日本-57｜延迟1706ms｜纯净度62｜稳定2天
-  - 日本-58｜延迟1777ms｜纯净度24｜稳定3天
-  - 日本-59｜延迟1873ms｜纯净度52｜稳定3天
-  - 日本-60｜延迟1887ms｜纯净度24｜稳定3天
-  - 日本-61｜延迟1900ms｜纯净度24｜稳定3天
-  - 日本-62｜延迟1910ms｜纯净度62｜稳定2天
-  - 日本-63｜延迟1934ms｜纯净度24｜稳定3天
-  - 日本-64｜延迟2009ms｜纯净度24｜稳定3天
-  - 日本-65｜延迟2059ms｜纯净度24｜稳定3天
-  - 日本-66｜延迟2134ms｜纯净度24｜稳定3天
-  - 日本-67｜延迟2230ms｜纯净度24｜稳定3天
-  - 日本-68｜延迟2385ms｜纯净度24｜稳定3天
-  - 日本-69｜延迟2540ms｜纯净度24
-  - 日本-70｜延迟2819ms｜纯净度24｜稳定3天
-  - 日本-71｜延迟3268ms｜纯净度52｜稳定3天
-  - 日本-72｜延迟3507ms｜纯净度24｜稳定3天
-  - 日本-73｜延迟3833ms｜纯净度24｜稳定3天
-  - 日本-74｜延迟4392ms｜纯净度24
-  - 新加坡-01｜延迟548ms｜纯净度24｜稳定3天
-  - 新加坡-02｜延迟550ms｜纯净度24｜稳定3天
-  - 新加坡-03｜延迟552ms｜纯净度90｜稳定3天
-  - 新加坡-04｜延迟552ms｜纯净度24
-  - 新加坡-05｜延迟553ms｜纯净度90｜稳定2天
-  - 新加坡-06｜延迟553ms｜纯净度24
-  - 新加坡-07｜延迟553ms｜纯净度24
-  - 新加坡-08｜延迟554ms｜纯净度24｜稳定3天
-  - 新加坡-09｜延迟554ms｜纯净度24｜稳定3天
-  - 新加坡-10｜延迟555ms｜纯净度24｜稳定3天
+  - 香港-01｜延迟203ms｜纯净度90｜稳定3天
+  - 香港-02｜延迟218ms｜纯净度90｜稳定3天
+  - 香港-03｜延迟255ms｜纯净度90｜稳定2天
+  - 香港-04｜延迟255ms｜纯净度90｜稳定2天
+  - 香港-05｜延迟259ms｜纯净度90｜稳定2天
+  - 香港-06｜延迟274ms｜纯净度90｜稳定1天
+  - 香港-07｜延迟291ms｜纯净度90｜稳定3天
+  - 香港-08｜延迟292ms｜纯净度90｜稳定3天
+  - 香港-09｜延迟299ms｜纯净度90｜稳定3天
+  - 香港-10｜延迟301ms｜纯净度90｜稳定3天
+  - 香港-11｜延迟315ms｜纯净度90｜稳定2天
+  - 香港-12｜延迟491ms｜纯净度90｜稳定3天
+  - 香港-13｜延迟496ms｜纯净度90｜稳定3天
+  - 香港-14｜延迟501ms｜纯净度90｜稳定3天
+  - 香港-15｜延迟503ms｜纯净度90｜稳定3天
+  - 香港-16｜延迟521ms｜纯净度90｜稳定2天
+  - 香港-17｜延迟522ms｜纯净度90｜稳定2天
+  - 香港-18｜延迟551ms｜纯净度24｜稳定1天
+  - 香港-19｜延迟658ms｜纯净度52｜稳定3天
+  - 香港-20｜延迟664ms｜纯净度62｜稳定3天
+  - 香港-21｜延迟671ms｜纯净度24
+  - 香港-22｜延迟677ms｜纯净度90｜稳定3天
+  - 香港-23｜延迟680ms｜纯净度24｜稳定3天
+  - 香港-24｜延迟684ms｜纯净度24
+  - 香港-25｜延迟685ms｜纯净度90｜稳定2天
+  - 香港-26｜延迟685ms｜纯净度90
+  - 香港-27｜延迟686ms｜纯净度24
+  - 香港-28｜延迟687ms｜纯净度24
+  - 香港-29｜延迟688ms｜纯净度90
+  - 香港-30｜延迟694ms｜纯净度90｜稳定2天
+  - 香港-31｜延迟698ms｜纯净度52｜稳定2天
+  - 香港-32｜延迟703ms｜纯净度90｜稳定2天
+  - 香港-33｜延迟850ms｜纯净度62｜稳定3天
+  - 香港-34｜延迟961ms｜纯净度62｜稳定3天
+  - 香港-35｜延迟964ms｜纯净度62｜稳定3天
+  - 香港-36｜延迟965ms｜纯净度62｜稳定3天
+  - 香港-37｜延迟966ms｜纯净度62｜稳定3天
+  - 香港-38｜延迟968ms｜纯净度62｜稳定3天
+  - 香港-39｜延迟973ms｜纯净度62｜稳定3天
+  - 香港-40｜延迟978ms｜纯净度62｜稳定3天
+  - 香港-41｜延迟999ms｜纯净度62｜稳定3天
+  - 香港-42｜延迟1008ms｜纯净度24｜稳定3天
+  - 香港-43｜延迟1067ms｜纯净度24｜稳定2天
+  - 香港-44｜延迟1078ms｜纯净度24｜稳定1天
+  - 香港-45｜延迟1189ms｜纯净度52｜稳定1天
+  - 香港-46｜延迟1688ms｜纯净度90｜稳定1天
+  - 香港-47｜延迟1741ms｜纯净度90｜稳定1天
+  - 台湾-01｜延迟328ms｜纯净度62｜稳定3天
+  - 台湾-02｜延迟328ms｜纯净度62｜稳定3天
+  - 台湾-03｜延迟333ms｜纯净度62｜稳定3天
+  - 台湾-04｜延迟334ms｜纯净度62｜稳定3天
+  - 台湾-05｜延迟440ms｜纯净度62｜稳定2天
+  - 台湾-06｜延迟441ms｜纯净度62｜稳定3天
+  - 台湾-07｜延迟566ms｜纯净度90
+  - 台湾-08｜延迟574ms｜纯净度52｜稳定1天
+  - 台湾-09｜延迟607ms｜纯净度52｜稳定3天
+  - 台湾-10｜延迟685ms｜纯净度90｜稳定1天
+  - 台湾-11｜延迟795ms｜纯净度52
+  - 台湾-12｜延迟811ms｜纯净度90｜稳定3天
+  - 台湾-13｜延迟826ms｜纯净度90｜稳定3天
+  - 台湾-14｜延迟827ms｜纯净度90｜稳定2天
+  - 台湾-15｜延迟1835ms｜纯净度90｜稳定3天
+  - 日本-01｜延迟328ms｜纯净度62｜稳定1天
+  - 日本-02｜延迟328ms｜纯净度62
+  - 日本-03｜延迟331ms｜纯净度62｜稳定3天
+  - 日本-04｜延迟331ms｜纯净度62｜稳定1天
+  - 日本-05｜延迟332ms｜纯净度62
+  - 日本-06｜延迟333ms｜纯净度62｜稳定1天
+  - 日本-07｜延迟334ms｜纯净度52｜稳定1天
+  - 日本-08｜延迟340ms｜纯净度52｜稳定3天
+  - 日本-09｜延迟341ms｜纯净度52｜稳定3天
+  - 日本-10｜延迟343ms｜纯净度24｜稳定3天
+  - 日本-11｜延迟344ms｜纯净度24｜稳定3天
+  - 日本-12｜延迟345ms｜纯净度52｜稳定1天
+  - 日本-13｜延迟346ms｜纯净度52｜稳定3天
+  - 日本-14｜延迟346ms｜纯净度24｜稳定3天
+  - 日本-15｜延迟347ms｜纯净度52｜稳定3天
+  - 日本-16｜延迟347ms｜纯净度52｜稳定3天
+  - 日本-17｜延迟353ms｜纯净度62｜稳定3天
+  - 日本-18｜延迟354ms｜纯净度24｜稳定3天
+  - 日本-19｜延迟361ms｜纯净度62｜稳定1天
+  - 日本-20｜延迟363ms｜纯净度62｜稳定1天
+  - 日本-21｜延迟363ms｜纯净度62｜稳定1天
+  - 日本-22｜延迟447ms｜纯净度90｜稳定3天
+  - 日本-23｜延迟450ms｜纯净度90｜稳定3天
+  - 日本-24｜延迟450ms｜纯净度52｜稳定1天
+  - 日本-25｜延迟451ms｜纯净度52｜稳定1天
+  - 日本-26｜延迟452ms｜纯净度90｜稳定1天
+  - 日本-27｜延迟456ms｜纯净度52｜稳定1天
+  - 日本-28｜延迟474ms｜纯净度24｜稳定3天
+  - 日本-29｜延迟478ms｜纯净度52
+  - 日本-30｜延迟479ms｜纯净度52｜稳定1天
+  - 日本-31｜延迟479ms｜纯净度52｜稳定1天
+  - 日本-32｜延迟481ms｜纯净度24｜稳定3天
+  - 日本-33｜延迟481ms｜纯净度24｜稳定3天
+  - 日本-34｜延迟490ms｜纯净度24｜稳定3天
+  - 日本-35｜延迟508ms｜纯净度90｜稳定3天
+  - 日本-36｜延迟519ms｜纯净度52｜稳定1天
+  - 日本-37｜延迟525ms｜纯净度90｜稳定3天
+  - 日本-38｜延迟550ms｜纯净度24｜稳定3天
+  - 日本-39｜延迟560ms｜纯净度24｜稳定3天
+  - 日本-40｜延迟659ms｜纯净度62｜稳定3天
+  - 日本-41｜延迟680ms｜纯净度62｜稳定3天
+  - 日本-42｜延迟681ms｜纯净度52｜稳定3天
+  - 日本-43｜延迟691ms｜纯净度62｜稳定2天
+  - 日本-44｜延迟703ms｜纯净度52｜稳定3天
+  - 日本-45｜延迟705ms｜纯净度62
+  - 日本-46｜延迟705ms｜纯净度62｜稳定2天
+  - 日本-47｜延迟798ms｜纯净度24｜稳定3天
+  - 日本-48｜延迟892ms｜纯净度24｜稳定3天
+  - 日本-49｜延迟902ms｜纯净度24｜稳定3天
+  - 日本-50｜延迟951ms｜纯净度60｜稳定1天
+  - 日本-51｜延迟971ms｜纯净度90｜稳定3天
+  - 日本-52｜延迟1021ms｜纯净度60｜稳定1天
+  - 日本-53｜延迟1110ms｜纯净度24｜稳定3天
+  - 日本-54｜延迟1113ms｜纯净度24｜稳定3天
+  - 日本-55｜延迟1158ms｜纯净度90｜稳定1天
+  - 日本-56｜延迟1220ms｜纯净度24｜稳定3天
+  - 日本-57｜延迟1244ms｜纯净度52｜稳定3天
+  - 日本-58｜延迟1356ms｜纯净度60｜稳定3天
+  - 日本-59｜延迟1487ms｜纯净度90｜稳定1天
+  - 日本-60｜延迟1654ms｜纯净度24｜稳定2天
+  - 日本-61｜延迟1674ms｜纯净度24｜稳定3天
+  - 日本-62｜延迟1744ms｜纯净度62
+  - 日本-63｜延迟1820ms｜纯净度24｜稳定3天
+  - 日本-64｜延迟1839ms｜纯净度52｜稳定3天
+  - 日本-65｜延迟1861ms｜纯净度24｜稳定3天
+  - 日本-66｜延迟1913ms｜纯净度62｜稳定3天
+  - 日本-67｜延迟2097ms｜纯净度90｜稳定1天
+  - 日本-68｜延迟2365ms｜纯净度24｜稳定3天
+  - 日本-69｜延迟2765ms｜纯净度24｜稳定3天
+  - 日本-70｜延迟2804ms｜纯净度24｜稳定3天
+  - 日本-71｜延迟3005ms｜纯净度52｜稳定3天
+  - 日本-72｜延迟3418ms｜纯净度24｜稳定1天
+  - 日本-73｜延迟3770ms｜纯净度24｜稳定3天
+  - 日本-74｜延迟4804ms｜纯净度24｜稳定2天
+  - 新加坡-01｜延迟533ms｜纯净度24｜稳定1天
+  - 新加坡-02｜延迟534ms｜纯净度24｜稳定3天
+  - 新加坡-03｜延迟536ms｜纯净度90｜稳定3天
+  - 新加坡-04｜延迟536ms｜纯净度90｜稳定3天
+  - 新加坡-05｜延迟536ms｜纯净度24｜稳定3天
+  - 新加坡-06｜延迟538ms｜纯净度24｜稳定3天
+  - 新加坡-07｜延迟539ms｜纯净度24｜稳定3天
+  - 新加坡-08｜延迟539ms｜纯净度24｜稳定1天
+  - 新加坡-09｜延迟540ms｜纯净度24｜稳定1天
+  - 新加坡-10｜延迟542ms｜纯净度24｜稳定3天
+  - 新加坡-11｜延迟543ms｜纯净度24｜稳定1天
+  - 新加坡-12｜延迟544ms｜纯净度24｜稳定3天
+  - 新加坡-13｜延迟544ms｜纯净度24｜稳定3天
+  - 新加坡-14｜延迟546ms｜纯净度24｜稳定3天
 - name: 自动优选
   type: url-test
   proxies:
-  - 香港-01｜延迟196ms｜纯净度90｜稳定2天
-  - 香港-02｜延迟226ms｜纯净度90｜稳定3天
-  - 香港-03｜延迟250ms｜纯净度90｜稳定1天
-  - 香港-04｜延迟253ms｜纯净度90｜稳定3天
-  - 香港-05｜延迟257ms｜纯净度90｜稳定1天
-  - 香港-06｜延迟262ms｜纯净度90｜稳定3天
-  - 香港-07｜延迟265ms｜纯净度90
-  - 香港-08｜延迟295ms｜纯净度90｜稳定3天
-  - 香港-09｜延迟295ms｜纯净度90｜稳定1天
-  - 香港-10｜延迟300ms｜纯净度90｜稳定3天
-  - 香港-11｜延迟301ms｜纯净度90｜稳定1天
-  - 香港-12｜延迟503ms｜纯净度90｜稳定3天
-  - 香港-13｜延迟511ms｜纯净度90｜稳定3天
-  - 香港-14｜延迟539ms｜纯净度24
-  - 香港-15｜延迟540ms｜纯净度90｜稳定3天
-  - 香港-16｜延迟555ms｜纯净度90｜稳定3天
-  - 香港-17｜延迟654ms｜纯净度90｜稳定1天
-  - 香港-18｜延迟666ms｜纯净度24
-  - 香港-19｜延迟671ms｜纯净度24
-  - 香港-20｜延迟695ms｜纯净度90｜稳定1天
-  - 香港-21｜延迟703ms｜纯净度90｜稳定1天
-  - 香港-22｜延迟720ms｜纯净度62｜稳定3天
-  - 香港-23｜延迟772ms｜纯净度52｜稳定3天
-  - 香港-24｜延迟773ms｜纯净度24｜稳定3天
-  - 香港-25｜延迟787ms｜纯净度62｜稳定3天
-  - 香港-26｜延迟864ms｜纯净度90｜稳定1天
-  - 香港-27｜延迟879ms｜纯净度90｜稳定1天
-  - 香港-28｜延迟919ms｜纯净度90
-  - 香港-29｜延迟970ms｜纯净度62｜稳定2天
-  - 香港-30｜延迟973ms｜纯净度62｜稳定3天
-  - 香港-31｜延迟975ms｜纯净度62｜稳定3天
-  - 香港-32｜延迟980ms｜纯净度62｜稳定3天
-  - 香港-33｜延迟985ms｜纯净度62｜稳定3天
-  - 香港-34｜延迟986ms｜纯净度62｜稳定2天
-  - 香港-35｜延迟987ms｜纯净度62｜稳定2天
-  - 香港-36｜延迟988ms｜纯净度62｜稳定3天
-  - 香港-37｜延迟1069ms｜纯净度24
-  - 香港-38｜延迟1092ms｜纯净度24｜稳定2天
-  - 香港-39｜延迟1138ms｜纯净度52
-  - 香港-40｜延迟1157ms｜纯净度62｜稳定3天
-  - 香港-41｜延迟1318ms｜纯净度24｜稳定1天
-  - 香港-42｜延迟1635ms｜纯净度52
-  - 香港-43｜延迟1685ms｜纯净度52
-  - 香港-44｜延迟3029ms｜纯净度90
-  - 香港-45｜延迟3040ms｜纯净度90
-  - 香港-46｜延迟3072ms｜纯净度90｜稳定3天
-  - 香港-47｜延迟3244ms｜纯净度90｜稳定3天
-  - 香港-48｜延迟3271ms｜纯净度90｜稳定3天
-  - 香港-49｜延迟3297ms｜纯净度90｜稳定3天
-  - 香港-50｜延迟3370ms｜纯净度90｜稳定3天
-  - 香港-51｜延迟3472ms｜纯净度90｜稳定3天
-  - 香港-52｜延迟3489ms｜纯净度90｜稳定3天
-  - 香港-53｜延迟3795ms｜纯净度52｜稳定1天
-  - 香港-54｜延迟4002ms｜纯净度52｜稳定2天
-  - 香港-55｜延迟4074ms｜纯净度90｜稳定2天
-  - 台湾-01｜延迟395ms｜纯净度62｜稳定3天
-  - 台湾-02｜延迟397ms｜纯净度62｜稳定2天
-  - 台湾-03｜延迟403ms｜纯净度62｜稳定2天
-  - 台湾-04｜延迟407ms｜纯净度62｜稳定2天
-  - 台湾-05｜延迟536ms｜纯净度62｜稳定2天
-  - 台湾-06｜延迟545ms｜纯净度62｜稳定3天
-  - 台湾-07｜延迟610ms｜纯净度90
-  - 台湾-08｜延迟660ms｜纯净度52
-  - 台湾-09｜延迟670ms｜纯净度52｜稳定3天
-  - 台湾-10｜延迟766ms｜纯净度90
-  - 台湾-11｜延迟2644ms｜纯净度90｜稳定3天
-  - 日本-01｜延迟365ms｜纯净度52
-  - 日本-02｜延迟366ms｜纯净度52
-  - 日本-03｜延迟382ms｜纯净度52｜稳定3天
-  - 日本-04｜延迟383ms｜纯净度52｜稳定3天
-  - 日本-05｜延迟385ms｜纯净度24｜稳定3天
-  - 日本-06｜延迟385ms｜纯净度52｜稳定3天
-  - 日本-07｜延迟388ms｜纯净度52｜稳定3天
-  - 日本-08｜延迟391ms｜纯净度24｜稳定2天
-  - 日本-09｜延迟400ms｜纯净度62｜稳定3天
-  - 日本-10｜延迟416ms｜纯净度62
-  - 日本-11｜延迟442ms｜纯净度62
-  - 日本-12｜延迟443ms｜纯净度62
-  - 日本-13｜延迟445ms｜纯净度62｜稳定3天
-  - 日本-14｜延迟445ms｜纯净度62
-  - 日本-15｜延迟449ms｜纯净度62
-  - 日本-16｜延迟450ms｜纯净度62｜稳定1天
-  - 日本-17｜延迟490ms｜纯净度52
-  - 日本-18｜延迟494ms｜纯净度52
-  - 日本-19｜延迟495ms｜纯净度52
-  - 日本-20｜延迟496ms｜纯净度90｜稳定3天
-  - 日本-21｜延迟500ms｜纯净度90
-  - 日本-22｜延迟501ms｜纯净度52
-  - 日本-23｜延迟519ms｜纯净度24｜稳定3天
-  - 日本-24｜延迟521ms｜纯净度52
-  - 日本-25｜延迟523ms｜纯净度52
-  - 日本-26｜延迟535ms｜纯净度52｜稳定3天
-  - 日本-27｜延迟542ms｜纯净度24｜稳定3天
-  - 日本-28｜延迟546ms｜纯净度90｜稳定2天
-  - 日本-29｜延迟558ms｜纯净度90｜稳定2天
-  - 日本-30｜延迟559ms｜纯净度90｜稳定3天
-  - 日本-31｜延迟585ms｜纯净度24｜稳定3天
-  - 日本-32｜延迟592ms｜纯净度90｜稳定3天
-  - 日本-33｜延迟596ms｜纯净度24｜稳定3天
-  - 日本-34｜延迟606ms｜纯净度90
-  - 日本-35｜延迟719ms｜纯净度52
-  - 日本-36｜延迟744ms｜纯净度52｜稳定3天
-  - 日本-37｜延迟801ms｜纯净度60｜稳定3天
-  - 日本-38｜延迟837ms｜纯净度90｜稳定1天
-  - 日本-39｜延迟844ms｜纯净度90
-  - 日本-40｜延迟886ms｜纯净度52｜稳定3天
-  - 日本-41｜延迟898ms｜纯净度24｜稳定3天
-  - 日本-42｜延迟959ms｜纯净度52｜稳定3天
-  - 日本-43｜延迟979ms｜纯净度62｜稳定3天
-  - 日本-44｜延迟1000ms｜纯净度24｜稳定3天
-  - 日本-45｜延迟1010ms｜纯净度24｜稳定3天
-  - 日本-46｜延迟1117ms｜纯净度24｜稳定3天
-  - 日本-47｜延迟1174ms｜纯净度62｜稳定2天
-  - 日本-48｜延迟1301ms｜纯净度60｜稳定1天
-  - 日本-49｜延迟1320ms｜纯净度24｜稳定3天
-  - 日本-50｜延迟1402ms｜纯净度60｜稳定1天
-  - 日本-51｜延迟1427ms｜纯净度52｜稳定3天
-  - 日本-52｜延迟1525ms｜纯净度24｜稳定3天
-  - 日本-53｜延迟1595ms｜纯净度52
-  - 日本-54｜延迟1614ms｜纯净度24｜稳定3天
-  - 日本-55｜延迟1673ms｜纯净度62
-  - 日本-56｜延迟1686ms｜纯净度62｜稳定2天
-  - 日本-57｜延迟1706ms｜纯净度62｜稳定2天
-  - 日本-58｜延迟1777ms｜纯净度24｜稳定3天
-  - 日本-59｜延迟1873ms｜纯净度52｜稳定3天
-  - 日本-60｜延迟1887ms｜纯净度24｜稳定3天
-  - 日本-61｜延迟1900ms｜纯净度24｜稳定3天
-  - 日本-62｜延迟1910ms｜纯净度62｜稳定2天
-  - 日本-63｜延迟1934ms｜纯净度24｜稳定3天
-  - 日本-64｜延迟2009ms｜纯净度24｜稳定3天
-  - 日本-65｜延迟2059ms｜纯净度24｜稳定3天
-  - 日本-66｜延迟2134ms｜纯净度24｜稳定3天
-  - 日本-67｜延迟2230ms｜纯净度24｜稳定3天
-  - 日本-68｜延迟2385ms｜纯净度24｜稳定3天
-  - 日本-69｜延迟2540ms｜纯净度24
-  - 日本-70｜延迟2819ms｜纯净度24｜稳定3天
-  - 日本-71｜延迟3268ms｜纯净度52｜稳定3天
-  - 日本-72｜延迟3507ms｜纯净度24｜稳定3天
-  - 日本-73｜延迟3833ms｜纯净度24｜稳定3天
-  - 日本-74｜延迟4392ms｜纯净度24
-  - 新加坡-01｜延迟548ms｜纯净度24｜稳定3天
-  - 新加坡-02｜延迟550ms｜纯净度24｜稳定3天
-  - 新加坡-03｜延迟552ms｜纯净度90｜稳定3天
-  - 新加坡-04｜延迟552ms｜纯净度24
-  - 新加坡-05｜延迟553ms｜纯净度90｜稳定2天
-  - 新加坡-06｜延迟553ms｜纯净度24
-  - 新加坡-07｜延迟553ms｜纯净度24
-  - 新加坡-08｜延迟554ms｜纯净度24｜稳定3天
-  - 新加坡-09｜延迟554ms｜纯净度24｜稳定3天
-  - 新加坡-10｜延迟555ms｜纯净度24｜稳定3天
+  - 香港-01｜延迟203ms｜纯净度90｜稳定3天
+  - 香港-02｜延迟218ms｜纯净度90｜稳定3天
+  - 香港-03｜延迟255ms｜纯净度90｜稳定2天
+  - 香港-04｜延迟255ms｜纯净度90｜稳定2天
+  - 香港-05｜延迟259ms｜纯净度90｜稳定2天
+  - 香港-06｜延迟274ms｜纯净度90｜稳定1天
+  - 香港-07｜延迟291ms｜纯净度90｜稳定3天
+  - 香港-08｜延迟292ms｜纯净度90｜稳定3天
+  - 香港-09｜延迟299ms｜纯净度90｜稳定3天
+  - 香港-10｜延迟301ms｜纯净度90｜稳定3天
+  - 香港-11｜延迟315ms｜纯净度90｜稳定2天
+  - 香港-12｜延迟491ms｜纯净度90｜稳定3天
+  - 香港-13｜延迟496ms｜纯净度90｜稳定3天
+  - 香港-14｜延迟501ms｜纯净度90｜稳定3天
+  - 香港-15｜延迟503ms｜纯净度90｜稳定3天
+  - 香港-16｜延迟521ms｜纯净度90｜稳定2天
+  - 香港-17｜延迟522ms｜纯净度90｜稳定2天
+  - 香港-18｜延迟551ms｜纯净度24｜稳定1天
+  - 香港-19｜延迟658ms｜纯净度52｜稳定3天
+  - 香港-20｜延迟664ms｜纯净度62｜稳定3天
+  - 香港-21｜延迟671ms｜纯净度24
+  - 香港-22｜延迟677ms｜纯净度90｜稳定3天
+  - 香港-23｜延迟680ms｜纯净度24｜稳定3天
+  - 香港-24｜延迟684ms｜纯净度24
+  - 香港-25｜延迟685ms｜纯净度90｜稳定2天
+  - 香港-26｜延迟685ms｜纯净度90
+  - 香港-27｜延迟686ms｜纯净度24
+  - 香港-28｜延迟687ms｜纯净度24
+  - 香港-29｜延迟688ms｜纯净度90
+  - 香港-30｜延迟694ms｜纯净度90｜稳定2天
+  - 香港-31｜延迟698ms｜纯净度52｜稳定2天
+  - 香港-32｜延迟703ms｜纯净度90｜稳定2天
+  - 香港-33｜延迟850ms｜纯净度62｜稳定3天
+  - 香港-34｜延迟961ms｜纯净度62｜稳定3天
+  - 香港-35｜延迟964ms｜纯净度62｜稳定3天
+  - 香港-36｜延迟965ms｜纯净度62｜稳定3天
+  - 香港-37｜延迟966ms｜纯净度62｜稳定3天
+  - 香港-38｜延迟968ms｜纯净度62｜稳定3天
+  - 香港-39｜延迟973ms｜纯净度62｜稳定3天
+  - 香港-40｜延迟978ms｜纯净度62｜稳定3天
+  - 香港-41｜延迟999ms｜纯净度62｜稳定3天
+  - 香港-42｜延迟1008ms｜纯净度24｜稳定3天
+  - 香港-43｜延迟1067ms｜纯净度24｜稳定2天
+  - 香港-44｜延迟1078ms｜纯净度24｜稳定1天
+  - 香港-45｜延迟1189ms｜纯净度52｜稳定1天
+  - 香港-46｜延迟1688ms｜纯净度90｜稳定1天
+  - 香港-47｜延迟1741ms｜纯净度90｜稳定1天
+  - 台湾-01｜延迟328ms｜纯净度62｜稳定3天
+  - 台湾-02｜延迟328ms｜纯净度62｜稳定3天
+  - 台湾-03｜延迟333ms｜纯净度62｜稳定3天
+  - 台湾-04｜延迟334ms｜纯净度62｜稳定3天
+  - 台湾-05｜延迟440ms｜纯净度62｜稳定2天
+  - 台湾-06｜延迟441ms｜纯净度62｜稳定3天
+  - 台湾-07｜延迟566ms｜纯净度90
+  - 台湾-08｜延迟574ms｜纯净度52｜稳定1天
+  - 台湾-09｜延迟607ms｜纯净度52｜稳定3天
+  - 台湾-10｜延迟685ms｜纯净度90｜稳定1天
+  - 台湾-11｜延迟795ms｜纯净度52
+  - 台湾-12｜延迟811ms｜纯净度90｜稳定3天
+  - 台湾-13｜延迟826ms｜纯净度90｜稳定3天
+  - 台湾-14｜延迟827ms｜纯净度90｜稳定2天
+  - 台湾-15｜延迟1835ms｜纯净度90｜稳定3天
+  - 日本-01｜延迟328ms｜纯净度62｜稳定1天
+  - 日本-02｜延迟328ms｜纯净度62
+  - 日本-03｜延迟331ms｜纯净度62｜稳定3天
+  - 日本-04｜延迟331ms｜纯净度62｜稳定1天
+  - 日本-05｜延迟332ms｜纯净度62
+  - 日本-06｜延迟333ms｜纯净度62｜稳定1天
+  - 日本-07｜延迟334ms｜纯净度52｜稳定1天
+  - 日本-08｜延迟340ms｜纯净度52｜稳定3天
+  - 日本-09｜延迟341ms｜纯净度52｜稳定3天
+  - 日本-10｜延迟343ms｜纯净度24｜稳定3天
+  - 日本-11｜延迟344ms｜纯净度24｜稳定3天
+  - 日本-12｜延迟345ms｜纯净度52｜稳定1天
+  - 日本-13｜延迟346ms｜纯净度52｜稳定3天
+  - 日本-14｜延迟346ms｜纯净度24｜稳定3天
+  - 日本-15｜延迟347ms｜纯净度52｜稳定3天
+  - 日本-16｜延迟347ms｜纯净度52｜稳定3天
+  - 日本-17｜延迟353ms｜纯净度62｜稳定3天
+  - 日本-18｜延迟354ms｜纯净度24｜稳定3天
+  - 日本-19｜延迟361ms｜纯净度62｜稳定1天
+  - 日本-20｜延迟363ms｜纯净度62｜稳定1天
+  - 日本-21｜延迟363ms｜纯净度62｜稳定1天
+  - 日本-22｜延迟447ms｜纯净度90｜稳定3天
+  - 日本-23｜延迟450ms｜纯净度90｜稳定3天
+  - 日本-24｜延迟450ms｜纯净度52｜稳定1天
+  - 日本-25｜延迟451ms｜纯净度52｜稳定1天
+  - 日本-26｜延迟452ms｜纯净度90｜稳定1天
+  - 日本-27｜延迟456ms｜纯净度52｜稳定1天
+  - 日本-28｜延迟474ms｜纯净度24｜稳定3天
+  - 日本-29｜延迟478ms｜纯净度52
+  - 日本-30｜延迟479ms｜纯净度52｜稳定1天
+  - 日本-31｜延迟479ms｜纯净度52｜稳定1天
+  - 日本-32｜延迟481ms｜纯净度24｜稳定3天
+  - 日本-33｜延迟481ms｜纯净度24｜稳定3天
+  - 日本-34｜延迟490ms｜纯净度24｜稳定3天
+  - 日本-35｜延迟508ms｜纯净度90｜稳定3天
+  - 日本-36｜延迟519ms｜纯净度52｜稳定1天
+  - 日本-37｜延迟525ms｜纯净度90｜稳定3天
+  - 日本-38｜延迟550ms｜纯净度24｜稳定3天
+  - 日本-39｜延迟560ms｜纯净度24｜稳定3天
+  - 日本-40｜延迟659ms｜纯净度62｜稳定3天
+  - 日本-41｜延迟680ms｜纯净度62｜稳定3天
+  - 日本-42｜延迟681ms｜纯净度52｜稳定3天
+  - 日本-43｜延迟691ms｜纯净度62｜稳定2天
+  - 日本-44｜延迟703ms｜纯净度52｜稳定3天
+  - 日本-45｜延迟705ms｜纯净度62
+  - 日本-46｜延迟705ms｜纯净度62｜稳定2天
+  - 日本-47｜延迟798ms｜纯净度24｜稳定3天
+  - 日本-48｜延迟892ms｜纯净度24｜稳定3天
+  - 日本-49｜延迟902ms｜纯净度24｜稳定3天
+  - 日本-50｜延迟951ms｜纯净度60｜稳定1天
+  - 日本-51｜延迟971ms｜纯净度90｜稳定3天
+  - 日本-52｜延迟1021ms｜纯净度60｜稳定1天
+  - 日本-53｜延迟1110ms｜纯净度24｜稳定3天
+  - 日本-54｜延迟1113ms｜纯净度24｜稳定3天
+  - 日本-55｜延迟1158ms｜纯净度90｜稳定1天
+  - 日本-56｜延迟1220ms｜纯净度24｜稳定3天
+  - 日本-57｜延迟1244ms｜纯净度52｜稳定3天
+  - 日本-58｜延迟1356ms｜纯净度60｜稳定3天
+  - 日本-59｜延迟1487ms｜纯净度90｜稳定1天
+  - 日本-60｜延迟1654ms｜纯净度24｜稳定2天
+  - 日本-61｜延迟1674ms｜纯净度24｜稳定3天
+  - 日本-62｜延迟1744ms｜纯净度62
+  - 日本-63｜延迟1820ms｜纯净度24｜稳定3天
+  - 日本-64｜延迟1839ms｜纯净度52｜稳定3天
+  - 日本-65｜延迟1861ms｜纯净度24｜稳定3天
+  - 日本-66｜延迟1913ms｜纯净度62｜稳定3天
+  - 日本-67｜延迟2097ms｜纯净度90｜稳定1天
+  - 日本-68｜延迟2365ms｜纯净度24｜稳定3天
+  - 日本-69｜延迟2765ms｜纯净度24｜稳定3天
+  - 日本-70｜延迟2804ms｜纯净度24｜稳定3天
+  - 日本-71｜延迟3005ms｜纯净度52｜稳定3天
+  - 日本-72｜延迟3418ms｜纯净度24｜稳定1天
+  - 日本-73｜延迟3770ms｜纯净度24｜稳定3天
+  - 日本-74｜延迟4804ms｜纯净度24｜稳定2天
+  - 新加坡-01｜延迟533ms｜纯净度24｜稳定1天
+  - 新加坡-02｜延迟534ms｜纯净度24｜稳定3天
+  - 新加坡-03｜延迟536ms｜纯净度90｜稳定3天
+  - 新加坡-04｜延迟536ms｜纯净度90｜稳定3天
+  - 新加坡-05｜延迟536ms｜纯净度24｜稳定3天
+  - 新加坡-06｜延迟538ms｜纯净度24｜稳定3天
+  - 新加坡-07｜延迟539ms｜纯净度24｜稳定3天
+  - 新加坡-08｜延迟539ms｜纯净度24｜稳定1天
+  - 新加坡-09｜延迟540ms｜纯净度24｜稳定1天
+  - 新加坡-10｜延迟542ms｜纯净度24｜稳定3天
+  - 新加坡-11｜延迟543ms｜纯净度24｜稳定1天
+  - 新加坡-12｜延迟544ms｜纯净度24｜稳定3天
+  - 新加坡-13｜延迟544ms｜纯净度24｜稳定3天
+  - 新加坡-14｜延迟546ms｜纯净度24｜稳定3天
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
