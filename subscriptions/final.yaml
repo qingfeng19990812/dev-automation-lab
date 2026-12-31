@@ -18,17 +18,18 @@ proxies:
   network: tcp
   udp: true
 - name: 手动验证｜香港｜上海三网平均54ms｜2
-  type: vless
   server: 103.238.227.211
   port: 21003
+  type: vless
   uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-  udp: true
   tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
   reality-opts:
     public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
     short-id: eb9539689690d35c
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
 - name: 手动验证｜台湾｜上海三网平均62ms｜1
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 1443
@@ -37,13 +38,6 @@ proxies:
   type: http
   udp: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 手动验证｜台湾｜上海三网平均64ms｜2
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 443
-  server: tw4-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
 - name: 手动验证｜香港｜上海三网平均107ms｜3
   type: http
   server: 202.85.53.25
@@ -51,12 +45,15 @@ proxies:
   tls: true
   skip-cert-verify: true
 - name: 手动验证｜日本｜上海三网平均132ms｜1
+  password: ''
   port: 443
   server: fan.571589.xyz
   skip-cert-verify: true
   sni: fan.571589.xyz
   tls: true
   type: http
+  udp: true
+  x-toolall-mihomo: true
 - name: 手动验证｜新加坡｜上海三网平均217ms｜1
   port: 443
   server: 154.26.138.248
@@ -64,7 +61,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: 手动验证｜越南｜上海三网平均222ms｜1
   password: 480w0Yy4
   port: 62000
@@ -232,7 +228,6 @@ proxy-groups:
   - 手动验证｜香港｜上海三网平均46ms｜1
   - 手动验证｜香港｜上海三网平均54ms｜2
   - 手动验证｜台湾｜上海三网平均62ms｜1
-  - 手动验证｜台湾｜上海三网平均64ms｜2
   - 手动验证｜香港｜上海三网平均107ms｜3
   - 手动验证｜日本｜上海三网平均132ms｜1
   - 手动验证｜新加坡｜上海三网平均217ms｜1
@@ -263,7 +258,6 @@ proxy-groups:
   - 手动验证｜香港｜上海三网平均46ms｜1
   - 手动验证｜香港｜上海三网平均54ms｜2
   - 手动验证｜台湾｜上海三网平均62ms｜1
-  - 手动验证｜台湾｜上海三网平均64ms｜2
   - 手动验证｜香港｜上海三网平均107ms｜3
   - 手动验证｜日本｜上海三网平均132ms｜1
   - 手动验证｜新加坡｜上海三网平均217ms｜1
