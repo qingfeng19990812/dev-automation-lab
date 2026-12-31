@@ -947,13 +947,20 @@ def relay_verify(binary, records, alive_ids, moment, chunk_size=400,
                 for geo_url in ("https://api.ip.sb/geoip",
                                 "http://ip-api.com/json/",
                                 "https://ipapi.co/json/",
-                                "https://ifconfig.co/json"):
+                                "https://ifconfig.co/json",
+                                "https://ipinfo.io/json",
+                                "http://ip-api.com/json/?fields=countryCode",
+                                "https://api.country.is/",
+                                "https://get.geojs.io/v1/ip/country.json",
+                                "https://api.ip.sb/geoip",
+                                "http://ip-api.com/json/"):
                     try:
-                        with opener.open(geo_url, timeout=20) as resp:
+                        with opener.open(geo_url, timeout=30) as resp:
                             data = json.loads(resp.read().decode())
                         code = (data.get("country_code")
                                 or data.get("countryCode")
-                                or data.get("country_iso"))
+                                or data.get("country_iso")
+                                or data.get("country"))
                         if code:
                             geo = {"country_code": code}
                             break
