@@ -929,9 +929,16 @@ def relay_verify(binary, records, alive_ids, moment, chunk_size=400,
     Latency shown to the user comes from manual mainland monitoring
     sites.  Returns (relay_id, usable_ids) or (None, [])."""
     relays = [n for n in alive_ids if records[n].get("region") == "中国"]
+    # Also try known mainland endpoints even if they failed this round's
+    # overseas test or lost the 中国 label; exit verification decides.
+    for nid, rec in records.items():
+        if nid not in relays and (
+                rec.get("region") == "中国"
+                or rec.get("clash", {}).get("server") == "120.48.133.162"):
+            relays.append(nid)
     relays.sort(key=lambda n: records[n].get("latency_ms") or 10**9)
     relay_id = None
-    for cand in relays[:5]:
+    for cand in relays[:15]:
         try:
             with Mihomo(binary, records, [cand]) as core:
                 if not core.delay(cand, timeout_ms=15000):
@@ -1219,7 +1226,13 @@ def write_outputs(records, moment, out_dir: Path, all_limit=3000, best_limit=150
         return f"地区｜{region}｜{idx}"
     out_dir.mkdir(parents=True, exist_ok=True)
     final_doc = clash_document(records, final_ids, moment, name_fn=final_name)
-    (out_dir / "final.yaml").write_text(dump_yaml(final_doc))
+    # If relay verification failed this round, keep the previous final
+    # (with its relay tier) instead of publishing a manual-only file.
+    prev_final = out_dir / "final.yaml"
+    if not tier2 and prev_final.exists() and "链式验证" in prev_final.read_text():
+        print("[final] relay tier empty this round; keeping previous final.yaml", flush=True)
+    else:
+        prev_final.write_text(dump_yaml(final_doc))
     for label, ids in (("all", all_ids), ("best", best_ids),
                        ("latency", by_latency), ("region", by_region),
                        ("relay", relay_all)):
