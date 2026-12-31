@@ -1,57 +1,57 @@
 {
-  "generated_at": "2026-12-31T13:46:18+00:00",
-  "raw_candidates": 13368,
-  "parsed_candidates": 13265,
+  "generated_at": "2026-12-31T17:56:35+00:00",
+  "raw_candidates": 13291,
+  "parsed_candidates": 13183,
   "unique_this_run": 7617,
-  "known_nodes": 11089,
-  "tested": 11089,
+  "known_nodes": 11144,
+  "tested": 11144,
   "untested": 0,
   "test_coverage_percent": 100.0,
-  "alive_this_run": 3690,
+  "alive_this_run": 3689,
   "published_nodes_all_tested_this_run": true,
   "all_nodes": 3000,
   "best_nodes": 150,
-  "relay_verified_usable": 175,
+  "relay_verified_usable": 25,
   "relay_server": "120.48.133.162",
   "sources": [
     {
       "name": "passionsu-cn-yaml",
       "url": "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/cn.yaml",
       "ok": true,
-      "raw": 131,
-      "parsed": 130,
+      "raw": 97,
+      "parsed": 96,
       "error": ""
     },
     {
       "name": "passionsu-cn-txt",
       "url": "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/v2ray/cn.txt",
       "ok": true,
-      "raw": 9,
-      "parsed": 9,
+      "raw": 5,
+      "parsed": 5,
       "error": ""
     },
     {
       "name": "haiwanai-yaml",
       "url": "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml",
       "ok": true,
-      "raw": 116,
-      "parsed": 115,
+      "raw": 123,
+      "parsed": 122,
       "error": ""
     },
     {
       "name": "haiwanai-txt",
       "url": "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.txt",
       "ok": true,
-      "raw": 115,
-      "parsed": 115,
+      "raw": 122,
+      "parsed": 122,
       "error": ""
     },
     {
       "name": "free-nodes-v2rayfree",
       "url": "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub",
       "ok": true,
-      "raw": 18,
-      "parsed": 18,
+      "raw": 20,
+      "parsed": 20,
       "error": ""
     },
     {
@@ -74,16 +74,16 @@
       "name": "peasoft-list",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
       "ok": true,
-      "raw": 553,
-      "parsed": 552,
+      "raw": 524,
+      "parsed": 523,
       "error": ""
     },
     {
       "name": "peasoft-meta",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
       "ok": true,
-      "raw": 501,
-      "parsed": 496,
+      "raw": 475,
+      "parsed": 470,
       "error": ""
     },
     {
@@ -107,7 +107,7 @@
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt",
       "ok": true,
       "raw": 2000,
-      "parsed": 1982,
+      "parsed": 1977,
       "error": ""
     },
     {

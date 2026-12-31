@@ -4,7 +4,14 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 手动验证｜台湾｜上海三网平均64ms｜1
+- type: http
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  port: 1443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  name: 手动验证｜台湾｜上海三网平均62ms｜1
+- name: 手动验证｜台湾｜上海三网平均64ms｜2
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
   server: tw4-cdn-route.couldflare-cdn.com
@@ -20,8 +27,6 @@ proxies:
 - name: 手动验证｜日本｜上海三网平均132ms｜1
   port: 443
   server: fan.571589.xyz
-  skip-cert-verify: true
-  sni: fan.571589.xyz
   tls: true
   type: http
 - name: 手动验证｜新加坡｜上海三网平均217ms｜1
@@ -54,6 +59,7 @@ proxies:
   tls: true
   type: http
   udp: true
+  x-toolall-mihomo: true
 - name: 手动验证｜新加坡｜上海三网平均238ms｜3
   port: 443
   server: 154.26.139.27
@@ -61,7 +67,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: 手动验证｜新加坡｜上海三网平均242ms｜4
   password: c0a34a
   port: 62000
@@ -72,6 +77,7 @@ proxies:
   password: ZWCdC3C1
   port: 42000
   server: 103.248.150.166
+  skip-cert-verify: true
   type: socks5
   username: x0dM1dTw
 - name: 手动验证｜新加坡｜上海三网平均247ms｜5
@@ -115,14 +121,18 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 手动验证｜泰国｜上海三网平均283ms｜2
-  password: -D3s0GRfhYcd9Z4vaBy04ina
+- name: 手动验证｜泰国｜上海三网平均268ms｜2
+  password: YlRoWvE0dL_cUqS94wPeKnA4
   port: 62000
-  server: 87.83.236.186
-  tls: false
+  server: 87.84.49.245
   type: socks5
-  udp: true
+  username: ks878449260d
+- type: socks5
+  server: 87.83.236.186
+  port: 62000
   username: ks8783236c597
+  password: -D3s0GRfhYcd9Z4vaBy04ina
+  name: 手动验证｜泰国｜上海三网平均283ms｜3
 - name: 手动验证｜未知地区｜上海三网平均291ms｜2
   port: 9443
   server: 38.165.231.71
@@ -139,289 +149,101 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 手动验证｜泰国｜上海三网平均328ms｜3
+- name: 手动验证｜泰国｜上海三网平均328ms｜4
   password: 1pB7HV6u
   port: 42000
   server: 151.246.109.158
   type: socks5
   username: AJ3d9gJw
-- name: 链式验证｜香港｜2
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
-  type: socks5
-  username: socks
-- name: 链式验证｜香港｜3
-  type: socks5
-  server: 35.215.180.33
-  port: 1080
-  username: gw1dcb66
-  password: cY_rlXJ5llESxx6qRtTXm_u2NCl6QjSa
-- type: socks5
-  server: 8.210.157.145
-  port: 6666
-  username: '6666'
-  password: '6666'
-  name: 链式验证｜香港｜4
 - name: 链式验证｜日本｜3
   password: EGJDy5Kg
   port: 42000
   server: 103.248.150.66
   type: socks5
   username: paZFN3JA
-- type: socks5
-  server: 103.248.150.50
+- name: 链式验证｜日本｜4
+  password: J5rM2xL9
   port: 42000
-  username: paZFN3JA
-  password: EGJDy5Kg
-  name: 链式验证｜日本｜4
+  server: 103.248.150.238
+  type: socks5
+  username: tB4vN7qP
+- name: 链式验证｜新加坡｜11
+  port: 443
+  server: 154.26.139.29
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 链式验证｜新加坡｜12
+  port: 443
+  server: 154.26.138.186
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: 链式验证｜日本｜5
   port: 443
   server: 14.137.237.91
   skip-cert-verify: true
   tls: true
   type: http
-- name: 链式验证｜新加坡｜11
-  type: http
-  server: 66.42.49.247
-  port: 8443
-  tls: true
-  sni: 66.42.49.247
-  skip-cert-verify: true
-- name: 链式验证｜新加坡｜12
-  port: 443
-  server: 185.250.38.137
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 链式验证｜日本｜6
-  password: J5rM2xL9
-  port: 42000
-  server: 103.248.150.238
-  type: socks5
-  username: tB4vN7qP
-- type: http
-  server: jpgmo101-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  name: 链式验证｜日本｜7
-- name: 链式验证｜新加坡｜13
-  port: 443
-  server: 154.26.138.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 链式验证｜新加坡｜14
-  port: 443
-  server: 154.26.138.236
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 链式验证｜新加坡｜15
-  port: 443
-  server: 154.26.138.78
-  skip-cert-verify: true
-  sni: 154.26.138.78
-  tls: true
-  type: http
-- name: 链式验证｜新加坡｜16
-  port: 443
-  server: 154.26.139.24
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 链式验证｜新加坡｜17
-  port: 443
-  server: 194.233.73.140
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 链式验证｜新加坡｜18
-  port: 443
-  server: 154.26.138.244
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 链式验证｜新加坡｜19
-  port: 443
-  server: 154.26.138.246
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 链式验证｜新加坡｜20
-  port: 443
-  server: 154.26.138.229
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 链式验证｜新加坡｜21
-  port: 443
-  server: 154.26.138.249
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 链式验证｜印度尼西亚｜1
-  password: RRWtX6XP
-  port: 62000
-  server: 203.84.138.59
-  type: http
-  username: 9tcjLp2W
-- name: 链式验证｜印度尼西亚｜2
-  type: http
-  server: 103.86.117.202
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: 链式验证｜越南｜2
-  password: jHsK2gqs
-  port: 62000
-  server: 103.184.113.236
-  type: http
-  username: qT46DZLv
-- name: 链式验证｜泰国｜4
-  port: 9443
-  server: 103.58.150.11
-  skip-cert-verify: true
-  sni: 103.58.150.11
-  tls: true
-  type: http
-- name: 链式验证｜印度尼西亚｜3
-  password: APJ7RmY9
-  port: 62000
-  server: 202.155.99.180
-  type: socks5
-  username: gebHTLF6
-- name: 链式验证｜印度尼西亚｜4
-  password: APJ7RmY9
-  port: 62000
-  server: 202.155.99.222
-  type: socks5
-  username: gebHTLF6
 - name: 链式验证｜泰国｜5
-  password: Ksnervw2
-  port: 42000
-  server: 87.81.70.254
-  type: socks5
-  username: user2523
-- name: 链式验证｜泰国｜6
-  password: zku3Z7LD
-  port: 42000
-  server: 151.246.90.253
-  skip-cert-verify: true
-  type: socks5
-  username: q0LB0jjF
-- name: 链式验证｜泰国｜7
-  password: fAgE2jqK
-  port: 42000
-  server: 151.246.108.69
-  type: socks5
-  username: h87527jJ
-- name: 链式验证｜泰国｜8
-  password: Ksnervw2
-  port: 42000
-  server: 87.81.70.250
-  type: socks5
-  username: user2523
-- name: 链式验证｜泰国｜9
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: 42000
-  server: 103.14.164.30
-  type: socks5
-  username: route164JIa2CBPxfy
-- name: 链式验证｜越南｜3
-  type: socks5
-  server: 103.184.113.84
-  port: 62000
-  username: qT46DZLv
-  password: jHsK2gqs
-- name: 链式验证｜泰国｜10
-  password: fAgE2jqK
-  port: 42000
-  server: 151.246.108.99
-  type: socks5
-  username: h87527jJ
-- name: 链式验证｜泰国｜11
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-  port: 62000
-  server: 87.84.49.206
-  type: socks5
-  username: ks878449260d
-- name: 链式验证｜泰国｜12
   password: VAwyJQX0iKMJiyCw5UVK9wGH
   port: 42000
   server: 103.14.164.126
   type: socks5
   username: route164JIa2CBPxfy
-- name: 链式验证｜越南｜4
-  password: jHsK2gqs
-  port: 62000
-  server: 103.184.113.190
-  type: socks5
-  username: qT46DZLv
-- name: 链式验证｜泰国｜13
-  password: KT5hiU8o
-  port: 42000
-  server: 104.234.70.82
-  type: socks5
-  username: rnt2L4XO
-- name: 链式验证｜泰国｜14
+- name: 链式验证｜泰国｜6
   password: VAwyJQX0iKMJiyCw5UVK9wGH
   port: 42000
   server: 103.14.164.202
+  skip-cert-verify: true
   type: socks5
   username: route164JIa2CBPxfy
-- name: 链式验证｜泰国｜15
-  password: wJEDdr08
-  port: 42000
-  server: 102.129.139.224
-  type: socks5
-  username: 6ymFhLgB
-- name: 链式验证｜泰国｜16
-  type: socks5
-  server: 102.129.139.97
-  port: 42000
-  username: 6ymFhLgB
-  password: wJEDdr08
-- name: 链式验证｜泰国｜17
-  password: ao3W5ZML
-  port: 42000
-  server: 168.222.8.4
-  type: socks5
-  username: JPjarpW3
 - name: 链式验证｜中国｜1
   port: 443
   server: fan.240104.xyz
+  tls: true
+  type: http
+- name: 链式验证｜美国｜1
+  port: 443
+  server: 167.88.60.242
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 链式验证｜美国｜2
+  port: 9443
+  server: 149.102.227.91
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 链式验证｜法国｜1
+  password: null
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 链式验证｜德国｜1
+  port: 9002
+  server: 158.173.154.5
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- type: http
-  server: 102.244.78.61
-  port: 8084
-  name: 链式验证｜未知地区｜3
-- name: 链式验证｜美国｜1
-  password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
+- name: 链式验证｜德国｜2
+  type: http
+  server: 158.173.154.3
+  port: 9002
+  tls: true
   skip-cert-verify: true
-  type: socks5
-  username: JzufiJ62
-- name: 链式验证｜美国｜2
-  port: 44499
-  server: 45.61.188.134
-  type: socks5
 - name: 链式验证｜瑞典｜1
   port: 8443
   server: 77.221.136.60
@@ -429,205 +251,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 链式验证｜巴西｜1
-  port: 443
-  server: 134.65.17.77
-  skip-cert-verify: true
-  sni: 134.65.17.77
-  tls: true
-  type: http
-- name: 链式验证｜罗马尼亚｜1
-  password: null
-  port: 9002
-  server: 193.176.84.32
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 链式验证｜罗马尼亚｜2
-  password: None
-  port: 9002
-  server: 193.176.84.26
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 链式验证｜罗马尼亚｜3
-  password: None
-  port: 9002
-  server: 193.176.84.37
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 链式验证｜罗马尼亚｜4
-  password: 'null'
-  port: 9002
-  server: 193.176.84.34
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 链式验证｜罗马尼亚｜5
-  password: null
-  port: 9002
-  server: 193.176.84.39
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 链式验证｜罗马尼亚｜6
-  port: 9002
-  server: 193.176.84.27
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 链式验证｜罗马尼亚｜7
-  password: 'null'
-  port: 9002
-  server: 193.176.84.16
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 链式验证｜罗马尼亚｜8
-  password: None
-  port: 9002
-  server: 193.176.84.23
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 链式验证｜罗马尼亚｜9
-  password: None
-  port: 9002
-  server: 193.176.84.19
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 链式验证｜罗马尼亚｜10
-  port: 9002
-  server: 193.176.84.36
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: 链式验证｜罗马尼亚｜11
-  password: null
-  port: 9002
-  server: 193.176.84.35
-  skip-cert-verify: true
-  sni: 193.176.84.35
-  tls: true
-  type: http
-- name: 链式验证｜罗马尼亚｜12
-  port: 9002
-  server: 193.176.84.30
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-  udp: true
-- name: 链式验证｜罗马尼亚｜13
-  password: null
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 链式验证｜罗马尼亚｜14
-  password: null
-  port: 9002
-  server: 193.176.84.17
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 链式验证｜罗马尼亚｜15
-  port: 9002
-  server: 193.176.84.25
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 链式验证｜罗马尼亚｜16
-  port: 9002
-  server: 193.176.84.33
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 链式验证｜荷兰｜1
-  port: 443
-  server: 51.15.24.45
-  skip-cert-verify: true
-  sni: 51.15.24.45
-  tls: true
-  type: http
-- name: 链式验证｜罗马尼亚｜17
-  password: 'null'
-  port: 9002
-  server: 193.176.84.38
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 链式验证｜澳大利亚｜1
-  port: 443
-  server: 103.62.50.130
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 链式验证｜荷兰｜2
-  password: 'null'
-  port: 443
-  server: 185.140.209.235
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- type: socks5
-  server: 144.225.47.106
-  port: 42000
-  username: DJy1T0dt
-  password: sZnD8GTz
-  name: 链式验证｜墨西哥｜1
-- name: 链式验证｜罗马尼亚｜18
-  port: 9002
-  server: 193.176.84.29
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 链式验证｜罗马尼亚｜19
-  port: 9002
-  server: 193.176.84.40
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-  udp: true
-- name: 链式验证｜意大利｜1
-  password: JdFlrZhqHP
-  port: 1080
-  server: 69.16.157.244
-  skip-cert-verify: true
-  type: socks5
-  username: ufCobhydz4Wd
-- name: 链式验证｜波兰｜1
-  port: 1007
-  server: 57.128.231.218
-  skip-cert-verify: true
-  type: socks5
-- name: 其他协议｜vless｜手动验证｜香港｜上海三网平均46ms｜5
+- name: 其他协议｜vless｜手动验证｜香港｜上海三网平均46ms｜2
   server: 103.238.227.211
   port: 21004
   type: vless
@@ -640,7 +264,7 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: 其他协议｜vless｜手动验证｜香港｜上海三网平均54ms｜6
+- name: 其他协议｜vless｜手动验证｜香港｜上海三网平均54ms｜3
   type: vless
   server: 103.238.227.211
   port: 21003
@@ -653,7 +277,7 @@ proxies:
     public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
     short-id: eb9539689690d35c
 - client-fingerprint: firefox
-  name: 其他协议｜vless｜手动验证｜未知地区｜上海三网平均239ms｜4
+  name: 其他协议｜vless｜手动验证｜未知地区｜上海三网平均239ms｜3
   network: xhttp
   port: 8443
   server: 132.243.65.76
@@ -665,7 +289,7 @@ proxies:
   xhttp-opts:
     mode: packet-up
     path: /connect
-- name: 其他协议｜ss｜手动验证｜香港｜上海三网平均288ms｜7
+- name: 其他协议｜ss｜手动验证｜香港｜上海三网平均288ms｜4
   type: ss
   server: 157.254.25.9
   port: 19999
@@ -674,7 +298,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 其他协议｜vmess｜手动验证｜香港｜上海三网平均290ms｜8
+  name: 其他协议｜vmess｜手动验证｜香港｜上海三网平均290ms｜5
   port: 1270
   server: 157.254.25.8
   servername: xmfhlpy.com
@@ -683,7 +307,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 其他协议｜vmess｜手动验证｜未知地区｜上海三网平均297ms｜5
+- name: 其他协议｜vmess｜手动验证｜未知地区｜上海三网平均297ms｜4
   type: vmess
   server: 136.176.125.6
   port: 11371
@@ -693,33 +317,7 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 其他协议｜vless｜链式验证｜荷兰｜3
-  type: vless
-  server: 95.155.131.160
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 其他协议｜vless｜链式验证｜荷兰｜4
-  type: vless
-  server: 95.155.131.115
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 其他协议｜vless｜链式验证｜波兰｜2
+- name: 其他协议｜vless｜链式验证｜波兰｜1
   type: vless
   server: 177.202.71.170
   port: 443
@@ -728,353 +326,47 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: plcdn-a1.msemse.ru
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
     public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
     short-id: '58b281371fb21d07'
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 其他协议｜hysteria｜链式验证｜美国｜3
-  port: 25672
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 其他协议｜hysteria｜链式验证｜美国｜4
-  password: dongtaiwang.com
-  port: 25672
-  server: 137.175.82.43
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    method: GET
-    path:
-    - /api/v1/stream
-  name: 其他协议｜vless｜链式验证｜德国｜1
-  network: http
-  packet-encoding: none
-  port: 80
-  server: grs2.camellora1.ir
-  servername: grs2.camellora1.ir
-  tls: false
+- name: 其他协议｜vless｜链式验证｜荷兰｜1
+  server: 95.155.131.160
+  port: 52014
   type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- name: 其他协议｜vless｜链式验证｜俄罗斯｜1
-  server: cdn.playremote.stream
-  port: 443
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
-  alpn:
-  - http/1.1
-  packet-encoding: xudp
-  servername: cdn.playremote.stream
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 其他协议｜hysteria｜链式验证｜美国｜5
-  port: 25671
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 其他协议｜hysteria｜链式验证｜美国｜6
-  port: 20022
-  protocol: udp
-  server: 137.175.82.44
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 20
-  name: 其他协议｜hysteria｜链式验证｜美国｜7
-  port: 25674
-  protocol: udp
-  server: 38.174.184.195
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 20
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 其他协议｜hysteria｜链式验证｜美国｜8
-  port: 20022
-  server: 137.175.82.42
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '20'
-  name: 其他协议｜hysteria｜链式验证｜法国｜1
-  port: 55668
-  server: 195.154.44.227
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 其他协议｜hysteria｜链式验证｜法国｜2
-  port: 36699
-  protocol: udp
-  server: 163.172.117.163
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 其他协议｜hysteria｜链式验证｜法国｜3
-  port: 24667
-  protocol: udp
-  server: 62.210.70.191
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 其他协议｜hysteria｜链式验证｜美国｜9
-  port: 35678
-  protocol: udp
-  server: 204.202.24.21
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 其他协议｜hysteria｜链式验证｜美国｜10
-  password: dongtaiwang.com
-  port: 20022
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 其他协议｜hysteria｜链式验证｜美国｜11
-  port: 11008
-  protocol: udp
-  server: 38.6.222.132
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '55'
-  name: 其他协议｜hysteria｜链式验证｜美国｜12
-  port: 22335
-  server: 198.200.57.142
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 其他协议｜hysteria｜链式验证｜法国｜4
-  port: 33221
-  protocol: udp
-  server: 62.210.70.191
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: 11
-- name: 其他协议｜vmess｜链式验证｜美国｜13
-  type: vmess
-  server: guanwang.awsno.com
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: 其他协议｜vless｜链式验证｜美国｜14
-  server: 84.75.64.238
-  port: 443
-  type: vless
-  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
-  tls: true
+  flow: xtls-rprx-vision
   reality-opts:
-    public-key: U4KImCJ38rfcb5KnL4dTGstVuAtXcfek2SoMUn6mmyU
-    short-id: dfc038354e83b80e
-  servername: ad9b92x.pl4.fernpath.top
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: random
-  network: xhttp
-  xhttp-opts:
-    path: /ae6ebfd243fc
-    host: ad9b92x.pl4.fernpath.top
-    mode: auto
+  network: tcp
   udp: true
-- name: 其他协议｜vless｜链式验证｜荷兰｜5
+- name: 其他协议｜vless｜链式验证｜荷兰｜2
   type: vless
   server: 79.182.39.16
   port: 443
   udp: true
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
-  servername: e60833x.nl7.h1clayd.click
+  servername: 15b171g.nl7.h1clayd.click
   client-fingerprint: chrome
   reality-opts:
-    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
-    short-id: '2d2598d60447a967'
-  network: xhttp
-  xhttp-opts:
-    path: /d20896a4ce30
-    host: 79.182.39.16
-- name: 其他协议｜ss｜链式验证｜德国｜2
-  type: ss
-  server: 57.129.76.111
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 其他协议｜hysteria｜链式验证｜美国｜15
-  port: 11008
-  protocol: udp
-  server: 38.6.222.131
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
-- name: 其他协议｜vless｜链式验证｜美国｜16
-  type: vless
-  server: 188.114.99.137
-  port: 2083
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM---Npv_iR---Npv_iR---Npv_iR---Npv_iR---Npv_iR---Npv_iR---Npv_iR
-    headers:
-      Host: site.check-looks.space
-- name: 其他协议｜vless｜链式验证｜美国｜17
-  type: vless
-  server: 38.91.100.217
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 100
-  name: 其他协议｜hysteria｜链式验证｜美国｜18
-  port: 35678
-  protocol: udp
-  server: 204.202.24.20
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 100
-- name: 其他协议｜vless｜链式验证｜德国｜3
-  type: vless
-  server: 57.129.76.111
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: '50a749f0eccb628c'
+  network: grpc
+  grpc-opts:
+    grpc-service-name: '5b79e8a94241'
 proxy-groups:
 - name: 节点选择
   type: select
   proxies:
   - 自动优选
   - DIRECT
-  - 手动验证｜台湾｜上海三网平均64ms｜1
+  - 手动验证｜台湾｜上海三网平均62ms｜1
+  - 手动验证｜台湾｜上海三网平均64ms｜2
   - 手动验证｜香港｜上海三网平均107ms｜1
   - 手动验证｜日本｜上海三网平均132ms｜1
   - 手动验证｜新加坡｜上海三网平均217ms｜1
@@ -1090,119 +382,39 @@ proxy-groups:
   - 手动验证｜新加坡｜上海三网平均263ms｜8
   - 手动验证｜泰国｜上海三网平均266ms｜1
   - 手动验证｜新加坡｜上海三网平均268ms｜9
-  - 手动验证｜泰国｜上海三网平均283ms｜2
+  - 手动验证｜泰国｜上海三网平均268ms｜2
+  - 手动验证｜泰国｜上海三网平均283ms｜3
   - 手动验证｜未知地区｜上海三网平均291ms｜2
   - 手动验证｜新加坡｜上海三网平均318ms｜10
-  - 手动验证｜泰国｜上海三网平均328ms｜3
-  - 链式验证｜香港｜2
-  - 链式验证｜香港｜3
-  - 链式验证｜香港｜4
+  - 手动验证｜泰国｜上海三网平均328ms｜4
   - 链式验证｜日本｜3
   - 链式验证｜日本｜4
-  - 链式验证｜日本｜5
   - 链式验证｜新加坡｜11
   - 链式验证｜新加坡｜12
-  - 链式验证｜日本｜6
-  - 链式验证｜日本｜7
-  - 链式验证｜新加坡｜13
-  - 链式验证｜新加坡｜14
-  - 链式验证｜新加坡｜15
-  - 链式验证｜新加坡｜16
-  - 链式验证｜新加坡｜17
-  - 链式验证｜新加坡｜18
-  - 链式验证｜新加坡｜19
-  - 链式验证｜新加坡｜20
-  - 链式验证｜新加坡｜21
-  - 链式验证｜印度尼西亚｜1
-  - 链式验证｜印度尼西亚｜2
-  - 链式验证｜越南｜2
-  - 链式验证｜泰国｜4
-  - 链式验证｜印度尼西亚｜3
-  - 链式验证｜印度尼西亚｜4
+  - 链式验证｜日本｜5
   - 链式验证｜泰国｜5
   - 链式验证｜泰国｜6
-  - 链式验证｜泰国｜7
-  - 链式验证｜泰国｜8
-  - 链式验证｜泰国｜9
-  - 链式验证｜越南｜3
-  - 链式验证｜泰国｜10
-  - 链式验证｜泰国｜11
-  - 链式验证｜泰国｜12
-  - 链式验证｜越南｜4
-  - 链式验证｜泰国｜13
-  - 链式验证｜泰国｜14
-  - 链式验证｜泰国｜15
-  - 链式验证｜泰国｜16
-  - 链式验证｜泰国｜17
   - 链式验证｜中国｜1
-  - 链式验证｜未知地区｜3
   - 链式验证｜美国｜1
   - 链式验证｜美国｜2
+  - 链式验证｜法国｜1
+  - 链式验证｜德国｜1
+  - 链式验证｜德国｜2
   - 链式验证｜瑞典｜1
-  - 链式验证｜巴西｜1
-  - 链式验证｜罗马尼亚｜1
-  - 链式验证｜罗马尼亚｜2
-  - 链式验证｜罗马尼亚｜3
-  - 链式验证｜罗马尼亚｜4
-  - 链式验证｜罗马尼亚｜5
-  - 链式验证｜罗马尼亚｜6
-  - 链式验证｜罗马尼亚｜7
-  - 链式验证｜罗马尼亚｜8
-  - 链式验证｜罗马尼亚｜9
-  - 链式验证｜罗马尼亚｜10
-  - 链式验证｜罗马尼亚｜11
-  - 链式验证｜罗马尼亚｜12
-  - 链式验证｜罗马尼亚｜13
-  - 链式验证｜罗马尼亚｜14
-  - 链式验证｜罗马尼亚｜15
-  - 链式验证｜罗马尼亚｜16
-  - 链式验证｜荷兰｜1
-  - 链式验证｜罗马尼亚｜17
-  - 链式验证｜澳大利亚｜1
-  - 链式验证｜荷兰｜2
-  - 链式验证｜墨西哥｜1
-  - 链式验证｜罗马尼亚｜18
-  - 链式验证｜罗马尼亚｜19
-  - 链式验证｜意大利｜1
-  - 链式验证｜波兰｜1
-  - 其他协议｜vless｜手动验证｜香港｜上海三网平均46ms｜5
-  - 其他协议｜vless｜手动验证｜香港｜上海三网平均54ms｜6
-  - 其他协议｜vless｜手动验证｜未知地区｜上海三网平均239ms｜4
-  - 其他协议｜ss｜手动验证｜香港｜上海三网平均288ms｜7
-  - 其他协议｜vmess｜手动验证｜香港｜上海三网平均290ms｜8
-  - 其他协议｜vmess｜手动验证｜未知地区｜上海三网平均297ms｜5
-  - 其他协议｜vless｜链式验证｜荷兰｜3
-  - 其他协议｜vless｜链式验证｜荷兰｜4
-  - 其他协议｜vless｜链式验证｜波兰｜2
-  - 其他协议｜hysteria｜链式验证｜美国｜3
-  - 其他协议｜hysteria｜链式验证｜美国｜4
-  - 其他协议｜vless｜链式验证｜德国｜1
-  - 其他协议｜vless｜链式验证｜俄罗斯｜1
-  - 其他协议｜hysteria｜链式验证｜美国｜5
-  - 其他协议｜hysteria｜链式验证｜美国｜6
-  - 其他协议｜hysteria｜链式验证｜美国｜7
-  - 其他协议｜hysteria｜链式验证｜美国｜8
-  - 其他协议｜hysteria｜链式验证｜法国｜1
-  - 其他协议｜hysteria｜链式验证｜法国｜2
-  - 其他协议｜hysteria｜链式验证｜法国｜3
-  - 其他协议｜hysteria｜链式验证｜美国｜9
-  - 其他协议｜hysteria｜链式验证｜美国｜10
-  - 其他协议｜hysteria｜链式验证｜美国｜11
-  - 其他协议｜hysteria｜链式验证｜美国｜12
-  - 其他协议｜hysteria｜链式验证｜法国｜4
-  - 其他协议｜vmess｜链式验证｜美国｜13
-  - 其他协议｜vless｜链式验证｜美国｜14
-  - 其他协议｜vless｜链式验证｜荷兰｜5
-  - 其他协议｜ss｜链式验证｜德国｜2
-  - 其他协议｜hysteria｜链式验证｜美国｜15
-  - 其他协议｜vless｜链式验证｜美国｜16
-  - 其他协议｜vless｜链式验证｜美国｜17
-  - 其他协议｜hysteria｜链式验证｜美国｜18
-  - 其他协议｜vless｜链式验证｜德国｜3
+  - 其他协议｜vless｜手动验证｜香港｜上海三网平均46ms｜2
+  - 其他协议｜vless｜手动验证｜香港｜上海三网平均54ms｜3
+  - 其他协议｜vless｜手动验证｜未知地区｜上海三网平均239ms｜3
+  - 其他协议｜ss｜手动验证｜香港｜上海三网平均288ms｜4
+  - 其他协议｜vmess｜手动验证｜香港｜上海三网平均290ms｜5
+  - 其他协议｜vmess｜手动验证｜未知地区｜上海三网平均297ms｜4
+  - 其他协议｜vless｜链式验证｜波兰｜1
+  - 其他协议｜vless｜链式验证｜荷兰｜1
+  - 其他协议｜vless｜链式验证｜荷兰｜2
 - name: 自动优选
   type: url-test
   proxies:
-  - 手动验证｜台湾｜上海三网平均64ms｜1
+  - 手动验证｜台湾｜上海三网平均62ms｜1
+  - 手动验证｜台湾｜上海三网平均64ms｜2
   - 手动验证｜香港｜上海三网平均107ms｜1
   - 手动验证｜日本｜上海三网平均132ms｜1
   - 手动验证｜新加坡｜上海三网平均217ms｜1
@@ -1218,115 +430,34 @@ proxy-groups:
   - 手动验证｜新加坡｜上海三网平均263ms｜8
   - 手动验证｜泰国｜上海三网平均266ms｜1
   - 手动验证｜新加坡｜上海三网平均268ms｜9
-  - 手动验证｜泰国｜上海三网平均283ms｜2
+  - 手动验证｜泰国｜上海三网平均268ms｜2
+  - 手动验证｜泰国｜上海三网平均283ms｜3
   - 手动验证｜未知地区｜上海三网平均291ms｜2
   - 手动验证｜新加坡｜上海三网平均318ms｜10
-  - 手动验证｜泰国｜上海三网平均328ms｜3
-  - 链式验证｜香港｜2
-  - 链式验证｜香港｜3
-  - 链式验证｜香港｜4
+  - 手动验证｜泰国｜上海三网平均328ms｜4
   - 链式验证｜日本｜3
   - 链式验证｜日本｜4
-  - 链式验证｜日本｜5
   - 链式验证｜新加坡｜11
   - 链式验证｜新加坡｜12
-  - 链式验证｜日本｜6
-  - 链式验证｜日本｜7
-  - 链式验证｜新加坡｜13
-  - 链式验证｜新加坡｜14
-  - 链式验证｜新加坡｜15
-  - 链式验证｜新加坡｜16
-  - 链式验证｜新加坡｜17
-  - 链式验证｜新加坡｜18
-  - 链式验证｜新加坡｜19
-  - 链式验证｜新加坡｜20
-  - 链式验证｜新加坡｜21
-  - 链式验证｜印度尼西亚｜1
-  - 链式验证｜印度尼西亚｜2
-  - 链式验证｜越南｜2
-  - 链式验证｜泰国｜4
-  - 链式验证｜印度尼西亚｜3
-  - 链式验证｜印度尼西亚｜4
+  - 链式验证｜日本｜5
   - 链式验证｜泰国｜5
   - 链式验证｜泰国｜6
-  - 链式验证｜泰国｜7
-  - 链式验证｜泰国｜8
-  - 链式验证｜泰国｜9
-  - 链式验证｜越南｜3
-  - 链式验证｜泰国｜10
-  - 链式验证｜泰国｜11
-  - 链式验证｜泰国｜12
-  - 链式验证｜越南｜4
-  - 链式验证｜泰国｜13
-  - 链式验证｜泰国｜14
-  - 链式验证｜泰国｜15
-  - 链式验证｜泰国｜16
-  - 链式验证｜泰国｜17
   - 链式验证｜中国｜1
-  - 链式验证｜未知地区｜3
   - 链式验证｜美国｜1
   - 链式验证｜美国｜2
+  - 链式验证｜法国｜1
+  - 链式验证｜德国｜1
+  - 链式验证｜德国｜2
   - 链式验证｜瑞典｜1
-  - 链式验证｜巴西｜1
-  - 链式验证｜罗马尼亚｜1
-  - 链式验证｜罗马尼亚｜2
-  - 链式验证｜罗马尼亚｜3
-  - 链式验证｜罗马尼亚｜4
-  - 链式验证｜罗马尼亚｜5
-  - 链式验证｜罗马尼亚｜6
-  - 链式验证｜罗马尼亚｜7
-  - 链式验证｜罗马尼亚｜8
-  - 链式验证｜罗马尼亚｜9
-  - 链式验证｜罗马尼亚｜10
-  - 链式验证｜罗马尼亚｜11
-  - 链式验证｜罗马尼亚｜12
-  - 链式验证｜罗马尼亚｜13
-  - 链式验证｜罗马尼亚｜14
-  - 链式验证｜罗马尼亚｜15
-  - 链式验证｜罗马尼亚｜16
-  - 链式验证｜荷兰｜1
-  - 链式验证｜罗马尼亚｜17
-  - 链式验证｜澳大利亚｜1
-  - 链式验证｜荷兰｜2
-  - 链式验证｜墨西哥｜1
-  - 链式验证｜罗马尼亚｜18
-  - 链式验证｜罗马尼亚｜19
-  - 链式验证｜意大利｜1
-  - 链式验证｜波兰｜1
-  - 其他协议｜vless｜手动验证｜香港｜上海三网平均46ms｜5
-  - 其他协议｜vless｜手动验证｜香港｜上海三网平均54ms｜6
-  - 其他协议｜vless｜手动验证｜未知地区｜上海三网平均239ms｜4
-  - 其他协议｜ss｜手动验证｜香港｜上海三网平均288ms｜7
-  - 其他协议｜vmess｜手动验证｜香港｜上海三网平均290ms｜8
-  - 其他协议｜vmess｜手动验证｜未知地区｜上海三网平均297ms｜5
-  - 其他协议｜vless｜链式验证｜荷兰｜3
-  - 其他协议｜vless｜链式验证｜荷兰｜4
-  - 其他协议｜vless｜链式验证｜波兰｜2
-  - 其他协议｜hysteria｜链式验证｜美国｜3
-  - 其他协议｜hysteria｜链式验证｜美国｜4
-  - 其他协议｜vless｜链式验证｜德国｜1
-  - 其他协议｜vless｜链式验证｜俄罗斯｜1
-  - 其他协议｜hysteria｜链式验证｜美国｜5
-  - 其他协议｜hysteria｜链式验证｜美国｜6
-  - 其他协议｜hysteria｜链式验证｜美国｜7
-  - 其他协议｜hysteria｜链式验证｜美国｜8
-  - 其他协议｜hysteria｜链式验证｜法国｜1
-  - 其他协议｜hysteria｜链式验证｜法国｜2
-  - 其他协议｜hysteria｜链式验证｜法国｜3
-  - 其他协议｜hysteria｜链式验证｜美国｜9
-  - 其他协议｜hysteria｜链式验证｜美国｜10
-  - 其他协议｜hysteria｜链式验证｜美国｜11
-  - 其他协议｜hysteria｜链式验证｜美国｜12
-  - 其他协议｜hysteria｜链式验证｜法国｜4
-  - 其他协议｜vmess｜链式验证｜美国｜13
-  - 其他协议｜vless｜链式验证｜美国｜14
-  - 其他协议｜vless｜链式验证｜荷兰｜5
-  - 其他协议｜ss｜链式验证｜德国｜2
-  - 其他协议｜hysteria｜链式验证｜美国｜15
-  - 其他协议｜vless｜链式验证｜美国｜16
-  - 其他协议｜vless｜链式验证｜美国｜17
-  - 其他协议｜hysteria｜链式验证｜美国｜18
-  - 其他协议｜vless｜链式验证｜德国｜3
+  - 其他协议｜vless｜手动验证｜香港｜上海三网平均46ms｜2
+  - 其他协议｜vless｜手动验证｜香港｜上海三网平均54ms｜3
+  - 其他协议｜vless｜手动验证｜未知地区｜上海三网平均239ms｜3
+  - 其他协议｜ss｜手动验证｜香港｜上海三网平均288ms｜4
+  - 其他协议｜vmess｜手动验证｜香港｜上海三网平均290ms｜5
+  - 其他协议｜vmess｜手动验证｜未知地区｜上海三网平均297ms｜4
+  - 其他协议｜vless｜链式验证｜波兰｜1
+  - 其他协议｜vless｜链式验证｜荷兰｜1
+  - 其他协议｜vless｜链式验证｜荷兰｜2
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
