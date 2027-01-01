@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-31T17:56:35+00:00",
-  "raw_candidates": 13291,
-  "parsed_candidates": 13183,
-  "unique_this_run": 7617,
-  "known_nodes": 11144,
-  "tested": 11144,
+  "generated_at": "2026-12-31T23:41:55+00:00",
+  "raw_candidates": 13261,
+  "parsed_candidates": 13147,
+  "unique_this_run": 7641,
+  "known_nodes": 11135,
+  "tested": 11135,
   "untested": 0,
   "test_coverage_percent": 100.0,
-  "alive_this_run": 3689,
+  "alive_this_run": 3878,
   "published_nodes_all_tested_this_run": true,
   "all_nodes": 3000,
   "best_nodes": 150,
-  "relay_verified_usable": 25,
+  "relay_verified_usable": 388,
   "relay_server": "120.48.133.162",
   "sources": [
     {
@@ -74,16 +74,16 @@
       "name": "peasoft-list",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
       "ok": true,
-      "raw": 524,
-      "parsed": 523,
+      "raw": 545,
+      "parsed": 544,
       "error": ""
     },
     {
       "name": "peasoft-meta",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
       "ok": true,
-      "raw": 475,
-      "parsed": 470,
+      "raw": 500,
+      "parsed": 497,
       "error": ""
     },
     {
@@ -107,15 +107,15 @@
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt",
       "ok": true,
       "raw": 2000,
-      "parsed": 1977,
+      "parsed": 1971,
       "error": ""
     },
     {
       "name": "barry-far-all",
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt",
       "ok": true,
-      "raw": 8132,
-      "parsed": 8082,
+      "raw": 8056,
+      "parsed": 8004,
       "error": ""
     },
     {
