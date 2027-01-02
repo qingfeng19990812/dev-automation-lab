@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:37:25+00:00",
+  "generated_at": "2027-01-02T07:38:12+00:00",
   "raw_candidates": 12092,
   "parsed_candidates": 11966,
   "unique_this_run": 7180,
@@ -7,11 +7,11 @@
   "tested": 11606,
   "untested": 0,
   "test_coverage_percent": 100.0,
-  "alive_this_run": 4081,
+  "alive_this_run": 4074,
   "published_nodes_all_tested_this_run": true,
   "all_nodes": 3000,
   "best_nodes": 150,
-  "relay_verified_usable": 649,
+  "relay_verified_usable": 539,
   "relay_server": "120.48.133.162",
   "sources": [
     {
