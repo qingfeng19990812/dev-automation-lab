@@ -1,17 +1,17 @@
 {
-  "generated_at": "2027-01-02T07:38:12+00:00",
-  "raw_candidates": 12092,
-  "parsed_candidates": 11966,
-  "unique_this_run": 7180,
-  "known_nodes": 11606,
-  "tested": 11606,
+  "generated_at": "2027-01-02T14:44:36+00:00",
+  "raw_candidates": 10588,
+  "parsed_candidates": 10446,
+  "unique_this_run": 6597,
+  "known_nodes": 12152,
+  "tested": 12152,
   "untested": 0,
   "test_coverage_percent": 100.0,
-  "alive_this_run": 4074,
+  "alive_this_run": 4117,
   "published_nodes_all_tested_this_run": true,
   "all_nodes": 3000,
   "best_nodes": 150,
-  "relay_verified_usable": 539,
+  "relay_verified_usable": 288,
   "relay_server": "120.48.133.162",
   "sources": [
     {
@@ -34,16 +34,16 @@
       "name": "haiwanai-yaml",
       "url": "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml",
       "ok": true,
-      "raw": 114,
-      "parsed": 113,
+      "raw": 118,
+      "parsed": 117,
       "error": ""
     },
     {
       "name": "haiwanai-txt",
       "url": "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.txt",
       "ok": true,
-      "raw": 113,
-      "parsed": 113,
+      "raw": 117,
+      "parsed": 117,
       "error": ""
     },
     {
@@ -74,32 +74,32 @@
       "name": "peasoft-list",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
       "ok": true,
-      "raw": 495,
-      "parsed": 495,
+      "raw": 428,
+      "parsed": 426,
       "error": ""
     },
     {
       "name": "peasoft-meta",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
       "ok": true,
-      "raw": 459,
-      "parsed": 454,
+      "raw": 393,
+      "parsed": 388,
       "error": ""
     },
     {
       "name": "ermaozi-v2ray",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt",
       "ok": true,
-      "raw": 541,
-      "parsed": 541,
+      "raw": 549,
+      "parsed": 547,
       "error": ""
     },
     {
       "name": "ermaozi-clash",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
-      "raw": 481,
-      "parsed": 464,
+      "raw": 534,
+      "parsed": 516,
       "error": ""
     },
     {
@@ -107,39 +107,39 @@
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt",
       "ok": true,
       "raw": 2000,
-      "parsed": 1960,
+      "parsed": 1964,
       "error": ""
     },
     {
       "name": "barry-far-all",
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt",
       "ok": true,
-      "raw": 7079,
-      "parsed": 7026,
+      "raw": 5851,
+      "parsed": 5783,
       "error": ""
     },
     {
       "name": "vorz1k-1",
       "url": "https://raw.githubusercontent.com/vorz1k/v2box/main/supreme_vpns_1.txt",
       "ok": true,
-      "raw": 89,
-      "parsed": 89,
+      "raw": 9,
+      "parsed": 9,
       "error": ""
     },
     {
       "name": "vorz1k-2",
       "url": "https://raw.githubusercontent.com/vorz1k/v2box/main/supreme_vpns_2.txt",
       "ok": true,
-      "raw": 85,
-      "parsed": 85,
+      "raw": 9,
+      "parsed": 9,
       "error": ""
     },
     {
       "name": "vorz1k-3",
       "url": "https://raw.githubusercontent.com/vorz1k/v2box/main/supreme_vpns_3.txt",
       "ok": true,
-      "raw": 64,
-      "parsed": 64,
+      "raw": 8,
+      "parsed": 8,
       "error": ""
     }
   ],
