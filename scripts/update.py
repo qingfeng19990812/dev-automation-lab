@@ -1109,7 +1109,31 @@ def display_name(rec: dict, index: int, moment: datetime) -> str:
     return "｜".join(parts)
 
 
-def clash_document(records, ids, moment, name_fn=None):
+def _proxy_groups(names, category_groups=False):
+    groups = [{"name": "节点选择", "type": "select",
+               "proxies": ["自动优选", "DIRECT"] + names},
+              {"name": "自动优选", "type": "url-test",
+               "proxies": names or ["DIRECT"],
+               "url": "https://www.gstatic.com/generate_204",
+               "interval": 300, "tolerance": 50}]
+    if category_groups:
+        for cat in ("手动验证", "链式验证", "其他协议"):
+            members = [n for n in names if n.startswith(cat + "｜")]
+            if members:
+                groups.append({"name": cat, "type": "select",
+                               "proxies": members})
+                groups.append({"name": cat + "·自动", "type": "url-test",
+                               "proxies": members,
+                               "url": "https://www.gstatic.com/generate_204",
+                               "interval": 300, "tolerance": 50})
+        groups[0]["proxies"] = (["自动优选", "手动验证", "手动验证·自动",
+                                 "链式验证", "链式验证·自动",
+                                 "其他协议", "其他协议·自动", "DIRECT"]
+                                + names)
+    return groups
+
+
+def clash_document(records, ids, moment, name_fn=None, category_groups=False):
     proxies, names, counters = [], [], {}
     for nid in ids:
         rec = records[nid]
@@ -1124,13 +1148,7 @@ def clash_document(records, ids, moment, name_fn=None):
         "mixed-port": 7890, "allow-lan": False, "mode": "rule",
         "log-level": "info", "ipv6": False,
         "proxies": proxies,
-        "proxy-groups": [
-            {"name": "节点选择", "type": "select",
-             "proxies": ["自动优选", "DIRECT"] + names},
-            {"name": "自动优选", "type": "url-test", "proxies": names or ["DIRECT"],
-             "url": "https://www.gstatic.com/generate_204",
-             "interval": 300, "tolerance": 50},
-        ],
+        "proxy-groups": _proxy_groups(names, category_groups),
         "rules": ["GEOIP,CN,DIRECT", "MATCH,节点选择"],
     }
 
@@ -1237,7 +1255,7 @@ def write_outputs(records, moment, out_dir: Path, all_limit=3000, best_limit=150
             return f"链式验证｜{region}｜{idx}"
         return f"地区｜{region}｜{idx}"
     out_dir.mkdir(parents=True, exist_ok=True)
-    final_doc = clash_document(records, final_ids, moment, name_fn=final_name)
+    final_doc = clash_document(records, final_ids, moment, name_fn=final_name, category_groups=True)
     # If relay verification failed this round, keep the previous final
     # (with its relay tier) instead of publishing a manual-only file.
     prev_final = out_dir / "final.yaml"
